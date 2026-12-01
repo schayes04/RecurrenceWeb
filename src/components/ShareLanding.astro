@@ -5,7 +5,9 @@
 // public/.well-known/apple-app-site-association): /share/ in Recurrence and
 // /share-beta/ in Recurrence Beta, which has its own iCloud container. The
 // invitations are in the #fragment, which browsers never send to the server,
-// and this page only hands them to the app through its URL scheme.
+// and this page only hands them to the app through its URL scheme. Each app has
+// its own scheme, its bundle ID, because both register recurrence:// and iOS
+// could pick the wrong one.
 // One page for every language, like /open/. Noindex and left out of the sitemap.
 import type { ImageMetadata } from 'astro';
 import { Image } from 'astro:assets';
@@ -13,7 +15,11 @@ import icon from '../assets/brand/icon.png';
 import { LOCALES, DEFAULT_LOCALE, appStoreUrl } from '../i18n/locales';
 import { UI } from '../i18n/ui';
 
-const APP_LINK = 'recurrence://share';
+interface Props {
+  /** The app's own URL scheme: its bundle ID. */
+  appScheme: string;
+}
+const APP_LINK = `${Astro.props.appScheme}://share`;
 const badges = import.meta.glob<ImageMetadata>('../assets/app-store-badges/white/*.svg', { eager: true, import: 'default' });
 const strings = Object.fromEntries(LOCALES.map((l) => {
   const badge = badges[`../assets/app-store-badges/white/${l.badge}.svg`];
