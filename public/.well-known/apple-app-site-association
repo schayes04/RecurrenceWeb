@@ -2,10 +2,7 @@
   "applinks": {
     "details": [
       {
-        "appIDs": [
-          "C75928FBL3.com.shayesapps.recurrence",
-          "C75928FBL3.com.shayesapps.recurrence.beta"
-        ],
+        "appIDs": ["C75928FBL3.com.shayesapps.recurrence"],
         "components": [
           {
             "/": "/share/",
@@ -13,6 +10,19 @@
           },
           {
             "/": "/share",
+            "comment": "The same link without the trailing slash."
+          }
+        ]
+      },
+      {
+        "appIDs": ["C75928FBL3.com.shayesapps.recurrence.beta"],
+        "components": [
+          {
+            "/": "/share-beta/",
+            "comment": "Recurrence Beta's share links. Beta has its own iCloud container, so its links need their own path."
+          },
+          {
+            "/": "/share-beta",
             "comment": "The same link without the trailing slash."
           }
         ]

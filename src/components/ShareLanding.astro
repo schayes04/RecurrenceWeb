@@ -1,0 +1,95 @@
+---
+// The page a link that shares tasks lands on when the app didn't open it: the
+// app isn't installed yet, or the link was opened in a browser. With the app
+// installed, iOS and macOS open these links in it directly (see
+// public/.well-known/apple-app-site-association): /share/ in Recurrence and
+// /share-beta/ in Recurrence Beta, which has its own iCloud container. The
+// invitations are in the #fragment, which browsers never send to the server,
+// and this page only hands them to the app through its URL scheme.
+// One page for every language, like /open/. Noindex and left out of the sitemap.
+import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
+import icon from '../assets/brand/icon.png';
+import { LOCALES, DEFAULT_LOCALE, appStoreUrl } from '../i18n/locales';
+import { UI } from '../i18n/ui';
+
+const APP_LINK = 'recurrence://share';
+const badges = import.meta.glob<ImageMetadata>('../assets/app-store-badges/white/*.svg', { eager: true, import: 'default' });
+const strings = Object.fromEntries(LOCALES.map((l) => {
+  const badge = badges[`../assets/app-store-badges/white/${l.badge}.svg`];
+  return [l.code, { lang: l.htmlLang, ...UI[l.code].shared, download: UI[l.code].download, store: appStoreUrl(l.code), badge: badge.src, ratio: badge.width / badge.height }];
+}));
+const en = strings[DEFAULT_LOCALE];
+---
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Recurrence</title>
+  <meta name="description" content="Add the tasks someone shared with you in Recurrence." />
+  <meta name="robots" content="noindex" />
+  <meta name="referrer" content="no-referrer" />
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <style>
+    html, body { height: 100%; margin: 0; }
+    body { display: grid; place-items: center; background: #14222D; color: #fff; font: 17px/1.5 -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; text-align: center; padding: 24px; box-sizing: border-box; }
+    main { max-width: 420px; }
+    img.icon { width: 88px; height: 88px; border-radius: 20px; margin: 0 auto 20px; display: block; }
+    h1 { font-size: 22px; font-weight: 600; margin: 0 0 12px; }
+    p { margin: 0 0 28px; color: rgba(255, 255, 255, 0.75); }
+    a { display: inline-block; }
+    .open { margin-top: 24px; color: #fff; font-weight: 600; text-decoration: none; padding: 10px 20px; border-radius: 999px; background: rgba(255, 255, 255, 0.14); }
+    .open[hidden] { display: none; }
+  </style>
+  <script is:inline define:vars={{ strings, APP_LINK }}>
+    // Pick the closest site language from the browser's preferences.
+    const pick = (tag) => {
+      const t = tag.toLowerCase();
+      if (strings[tag]) return tag;
+      if (t.startsWith('zh')) return /hant|tw|hk|mo/.test(t) ? 'zh-Hant' : 'zh-Hans';
+      if (t === 'pt-pt') return 'pt-PT';
+      if (t.startsWith('pt')) return 'pt-BR';
+      if (t === 'es-es') return 'es-ES';
+      if (t.startsWith('es')) return 'es';
+      if (t === 'fr-ca') return 'fr-CA';
+      if (t.startsWith('fr')) return 'fr';
+      if (['en-gb', 'en-au', 'en-ca'].includes(t)) return 'en-' + t.slice(3).toUpperCase();
+      return Object.keys(strings).find((k) => k.toLowerCase() === t.split('-')[0]);
+    };
+    document.addEventListener('DOMContentLoaded', () => {
+      // For people who have the app: the same link, through the app's URL scheme.
+      const open = document.querySelector('.open');
+      if (location.hash.startsWith('#v1:')) {
+        open.href = APP_LINK + location.hash;
+        open.hidden = false;
+      }
+
+      const code = (navigator.languages || [navigator.language]).map(pick).find(Boolean);
+      const s = code && strings[code];
+      if (!s) return;
+      document.documentElement.lang = s.lang;
+      document.querySelector('h1').textContent = s.title;
+      document.querySelector('p').textContent = s.body;
+      open.textContent = s.open;
+      const store = document.querySelector('.store');
+      store.href = s.store;
+      const img = store.querySelector('img');
+      img.src = s.badge;
+      img.alt = s.download;
+      img.width = Math.round(s.ratio * 54);
+    });
+  </script>
+</head>
+<body>
+  <main>
+    <Image class="icon" src={icon} alt="" width={88} height={88} loading="eager" />
+    <h1>{en.title}</h1>
+    <p>{en.body}</p>
+    <a class="store" href={en.store} rel="noopener"><img src={en.badge} width={Math.round(en.ratio * 54)} height="54" alt={en.download} /></a>
+    <br />
+    <a class="open" href={APP_LINK} hidden>{en.open}</a>
+  </main>
+</body>
+</html>
