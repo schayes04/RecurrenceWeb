@@ -19,6 +19,8 @@ export interface UiStrings {
   breadcrumbHome: string;
   /** Shown on /open/ while the app launches. */
   opening: string;
+  /** /share/, for a link that shares tasks when the app didn't open it (not installed, or opened in a browser). */
+  shared: { title: string; body: string; open: string };
 }
 
 const en: UiStrings = {
@@ -34,6 +36,7 @@ const en: UiStrings = {
   notFound: { title: 'Page not found', body: 'The page you were looking for has moved or never existed.', home: 'Go to the home page' },
   breadcrumbHome: 'Home',
   opening: 'Opening Recurrence…',
+  shared: { title: 'Someone shared tasks with you', body: 'Download Recurrence, then tap the link you were sent again to add them.', open: 'Open in Recurrence' },
 };
 
 const de: UiStrings = {
@@ -49,6 +52,7 @@ const de: UiStrings = {
   notFound: { title: 'Seite nicht gefunden', body: 'Die gesuchte Seite wurde verschoben oder existiert nicht.', home: 'Zur Startseite' },
   breadcrumbHome: 'Start',
   opening: '„Aufgaben“ wird geöffnet …',
+  shared: { title: 'Jemand hat Aufgaben mit dir geteilt', body: 'Lade „Aufgaben“ und tippe dann noch einmal auf den Link, den du bekommen hast, um sie hinzuzufügen.', open: 'In „Aufgaben“ öffnen' },
 };
 
 const esMX: UiStrings = {
@@ -64,6 +68,7 @@ const esMX: UiStrings = {
   notFound: { title: 'Página no encontrada', body: 'La página que buscas se movió o no existe.', home: 'Ir a la página de inicio' },
   breadcrumbHome: 'Inicio',
   opening: 'Abriendo la app Tareas…',
+  shared: { title: 'Alguien compartió tareas contigo', body: 'Descarga la app Tareas y luego vuelve a tocar el enlace que recibiste para agregarlas.', open: 'Abrir en Tareas' },
 };
 
 const esES: UiStrings = esMX;
@@ -81,6 +86,7 @@ const fr: UiStrings = {
   notFound: { title: 'Page introuvable', body: 'La page que vous cherchez a été déplacée ou n’existe pas.', home: 'Retour à l’accueil' },
   breadcrumbHome: 'Accueil',
   opening: 'Ouverture de l’app Tâches…',
+  shared: { title: 'Quelqu’un a partagé des tâches avec vous', body: 'Téléchargez l’app Tâches, puis touchez à nouveau le lien reçu pour les ajouter.', open: 'Ouvrir dans Tâches' },
 };
 
 const ja: UiStrings = {
@@ -96,6 +102,7 @@ const ja: UiStrings = {
   notFound: { title: 'ページが見つかりません', body: 'お探しのページは移動したか、存在しません。', home: 'ホームへ戻る' },
   breadcrumbHome: 'ホーム',
   opening: '「繰り返しToDo」を開いています…',
+  shared: { title: 'タスクが共有されました', body: '「繰り返しToDo」をダウンロードしてから、受け取ったリンクをもう一度タップすると追加できます。', open: '「繰り返しToDo」で開く' },
 };
 
 const ko: UiStrings = {
@@ -111,6 +118,7 @@ const ko: UiStrings = {
   notFound: { title: '페이지를 찾을 수 없습니다', body: '찾으시는 페이지가 이동되었거나 존재하지 않습니다.', home: '홈으로 이동' },
   breadcrumbHome: '홈',
   opening: '반복 할일 앱을 여는 중…',
+  shared: { title: '누군가 작업을 공유했습니다', body: '반복 할일 앱을 다운로드한 다음, 받은 링크를 다시 탭하면 작업이 추가됩니다.', open: '반복 할일에서 열기' },
 };
 
 const ptBR: UiStrings = {
@@ -126,6 +134,7 @@ const ptBR: UiStrings = {
   notFound: { title: 'Página não encontrada', body: 'A página que você procura mudou de lugar ou não existe.', home: 'Ir para a página inicial' },
   breadcrumbHome: 'Início',
   opening: 'Abrindo o app Tarefas…',
+  shared: { title: 'Alguém compartilhou tarefas com você', body: 'Baixe o app Tarefas e toque de novo no link que você recebeu para adicioná-las.', open: 'Abrir no app Tarefas' },
 };
 
 const ptPT: UiStrings = {
@@ -136,6 +145,7 @@ const ptPT: UiStrings = {
   footer: { ...ptBR.footer, support: 'Apoio', track: 'O que pode acompanhar', tools: 'Ferramentas gratuitas' },
   notFound: { title: 'Página não encontrada', body: 'A página que procura mudou de sítio ou não existe.', home: 'Ir para a página inicial' },
   opening: 'A abrir a app Tarefas…',
+  shared: { title: 'Alguém partilhou tarefas consigo', body: 'Descarregue a app Tarefas e toque novamente na ligação que recebeu para as adicionar.', open: 'Abrir na app Tarefas' },
 };
 
 const ru: UiStrings = {
@@ -151,6 +161,7 @@ const ru: UiStrings = {
   notFound: { title: 'Страница не найдена', body: 'Страница, которую вы ищете, перемещена или не существует.', home: 'На главную' },
   breadcrumbHome: 'Главная',
   opening: 'Открываем приложение «Дела»…',
+  shared: { title: 'С вами поделились задачами', body: 'Загрузите приложение «Дела», а затем снова нажмите на полученную ссылку, чтобы добавить задачи.', open: 'Открыть в приложении «Дела»' },
 };
 
 const zhHans: UiStrings = {
@@ -166,6 +177,7 @@ const zhHans: UiStrings = {
   notFound: { title: '找不到页面', body: '你要找的页面已移动或不存在。', home: '返回首页' },
   breadcrumbHome: '首页',
   opening: '正在打开“重复待办”…',
+  shared: { title: '有人与你共享了任务', body: '下载“重复待办”，然后再次轻点你收到的链接即可添加这些任务。', open: '在“重复待办”中打开' },
 };
 
 const zhHant: UiStrings = {
@@ -181,6 +193,7 @@ const zhHant: UiStrings = {
   notFound: { title: '找不到頁面', body: '你要找的頁面已移動或不存在。', home: '返回首頁' },
   breadcrumbHome: '首頁',
   opening: '正在開啟「重複待辦」…',
+  shared: { title: '有人與你共享了任務', body: '下載「重複待辦」，然後再次點一下你收到的連結，即可加入這些任務。', open: '在「重複待辦」中開啟' },
 };
 
 export const UI: Record<Locale, UiStrings> = {

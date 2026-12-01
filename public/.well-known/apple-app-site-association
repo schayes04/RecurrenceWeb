@@ -1,0 +1,22 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "C75928FBL3.com.shayesapps.recurrence",
+          "C75928FBL3.com.shayesapps.recurrence.beta"
+        ],
+        "components": [
+          {
+            "/": "/share/",
+            "comment": "Tasks someone shared. The invitations are in the #fragment, which never reaches the server."
+          },
+          {
+            "/": "/share",
+            "comment": "The same link without the trailing slash."
+          }
+        ]
+      }
+    ]
+  }
+}

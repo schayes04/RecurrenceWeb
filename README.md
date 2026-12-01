@@ -24,6 +24,8 @@ npm run build    # builds to dist/ and runs the SEO check
 | `src/pages/[...path].astro` | Builds every (locale, page) pair from the route table |
 | `src/pages/sitemap.xml.ts` | Sitemap with hreflang alternates |
 | `public/_redirects`, `public/_headers` | Cloudflare Pages redirects and headers |
+| `public/.well-known/apple-app-site-association` | Universal links: `/share/` links open in the app (the app makes them to share several tasks at once) |
+| `src/pages/open.astro`, `src/pages/share.astro` | Noindex pages that hand off to the app: `/open/` launches it, `/share/` is where a share link lands when the app isn't installed |
 
 A page is **published** in a locale when that locale has its own copy file and the page's `meta.draft` isn't set. Unpublished pages still build for preview, using the English copy, but they're `noindex` and left out of the sitemap and hreflang.
 
