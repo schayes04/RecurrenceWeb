@@ -87,8 +87,8 @@ const tools: ToolsContent = {
   },
   nextDue: {
     meta: {
-      title: 'Calculadora de fechas: ¿cuándo toca otra vez? | Tareas',
-      description: 'Indica cuándo lo hiciste por última vez y cada cuánto se repite para ver la próxima fecha y las siguientes. Gratis, privada y sin registrarte.',
+      title: '¿Cuándo es la próxima vez? Calculadora de próxima fecha | Tareas',
+      description: 'Indica cuándo fue la última vez y cada cuánto se repite, y verás al instante la próxima fecha y las siguientes. Gratis, privada y sin registrarte.',
     },
     name: 'Calculadora de próxima fecha',
     h1: 'Calculadora de próxima fecha',
