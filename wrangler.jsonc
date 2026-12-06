@@ -1,0 +1,20 @@
+{
+  // Static-only Worker: no `main` script, Cloudflare serves dist/ directly.
+  // https://developers.cloudflare.com/workers/static-assets/
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "recurrence-web",
+  "compatibility_date": "2026-12-06",
+  "assets": {
+    "directory": "./dist",
+    // Every page is built as <path>/index.html (trailingSlash: 'always'),
+    // so /foo redirects to /foo/ and /foo/ serves foo/index.html.
+    "html_handling": "auto-trailing-slash",
+    // Pages served dist/404.html for unknown URLs on its own; Workers has to be told.
+    "not_found_handling": "404-page"
+  },
+  // workers.dev URLs, used to check a deploy before and after the custom domain moves.
+  "workers_dev": true,
+  "preview_urls": true,
+  // Branch previews from Workers Builds. Nothing differs from production.
+  "previews": {}
+}

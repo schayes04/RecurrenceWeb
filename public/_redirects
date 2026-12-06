@@ -1,3 +1,3 @@
-# Cloudflare Pages redirects (https://developers.cloudflare.com/pages/configuration/redirects/)
+# Redirects (https://developers.cloudflare.com/workers/static-assets/redirects/)
 /assets/Recurrence_Press_Kit.zip  /press/  301
 /index.html                       /        301

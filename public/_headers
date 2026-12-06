@@ -1,4 +1,4 @@
-# Cloudflare Pages headers (https://developers.cloudflare.com/pages/configuration/headers/)
+# Response headers (https://developers.cloudflare.com/workers/static-assets/headers/)
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
@@ -22,7 +22,7 @@
   Cache-Control: public, max-age=604800
 
 # Universal links: iOS and macOS read this to open recurrence-app.com/share/ in the app.
-# It has no file extension, so Pages needs to be told it's JSON.
+# It has no file extension, so Cloudflare needs to be told it's JSON.
 /.well-known/apple-app-site-association
   Content-Type: application/json
   Cache-Control: public, max-age=3600

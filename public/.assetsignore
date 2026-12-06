@@ -1,0 +1,2 @@
+# Workers uploads everything in dist/; Pages skipped these on its own.
+.DS_Store
