@@ -75,18 +75,6 @@ export interface CompareContent {
 
 export interface SupportContent { meta: Meta; h1: string; intro: string; faqTitle: string; faq: Faq[]; /** Last question, answered with the support email. */ contact: Faq }
 
-export interface PressContent {
-  meta: Meta;
-  h1: string;
-  intro: string;
-  facts: { label: string; value: string }[];
-  kitTitle: string;
-  kitBody: string;
-  kitLink: string;
-  contactTitle: string;
-  contactBody: string;
-}
-
 export interface LegalDoc { id: string; title: string; updated: string; sections: { title: string; body: string[] }[] }
 /** Privacy policy and terms of use on one page, like shayesapps.com/policies. */
 export interface PoliciesContent { meta: Meta; h1: string; docs: LegalDoc[] }
@@ -163,7 +151,6 @@ export interface SiteContent {
   compareHub: HubContent;
   compare: Record<CompetitorId, CompareContent>;
   support: SupportContent;
-  press: PressContent;
   /** Free tools. Locales without their own copy show the English tools, noindex. */
   tools?: ToolsContent;
   /** Alt text for each screenshot. */

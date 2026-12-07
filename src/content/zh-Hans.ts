@@ -274,27 +274,6 @@ const zhHans: SiteContent = {
     ],
   },
 
-  press: {
-    meta: {
-      title: '媒体资料 | 重复待办',
-      description: '“重复待办”媒体资料包：App 简介、基本信息、截图、App 图标和横幅，以及供记者和评测者使用的联系方式。欢迎报道和评测“重复待办” App。',
-    },
-    h1: '媒体资料',
-    intro: '“重复待办”是独立开发者 Shayes Apps 为 iPhone、iPad 和 Mac 打造的重复任务管理 App。它会在重复任务到期时提醒用户，并记录每一次完成。',
-    facts: [
-      { label: '开发者', value: 'Shayes Apps' },
-      { label: '平台', value: 'iPhone、iPad、Mac' },
-      { label: '价格', value: '免费，提供可选订阅' },
-      { label: '语言', value: '16 种' },
-      { label: 'App Store 评分', value: '4.7+ 星' },
-    ],
-    kitTitle: '下载资料包',
-    kitBody: '截图、带边框的截图、App 图标和横幅（英文版）。',
-    kitLink: '下载媒体资料包（ZIP，12 MB）',
-    contactTitle: '媒体联系',
-    contactBody: 'support@shayesapps.com',
-  },
-
   tools,
   screenAlt: {
     home: 'iPhone 上的“重复待办”任务清单，显示已逾期、今天和即将到来的任务',

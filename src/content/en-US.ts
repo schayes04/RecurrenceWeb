@@ -325,27 +325,6 @@ const en: SiteContent = {
     ],
   },
 
-  press: {
-    meta: {
-      title: 'Press Kit | Recurrence',
-      description: 'Recurrence press kit: app description, key facts, screenshots, app icon and contact details for journalists and reviewers.',
-    },
-    h1: 'Press kit',
-    intro: 'Recurrence is a recurring task tracker for iPhone, iPad and Mac by Shayes Apps, an independent developer. It reminds people when repeating tasks are due and keeps a history of every completion.',
-    facts: [
-      { label: 'Developer', value: 'Shayes Apps' },
-      { label: 'Platforms', value: 'iPhone, iPad, Mac' },
-      { label: 'Price', value: 'Free, with optional subscription' },
-      { label: 'Languages', value: '16' },
-      { label: 'App Store rating', value: '4.7+ stars' },
-    ],
-    kitTitle: 'Download the kit',
-    kitBody: 'Screenshots, framed screenshots, the app icon and a banner.',
-    kitLink: 'Download press kit (ZIP, 12 MB)',
-    contactTitle: 'Press contact',
-    contactBody: 'support@shayesapps.com',
-  },
-
   tools,
   screenAlt: {
     home: 'Recurrence task list on iPhone with overdue, today and upcoming tasks',

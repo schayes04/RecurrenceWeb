@@ -61,7 +61,6 @@ export const metaFor = (content: SiteContent, key: PageKey): Meta => {
     case 'use-cases': return content.useCasesHub.meta;
     case 'compare': return content.compareHub.meta;
     case 'support': return content.support.meta;
-    case 'press': return content.press.meta;
     case 'policies': return policies.meta;
   }
   throw new Error(`No meta for ${key}`);

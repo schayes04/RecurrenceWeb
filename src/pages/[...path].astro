@@ -7,7 +7,6 @@ import UseCase from '../views/UseCase.astro';
 import CompareHub from '../views/CompareHub.astro';
 import Compare from '../views/Compare.astro';
 import Support from '../views/Support.astro';
-import Press from '../views/Press.astro';
 import Policies from '../views/Policies.astro';
 import HowOften from '../views/HowOften.astro';
 import NextDue from '../views/NextDue.astro';
@@ -34,7 +33,7 @@ const tools = toolsFor(c);
 const crumb = (key: PageKey, name: string) => ({ name, path: pathFor(key, locale) });
 const SECTION_NAMES: Partial<Record<PageKey, string>> = {
   features: ui.nav.features, 'use-cases': ui.nav.useCases, compare: ui.nav.compare,
-  support: ui.nav.support, press: ui.nav.press, policies: ui.footer.policies,
+  support: ui.nav.support, policies: ui.footer.policies,
   'tool/how-often': tools.howOften.name, 'tool/next-due': tools.nextDue.name,
 };
 const jsonLd: object[] = [];
@@ -57,7 +56,6 @@ if (pageKey !== 'home') {
   {pageKey === 'compare' && <CompareHub locale={locale} c={c} />}
   {pageKey.startsWith('compare/') && <Compare locale={locale} c={c} id={pageKey.slice(8) as CompetitorId} />}
   {pageKey === 'support' && <Support locale={locale} c={c} />}
-  {pageKey === 'press' && <Press locale={locale} c={c} />}
   {pageKey === 'policies' && <Policies locale={locale} />}
   {pageKey === 'tool/how-often' && <HowOften locale={locale} t={tools} />}
   {pageKey === 'tool/next-due' && <NextDue locale={locale} t={tools} />}

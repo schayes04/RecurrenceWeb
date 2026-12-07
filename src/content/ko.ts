@@ -272,27 +272,6 @@ const ko: SiteContent = {
     ],
   },
 
-  press: {
-    meta: {
-      title: '보도 자료 | 반복 할일',
-      description: '반복 할일 앱 보도 자료 키트: 앱 소개, 주요 정보, 스크린샷, 앱 아이콘, 그리고 기자와 리뷰어를 위한 연락처를 한곳에 모았어요.',
-    },
-    h1: '보도 자료',
-    intro: '반복 할일 앱은 독립 개발사 Shayes Apps가 만든 iPhone, iPad, Mac용 반복 작업 관리 앱이에요. 반복되는 작업의 기한을 알려 주고 완료할 때마다 기록을 남겨요.',
-    facts: [
-      { label: '개발사', value: 'Shayes Apps' },
-      { label: '플랫폼', value: 'iPhone, iPad, Mac' },
-      { label: '가격', value: '무료(선택형 구독 제공)' },
-      { label: '언어', value: '16개' },
-      { label: 'App Store 평점', value: '별점 4.7+' },
-    ],
-    kitTitle: '키트 다운로드',
-    kitBody: '스크린샷, 프레임을 씌운 스크린샷, 앱 아이콘, 배너(영문).',
-    kitLink: '보도 자료 키트 다운로드(ZIP, 12MB)',
-    contactTitle: '언론 문의',
-    contactBody: 'support@shayesapps.com',
-  },
-
   tools,
   screenAlt: {
     home: 'iPhone의 반복 할일 앱 작업 목록(기한 지남, 오늘, 예정된 작업)',
