@@ -272,27 +272,6 @@ const de: SiteContent = {
     ],
   },
 
-  press: {
-    meta: {
-      title: 'Pressematerial | Aufgaben',
-      description: 'Pressematerial zu „Aufgaben“: App-Beschreibung, wichtige Fakten, Screenshots, App-Symbol und Kontakt für Journalisten und Tester.',
-    },
-    h1: 'Pressematerial',
-    intro: '„Aufgaben“ ist eine App für wiederkehrende Aufgaben auf iPhone, iPad und Mac von Shayes Apps, einem unabhängigen Entwickler. Sie erinnert an fällige Aufgaben und speichert jedes Erledigen im Verlauf.',
-    facts: [
-      { label: 'Entwickler', value: 'Shayes Apps' },
-      { label: 'Plattformen', value: 'iPhone, iPad, Mac' },
-      { label: 'Preis', value: 'Kostenlos, optionales Abo' },
-      { label: 'Sprachen', value: '16' },
-      { label: 'Bewertung im App Store', value: '4,7+ Sterne' },
-    ],
-    kitTitle: 'Material herunterladen',
-    kitBody: 'Screenshots, gerahmte Screenshots, das App-Symbol und ein Banner (auf Englisch).',
-    kitLink: 'Pressematerial laden (ZIP, 12 MB)',
-    contactTitle: 'Pressekontakt',
-    contactBody: 'support@shayesapps.com',
-  },
-
   tools,
   screenAlt: {
     home: 'Aufgabenliste in „Aufgaben“ auf dem iPhone mit überfälligen, heutigen und anstehenden Aufgaben',

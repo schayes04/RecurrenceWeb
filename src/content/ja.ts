@@ -272,27 +272,6 @@ const ja: SiteContent = {
     ],
   },
 
-  press: {
-    meta: {
-      title: 'プレスキット | 繰り返しToDo',
-      description: '「繰り返しToDo」のプレスキット。アプリの説明、基本情報、スクリーンショット、アプリアイコン、記者やレビュアーの方向けの連絡先をまとめています。',
-    },
-    h1: 'プレスキット',
-    intro: '「繰り返しToDo」は、独立系デベロッパのShayes Appsが開発した、iPhone、iPad、Mac向けの繰り返しタスク管理アプリです。繰り返すタスクの期限をお知らせし、完了した記録をすべて履歴に残します。',
-    facts: [
-      { label: 'デベロッパ', value: 'Shayes Apps' },
-      { label: '対応機種', value: 'iPhone、iPad、Mac' },
-      { label: '価格', value: '無料（オプションのサブスクリプションあり）' },
-      { label: '対応言語', value: '16言語' },
-      { label: 'App Storeの評価', value: '星4.7+' },
-    ],
-    kitTitle: 'キットをダウンロード',
-    kitBody: 'スクリーンショット、フレーム付きスクリーンショット、アプリアイコン、バナー（英語版）。',
-    kitLink: 'プレスキットをダウンロード（ZIP、12 MB）',
-    contactTitle: 'プレスの連絡先',
-    contactBody: 'support@shayesapps.com',
-  },
-
   tools,
   screenAlt: {
     home: 'iPhoneの「繰り返しToDo」のタスクリスト。期限切れ、今日、これからのタスクが表示されている',

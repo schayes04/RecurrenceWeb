@@ -273,27 +273,6 @@ const ptPT: SiteContent = {
     ],
   },
 
-  press: {
-    meta: {
-      title: 'Kit de imprensa | Tarefas',
-      description: 'Kit de imprensa da app Tarefas: descrição da app, dados principais, capturas de ecrã, ícone e contacto para jornalistas e críticos.',
-    },
-    h1: 'Kit de imprensa',
-    intro: 'Tarefas é uma app de tarefas periódicas para iPhone, iPad e Mac, da Shayes Apps, um programador independente. Avisa quando cada tarefa vence e guarda o histórico de cada conclusão.',
-    facts: [
-      { label: 'Programador', value: 'Shayes Apps' },
-      { label: 'Plataformas', value: 'iPhone, iPad, Mac' },
-      { label: 'Preço', value: 'Grátis, com subscrição opcional' },
-      { label: 'Idiomas', value: '16' },
-      { label: 'Classificação na App Store', value: '4,7+ estrelas' },
-    ],
-    kitTitle: 'Descarregue o kit',
-    kitBody: 'Capturas de ecrã, capturas com moldura, o ícone da app e um banner (em inglês).',
-    kitLink: 'Descarregar o kit de imprensa (ZIP, 12 MB)',
-    contactTitle: 'Contacto para a imprensa',
-    contactBody: 'support@shayesapps.com',
-  },
-
   tools,
   screenAlt: {
     home: 'Lista de tarefas da app Tarefas no iPhone com tarefas atrasadas, de hoje e próximas',

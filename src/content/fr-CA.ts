@@ -22,8 +22,5 @@ export default derive(fr, [
   ['Poubelles', 'Ordures'],
   ['poubelles', 'ordures'],
   ['carte bancaire', 'carte de crédit'],
-  ['Télécharger le kit presse', 'Télécharger la trousse média'],
-  ['Télécharger le kit', 'Télécharger la trousse'],
-  ['Kit presse', 'Trousse média'],
   [/ ([?!;])/g, '$1'],
 ]);

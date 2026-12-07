@@ -274,27 +274,6 @@ const zhHant: SiteContent = {
     ],
   },
 
-  press: {
-    meta: {
-      title: '媒體資料 | 重複待辦',
-      description: '「重複待辦」媒體資料包：App 簡介、基本資訊、螢幕截圖、App 圖像和橫幅，以及供記者和評測者使用的聯絡方式。歡迎報導和評測「重複待辦」。',
-    },
-    h1: '媒體資料',
-    intro: '「重複待辦」是獨立開發者 Shayes Apps 為 iPhone、iPad 和 Mac 打造的重複任務管理 App。它會在重複任務到期時提醒使用者，並記錄每一次完成。',
-    facts: [
-      { label: '開發者', value: 'Shayes Apps' },
-      { label: '平台', value: 'iPhone、iPad、Mac' },
-      { label: '價格', value: '免費，提供選購訂閱' },
-      { label: '語言', value: '16 種' },
-      { label: 'App Store 評分', value: '4.7+ 星' },
-    ],
-    kitTitle: '下載資料包',
-    kitBody: '螢幕截圖、加框的螢幕截圖、App 圖像和橫幅（英文版）。',
-    kitLink: '下載媒體資料包（ZIP，12 MB）',
-    contactTitle: '媒體聯絡',
-    contactBody: 'support@shayesapps.com',
-  },
-
   tools,
   screenAlt: {
     home: 'iPhone 上的「重複待辦」任務清單，顯示已逾期、今天和即將到來的任務',

@@ -273,27 +273,6 @@ const fr: SiteContent = {
     ],
   },
 
-  press: {
-    meta: {
-      title: 'Kit presse | Tâches',
-      description: 'Kit presse de l’app Tâches : description de l’app, chiffres clés, captures d’écran, icône et contact pour les journalistes et les testeurs.',
-    },
-    h1: 'Kit presse',
-    intro: 'Tâches est une app de suivi des tâches récurrentes pour iPhone, iPad et Mac, créée par Shayes Apps, un développeur indépendant. Elle rappelle les tâches qui reviennent et garde l’historique de chaque réalisation.',
-    facts: [
-      { label: 'Développeur', value: 'Shayes Apps' },
-      { label: 'Plateformes', value: 'iPhone, iPad, Mac' },
-      { label: 'Prix', value: 'Gratuit, avec abonnement facultatif' },
-      { label: 'Langues', value: '16' },
-      { label: 'Note sur l’App Store', value: '4,7+ étoiles' },
-    ],
-    kitTitle: 'Télécharger le kit',
-    kitBody: 'Captures d’écran, captures avec cadre, l’icône de l’app et une bannière (en anglais).',
-    kitLink: 'Télécharger le kit presse (ZIP, 12 Mo)',
-    contactTitle: 'Contact presse',
-    contactBody: 'support@shayesapps.com',
-  },
-
   tools,
   screenAlt: {
     home: 'Liste de tâches dans l’app Tâches sur iPhone, avec les tâches en retard, du jour et à venir',

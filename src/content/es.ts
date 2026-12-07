@@ -272,27 +272,6 @@ const es: SiteContent = {
     ],
   },
 
-  press: {
-    meta: {
-      title: 'Kit de prensa | Tareas',
-      description: 'Kit de prensa de la app Tareas: descripción de la app, datos clave, capturas de pantalla, ícono y contacto para periodistas y reseñadores.',
-    },
-    h1: 'Kit de prensa',
-    intro: 'Tareas es una app para llevar el control de tareas recurrentes en iPhone, iPad y Mac, creada por Shayes Apps, un desarrollador independiente. Avisa cuándo toca cada tarea y guarda un historial de cada vez que se completa.',
-    facts: [
-      { label: 'Desarrollador', value: 'Shayes Apps' },
-      { label: 'Plataformas', value: 'iPhone, iPad, Mac' },
-      { label: 'Precio', value: 'Gratis, con suscripción opcional' },
-      { label: 'Idiomas', value: '16' },
-      { label: 'Calificación en el App Store', value: '4.7+ estrellas' },
-    ],
-    kitTitle: 'Descarga el kit',
-    kitBody: 'Capturas de pantalla, capturas con marco, el ícono de la app y un banner (en inglés).',
-    kitLink: 'Descargar kit de prensa (ZIP, 12 MB)',
-    contactTitle: 'Contacto de prensa',
-    contactBody: 'support@shayesapps.com',
-  },
-
   tools,
   screenAlt: {
     home: 'Lista de tareas de la app Tareas en iPhone con tareas atrasadas, de hoy y próximas',
