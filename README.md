@@ -1,6 +1,6 @@
 # recurrence-app.com
 
-Marketing site for [Recurrence](https://apps.apple.com/app/id1494977084), built with [Astro](https://astro.build) as a static site and deployed on Cloudflare Workers as static assets (no Worker code). It's in all 16 of the app's localizations.
+Marketing site for [Recurrence](https://apps.apple.com/app/id1494977084), built with [Astro](https://astro.build) as a static site and deployed on Cloudflare Workers as static assets (no Worker code). It's in all 23 of the app's localizations.
 
 ## Develop
 
@@ -17,7 +17,7 @@ npm run preview  # builds, then serves dist/ the way Cloudflare will (http://loc
 
 | Path | What it holds |
 | --- | --- |
-| `src/i18n/locales.ts` | The 16 locales: URL prefix, hreflang codes, App Store storefront |
+| `src/i18n/locales.ts` | The 23 locales: URL prefix, hreflang codes, App Store storefront |
 | `src/i18n/routes.ts` | Every page key and its translated URL in each locale |
 | `src/i18n/ui.ts` | Interface strings (navigation, buttons, footer) per locale |
 | `src/content/<locale>.ts` | Page copy. `en-US.ts` is the source; register other locales in `src/content/index.ts` |

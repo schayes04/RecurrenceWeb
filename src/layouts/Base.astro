@@ -2,6 +2,7 @@
 import '@fontsource-variable/inter';
 import '../styles/global.css';
 import interLatin from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
+import interLatinExt from '@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2?url';
 import interCyrillic from '@fontsource-variable/inter/files/inter-cyrillic-wght-normal.woff2?url';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
@@ -35,7 +36,7 @@ const alternates = pageKey ? alternatesFor(pageKey, locale) : [];
 const showAppBanner = pageKey !== 'support' && pageKey !== 'policies';
 // Preload the font file each script needs so text doesn't wait for the CSS to
 // discover it. Latin covers headings and the app name in every locale.
-const fontPreloads = info.script === 'cyrillic' ? [interLatin, interCyrillic] : [interLatin];
+const fontPreloads = info.script === 'cyrillic' ? [interLatin, interCyrillic] : info.script === 'latin-ext' ? [interLatin, interLatinExt] : [interLatin];
 // Fetch same-site pages when a link is hovered or pressed, so clicks feel
 // instant. Browsers without Speculation Rules ignore this. Only page URLs
 // (ending in /) qualify, so the press kit zip is never prefetched, and /open/

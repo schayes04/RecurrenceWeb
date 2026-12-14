@@ -21,6 +21,13 @@ import ptPT from './pt-PT';
 import ru from './ru';
 import zhHans from './zh-Hans';
 import zhHant from './zh-Hant';
+import it from './it';
+import nl from './nl';
+import pl from './pl';
+import tr from './tr';
+import sv from './sv';
+import da from './da';
+import nb from './nb';
 
 const CONTENT: Partial<Record<Locale, SiteContent>> = {
   'en-US': enUS,
@@ -39,6 +46,13 @@ const CONTENT: Partial<Record<Locale, SiteContent>> = {
   ru,
   'zh-Hans': zhHans,
   'zh-Hant': zhHant,
+  it,
+  nl,
+  pl,
+  tr,
+  sv,
+  da,
+  nb,
 };
 
 export const hasContent = (locale: Locale): boolean => Boolean(CONTENT[locale]);

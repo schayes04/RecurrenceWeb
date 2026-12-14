@@ -196,8 +196,121 @@ const zhHant: UiStrings = {
   shared: { title: '有人與你共享了任務', body: '下載「重複待辦」，然後再次點一下你收到的連結，即可加入這些任務。', open: '在「重複待辦」中開啟' },
 };
 
+const it: UiStrings = {
+  appName: 'Attività',
+  skipToContent: 'Vai al contenuto',
+  nav: { features: 'Funzionalità', useCases: 'Idee', compare: 'Confronto', press: 'Press kit', support: 'Assistenza' },
+  download: 'Scarica su App Store',
+  downloadShort: 'Scarica',
+  platforms: 'Per iPhone, iPad e Mac',
+  ratingLabel: 'Valutazione su App Store',
+  language: 'Lingua',
+  footer: { policies: 'Privacy e termini', support: 'Assistenza', social: 'Aiuto e social', madeBy: 'Creata da Shayes Apps', track: 'Cosa puoi tenere sotto controllo', tools: 'Strumenti gratuiti' },
+  notFound: { title: 'Pagina non trovata', body: 'La pagina che cercavi è stata spostata o non è mai esistita.', home: 'Vai alla home' },
+  breadcrumbHome: 'Home',
+  opening: 'Apertura dell’app Attività…',
+  shared: { title: 'Qualcuno ha condiviso delle attività con te', body: 'Scarica l’app Attività, poi tocca di nuovo il link che hai ricevuto per aggiungerle.', open: 'Apri nell’app Attività' },
+};
+
+const nl: UiStrings = {
+  appName: 'Taken',
+  skipToContent: 'Naar de inhoud',
+  nav: { features: 'Functies', useCases: 'Ideeën', compare: 'Vergelijken', press: 'Perskit', support: 'Support' },
+  download: 'Download in de App Store',
+  downloadShort: 'Download',
+  platforms: 'Voor iPhone, iPad en Mac',
+  ratingLabel: 'Beoordeling in de App Store',
+  language: 'Taal',
+  footer: { policies: 'Privacy en voorwaarden', support: 'Support', social: 'Hulp en social media', madeBy: 'Gemaakt door Shayes Apps', track: 'Wat je kunt bijhouden', tools: 'Gratis tools' },
+  notFound: { title: 'Pagina niet gevonden', body: 'De pagina die je zocht is verplaatst of heeft nooit bestaan.', home: 'Naar de homepage' },
+  breadcrumbHome: 'Home',
+  opening: 'De app Taken wordt geopend…',
+  shared: { title: 'Iemand heeft taken met je gedeeld', body: 'Download de app Taken en tik daarna nog een keer op de link die je hebt gekregen om ze toe te voegen.', open: 'Open in de app Taken' },
+};
+
+const pl: UiStrings = {
+  appName: 'Zadania',
+  skipToContent: 'Przejdź do treści',
+  nav: { features: 'Funkcje', useCases: 'Pomysły', compare: 'Porównanie', press: 'Press kit', support: 'Pomoc' },
+  download: 'Pobierz z App Store',
+  downloadShort: 'Pobierz',
+  platforms: 'Na iPhone’a, iPada i Maca',
+  ratingLabel: 'Ocena w App Store',
+  language: 'Język',
+  footer: { policies: 'Prywatność i warunki', support: 'Pomoc', social: 'Pomoc i social media', madeBy: 'Twórca: Shayes Apps', track: 'Co możesz śledzić', tools: 'Darmowe narzędzia' },
+  notFound: { title: 'Nie znaleziono strony', body: 'Strona, której szukasz, została przeniesiona lub nigdy nie istniała.', home: 'Przejdź na stronę główną' },
+  breadcrumbHome: 'Start',
+  opening: 'Otwieranie aplikacji „Zadania”…',
+  shared: { title: 'Ktoś udostępnił ci zadania', body: 'Pobierz aplikację „Zadania”, a potem ponownie stuknij otrzymany link, aby je dodać.', open: 'Otwórz w aplikacji „Zadania”' },
+};
+
+const tr: UiStrings = {
+  appName: 'Görevler',
+  skipToContent: 'İçeriğe geç',
+  nav: { features: 'Özellikler', useCases: 'Fikirler', compare: 'Karşılaştır', press: 'Basın kiti', support: 'Destek' },
+  download: 'App Store’dan İndirin',
+  downloadShort: 'İndir',
+  platforms: 'iPhone, iPad ve Mac için',
+  ratingLabel: 'App Store puanı',
+  language: 'Dil',
+  footer: { policies: 'Gizlilik ve koşullar', support: 'Destek', social: 'Yardım ve sosyal medya', madeBy: 'Geliştirici: Shayes Apps', track: 'Neleri takip edebilirsiniz', tools: 'Ücretsiz araçlar' },
+  notFound: { title: 'Sayfa bulunamadı', body: 'Aradığınız sayfa taşınmış ya da hiç var olmamış.', home: 'Ana sayfaya git' },
+  breadcrumbHome: 'Ana sayfa',
+  opening: 'Görevler uygulaması açılıyor…',
+  shared: { title: 'Biri sizinle görev paylaştı', body: 'Görevler uygulamasını indirin, ardından eklemek için size gönderilen bağlantıya yeniden dokunun.', open: 'Görevler uygulamasında aç' },
+};
+
+const sv: UiStrings = {
+  appName: 'Uppgifter',
+  skipToContent: 'Hoppa till innehållet',
+  nav: { features: 'Funktioner', useCases: 'Idéer', compare: 'Jämför', press: 'Presskit', support: 'Support' },
+  download: 'Hämta i App Store',
+  downloadShort: 'Hämta',
+  platforms: 'För iPhone, iPad och Mac',
+  ratingLabel: 'Betyg i App Store',
+  language: 'Språk',
+  footer: { policies: 'Integritet och villkor', support: 'Support', social: 'Hjälp och sociala medier', madeBy: 'Skapad av Shayes Apps', track: 'Det här kan du hålla koll på', tools: 'Gratis verktyg' },
+  notFound: { title: 'Sidan hittades inte', body: 'Sidan du letade efter har flyttats eller har aldrig funnits.', home: 'Till startsidan' },
+  breadcrumbHome: 'Start',
+  opening: 'Öppnar appen Uppgifter…',
+  shared: { title: 'Någon har delat uppgifter med dig', body: 'Hämta appen Uppgifter och tryck sedan på länken du fick igen för att lägga till dem.', open: 'Öppna i appen Uppgifter' },
+};
+
+const da: UiStrings = {
+  appName: 'Opgaver',
+  skipToContent: 'Gå til indholdet',
+  nav: { features: 'Funktioner', useCases: 'Idéer', compare: 'Sammenlign', press: 'Pressekit', support: 'Support' },
+  download: 'Hent i App Store',
+  downloadShort: 'Hent',
+  platforms: 'Til iPhone, iPad og Mac',
+  ratingLabel: 'Bedømmelse i App Store',
+  language: 'Sprog',
+  footer: { policies: 'Privatliv og vilkår', support: 'Support', social: 'Hjælp og sociale medier', madeBy: 'Lavet af Shayes Apps', track: 'Det kan du holde styr på', tools: 'Gratis værktøjer' },
+  notFound: { title: 'Siden blev ikke fundet', body: 'Siden, du ledte efter, er flyttet eller har aldrig eksisteret.', home: 'Gå til forsiden' },
+  breadcrumbHome: 'Forside',
+  opening: 'Åbner appen Opgaver…',
+  shared: { title: 'Nogen har delt opgaver med dig', body: 'Hent appen Opgaver, og tryk derefter på det link, du fik, igen for at tilføje dem.', open: 'Åbn i appen Opgaver' },
+};
+
+const nb: UiStrings = {
+  appName: 'Oppgaver',
+  skipToContent: 'Gå til innholdet',
+  nav: { features: 'Funksjoner', useCases: 'Ideer', compare: 'Sammenlign', press: 'Pressekit', support: 'Støtte' },
+  download: 'Last ned fra App Store',
+  downloadShort: 'Last ned',
+  platforms: 'For iPhone, iPad og Mac',
+  ratingLabel: 'Vurdering i App Store',
+  language: 'Språk',
+  footer: { policies: 'Personvern og vilkår', support: 'Støtte', social: 'Hjelp og sosiale medier', madeBy: 'Laget av Shayes Apps', track: 'Dette kan du holde oversikt over', tools: 'Gratis verktøy' },
+  notFound: { title: 'Fant ikke siden', body: 'Siden du lette etter, er flyttet eller har aldri eksistert.', home: 'Gå til forsiden' },
+  breadcrumbHome: 'Forside',
+  opening: 'Åpner appen Oppgaver …',
+  shared: { title: 'Noen har delt oppgaver med deg', body: 'Last ned appen Oppgaver, og trykk deretter på lenken du fikk igjen for å legge dem til.', open: 'Åpne i appen Oppgaver' },
+};
+
 export const UI: Record<Locale, UiStrings> = {
   'en-US': en, 'en-GB': en, 'en-AU': en, 'en-CA': en,
   de, es: esMX, 'es-ES': esES, fr, 'fr-CA': fr,
   ja, ko, 'pt-BR': ptBR, 'pt-PT': ptPT, ru, 'zh-Hans': zhHans, 'zh-Hant': zhHant,
+  da, it, nb, nl, pl, sv, tr,
 };

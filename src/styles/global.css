@@ -80,6 +80,8 @@ p { margin: 0; }
 .lang li a { display: block; padding: 9px 12px; border-radius: 8px; color: var(--ink) !important; text-decoration: none; font-size: 15px; }
 .lang li a:hover { background: var(--bg-soft); }
 .lang li a[aria-current='true'] { font-weight: 700; }
+/* Two columns on wider screens so every language fits without scrolling. */
+@media (min-width: 720px) { .lang ul { columns: 2; column-gap: 4px; min-width: 460px; max-height: none; } .lang li { break-inside: avoid; } }
 
 /* Buttons */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 12px 22px; border-radius: 12px; font-weight: 600; font-size: 17px; text-decoration: none; white-space: nowrap; }
@@ -297,3 +299,5 @@ button.card { width: 100%; font: inherit; text-align: left; cursor: pointer; }
   .card { padding: 16px; }
   .card strong { font-size: 16px; }
 }
+/* Turkish uppercasing turns the i in iPhone and iPad into İ, so labels stay as written. */
+:lang(tr) .eyebrow, :lang(tr) .kicker { text-transform: none; }

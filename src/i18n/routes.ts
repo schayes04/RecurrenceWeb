@@ -74,11 +74,54 @@ const PT_PT: SlugSet = {
   tool: PT_BR.tool,
 };
 
+const IT: SlugSet = {
+  section: { features: 'funzionalita', 'use-cases': 'idee', compare: 'confronto', support: 'assistenza' },
+  useCase: { chores: 'faccende-domestiche', bills: 'bollette', pets: 'animali', 'home-maintenance': 'manutenzione-casa', 'car-maintenance': 'manutenzione-auto', plants: 'piante', 'self-care': 'cura-di-se', family: 'famiglia' },
+  tool: { 'how-often': 'ogni-quanto', 'next-due': 'calcolatore-scadenze' },
+};
+
+const NL: SlugSet = {
+  section: { features: 'functies', 'use-cases': 'ideeen', compare: 'vergelijken', support: 'support' },
+  useCase: { chores: 'huishouden', bills: 'rekeningen', pets: 'huisdieren', 'home-maintenance': 'onderhoud-huis', 'car-maintenance': 'auto-onderhoud', plants: 'planten', 'self-care': 'zelfzorg', family: 'gezin' },
+  tool: { 'how-often': 'hoe-vaak', 'next-due': 'vervaldatum-berekenen' },
+};
+
+const PL: SlugSet = {
+  section: { features: 'funkcje', 'use-cases': 'pomysly', compare: 'porownanie', support: 'pomoc' },
+  useCase: { chores: 'obowiazki-domowe', bills: 'rachunki', pets: 'zwierzeta', 'home-maintenance': 'utrzymanie-domu', 'car-maintenance': 'serwis-samochodu', plants: 'rosliny', 'self-care': 'dbanie-o-siebie', family: 'rodzina' },
+  tool: { 'how-often': 'jak-czesto', 'next-due': 'kalkulator-terminow' },
+};
+
+const TR: SlugSet = {
+  section: { features: 'ozellikler', 'use-cases': 'fikirler', compare: 'karsilastirma', support: 'destek' },
+  useCase: { chores: 'ev-isleri', bills: 'faturalar', pets: 'evcil-hayvanlar', 'home-maintenance': 'ev-bakimi', 'car-maintenance': 'arac-bakimi', plants: 'bitkiler', 'self-care': 'oz-bakim', family: 'aile' },
+  tool: { 'how-often': 'ne-siklikla', 'next-due': 'tarih-hesaplama' },
+};
+
+const SV: SlugSet = {
+  section: { features: 'funktioner', 'use-cases': 'ideer', compare: 'jamfor', support: 'support' },
+  useCase: { chores: 'hushallssysslor', bills: 'rakningar', pets: 'husdjur', 'home-maintenance': 'hemunderhall', 'car-maintenance': 'bilunderhall', plants: 'vaxter', 'self-care': 'egenvard', family: 'familj' },
+  tool: { 'how-often': 'hur-ofta', 'next-due': 'datumraknare' },
+};
+
+const DA: SlugSet = {
+  section: { features: 'funktioner', 'use-cases': 'ideer', compare: 'sammenlign', support: 'support' },
+  useCase: { chores: 'husarbejde', bills: 'regninger', pets: 'kaeledyr', 'home-maintenance': 'boligvedligeholdelse', 'car-maintenance': 'bilvedligeholdelse', plants: 'planter', 'self-care': 'egenomsorg', family: 'familie' },
+  tool: { 'how-often': 'hvor-ofte', 'next-due': 'datoberegner' },
+};
+
+const NB: SlugSet = {
+  section: { features: 'funksjoner', 'use-cases': 'ideer', compare: 'sammenlign', support: 'support' },
+  useCase: { chores: 'husarbeid', bills: 'regninger', pets: 'kjaeledyr', 'home-maintenance': 'husvedlikehold', 'car-maintenance': 'bilvedlikehold', plants: 'planter', 'self-care': 'egenomsorg', family: 'familie' },
+  tool: { 'how-often': 'hvor-ofte', 'next-due': 'datokalkulator' },
+};
+
 const SLUGS: Record<Locale, SlugSet> = {
   'en-US': EN, 'en-GB': EN, 'en-AU': EN, 'en-CA': EN,
   de: DE, es: ES_MX, 'es-ES': ES, fr: FR, 'fr-CA': FR,
   ja: EN, ko: EN, ru: EN, 'zh-Hans': EN, 'zh-Hant': EN,
   'pt-BR': PT_BR, 'pt-PT': PT_PT,
+  da: DA, it: IT, nb: NB, nl: NL, pl: PL, sv: SV, tr: TR,
 };
 
 /** Path segments (no locale prefix) for a page in a locale. */
