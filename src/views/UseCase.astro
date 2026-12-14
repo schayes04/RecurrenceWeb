@@ -34,7 +34,7 @@ const u = c.useCases[id];
     <div class="cards">
       {u.related.map((r) => <a class="card" href={pathFor(`use-case/${r}`, locale)}><strong>{c.useCases[r].name}</strong><span>{c.useCases[r].blurb}</span></a>)}
     </div>
-    <p style="margin-top:20px"><a href={pathFor('use-cases', locale)}>{c.labels.allUseCases} →</a></p>
+    <p style="margin-top:20px"><a href={pathFor('use-cases', locale)}>{c.labels.allUseCases} <span class="arr" aria-hidden="true">→</span></a></p>
   </div>
 </section>
 <CtaBand locale={locale} title={c.home.heroAccentBefore + c.home.heroAccent + c.home.heroAccentAfter} body={c.home.freeBody} />

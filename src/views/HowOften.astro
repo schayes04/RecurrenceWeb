@@ -38,7 +38,7 @@ const groups = AREAS.map((area) => ({ area, entries: GUIDE.filter((e) => e.area 
                 <h3>{item.name}</h3>
                 <p class="often">{item.often}</p>
                 <p class="note">{item.note}</p>
-                <a href={`${calc}?every=${e.every}&unit=${e.unit}&task=${e.id}`}>{g.nextDate} →</a>
+                <a href={`${calc}?every=${e.every}&unit=${e.unit}&task=${e.id}`}>{g.nextDate} <span class="arr" aria-hidden="true">→</span></a>
               </li>
             );
           })}

@@ -49,8 +49,8 @@ p { margin: 0; }
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; border-radius: 4px; }
 
 .container { max-width: var(--max); margin: 0 auto; padding-inline: var(--gutter); }
-.skip { position: absolute; left: -9999px; top: 0; background: var(--gold); color: var(--ink); padding: 12px 16px; z-index: 100; font-weight: 600; }
-.skip:focus { left: 12px; top: 12px; }
+.skip { position: absolute; inset-inline-start: 12px; top: -100px; background: var(--gold); color: var(--ink); padding: 12px 16px; z-index: 100; font-weight: 600; }
+.skip:focus { top: 12px; }
 
 /* Dark band (hero, footer, reviews) */
 .dark { background: var(--ink); color: var(--on-dark); }
@@ -76,12 +76,13 @@ p { margin: 0; }
 .lang summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 8px 14px; border: 1px solid var(--navy-line); border-radius: 999px; color: var(--on-dark-muted); font-size: 14px; }
 .lang summary::-webkit-details-marker { display: none; }
 .site-header.light .lang summary { border-color: var(--line); color: var(--muted); }
-.lang ul { position: absolute; right: 0; top: calc(100% + 6px); z-index: 20; list-style: none; margin: 0; padding: 8px; background: #fff; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 16px 40px rgba(20, 34, 45, .16); min-width: 220px; max-height: 70vh; overflow: auto; }
+.lang ul { position: absolute; inset-inline-end: 0; top: calc(100% + 6px); z-index: 20; list-style: none; margin: 0; padding: 8px; background: #fff; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 16px 40px rgba(20, 34, 45, .16); min-width: 220px; max-height: 70vh; overflow: auto; }
 .lang li a { display: block; padding: 9px 12px; border-radius: 8px; color: var(--ink) !important; text-decoration: none; font-size: 15px; }
 .lang li a:hover { background: var(--bg-soft); }
 .lang li a[aria-current='true'] { font-weight: 700; }
 /* Two columns on wider screens so every language fits without scrolling. */
-@media (min-width: 720px) { .lang ul { columns: 2; column-gap: 4px; min-width: 460px; max-height: none; } .lang li { break-inside: avoid; } }
+@media (min-width: 720px) { .lang ul { columns: 2; column-gap: 4px; min-width: 460px; } .lang li { break-inside: avoid; } }
+@media (min-width: 1000px) { .lang ul { columns: 3; min-width: 640px; max-height: none; } }
 
 /* Buttons */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 12px 22px; border-radius: 12px; font-weight: 600; font-size: 17px; text-decoration: none; white-space: nowrap; }
@@ -157,7 +158,7 @@ body:lang(zh) .hero h1 em { white-space: nowrap; }
 .page-head .lead { color: var(--on-dark-muted); }
 .crumbs { font-size: 14px; color: var(--on-dark-quiet); margin-bottom: 18px; }
 .crumbs ol { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0; }
-.crumbs li:not(:last-child)::after { content: '/'; margin-left: 6px; color: var(--on-dark-quiet); }
+.crumbs li:not(:last-child)::after { content: '/'; margin-inline-start: 6px; color: var(--on-dark-quiet); }
 .crumbs a { color: var(--on-dark-muted) !important; text-decoration: none; }
 
 /* Sample task list (mirrors the app's rows) */
@@ -180,7 +181,7 @@ body:lang(zh) .hero h1 em { white-space: nowrap; }
 /* Comparison table */
 .table-wrap { overflow-x: auto; margin-top: 28px; border: 1px solid var(--line); border-radius: var(--radius); }
 table { width: 100%; border-collapse: collapse; min-width: 520px; font-size: 16px; }
-th, td { text-align: left; padding: 14px 18px; border-bottom: 1px solid var(--line); }
+th, td { text-align: start; padding: 14px 18px; border-bottom: 1px solid var(--line); }
 thead th { background: var(--bg-soft); font-weight: 600; }
 tbody tr:last-child td { border-bottom: 0; }
 
@@ -216,7 +217,7 @@ tbody tr:last-child td { border-bottom: 0; }
 .guide-search input { width: 100%; min-height: 52px; padding: 12px 18px; border: 0; border-radius: 14px; font: inherit; font-size: 17px; color: var(--ink); background: #fff; }
 .guide.section { padding-top: clamp(32px, 5vw, 56px); }
 .jump { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 15px; }
-.jump span { color: var(--muted); margin-right: 4px; }
+.jump span { color: var(--muted); margin-inline-end: 4px; }
 .jump a { padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); text-decoration: none; }
 .jump a:hover { border-color: var(--blue); color: var(--ink); }
 .guide-area { margin-top: clamp(36px, 5vw, 56px); scroll-margin-top: 16px; }
@@ -260,8 +261,8 @@ tbody tr:last-child td { border-bottom: 0; }
 .calc-result .remind { margin-top: auto; padding-top: 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 16px; }
 .calc-result .remind p { font-weight: 600; }
 .popular { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 12px; margin-top: 28px; }
-button.card { width: 100%; font: inherit; text-align: left; cursor: pointer; }
-.steps { margin: 20px 0 0; padding-left: 1.4em; display: grid; gap: 10px; font-size: 18px; }
+button.card { width: 100%; font: inherit; text-align: start; cursor: pointer; }
+.steps { margin: 20px 0 0; padding-inline-start: 1.4em; display: grid; gap: 10px; font-size: 18px; }
 .steps li::marker { color: var(--link); font-weight: 700; }
 @media (max-width: 640px) {
   .guide-list { gap: 12px; }
@@ -301,3 +302,15 @@ button.card { width: 100%; font: inherit; text-align: left; cursor: pointer; }
 }
 /* Turkish uppercasing turns the i in iPhone and iPad into İ, so labels stay as written. */
 :lang(tr) .eyebrow, :lang(tr) .kicker { text-transform: none; }
+/* Arabic, Hebrew, Thai and Devanagari: system fonts take over from Inter for those
+   letters. Letter-spacing breaks Arabic joining and crowds the others, and taller
+   lines leave room for their marks. */
+body.script-arabic, body.script-hebrew, body.script-thai, body.script-devanagari { letter-spacing: 0; }
+body.script-arabic *, body.script-hebrew *, body.script-thai *, body.script-devanagari * { letter-spacing: 0 !important; }
+body.script-arabic h1, body.script-arabic h2, body.script-arabic h3,
+body.script-thai h1, body.script-thai h2, body.script-thai h3,
+body.script-devanagari h1, body.script-devanagari h2, body.script-devanagari h3,
+body.script-hebrew h1, body.script-hebrew h2, body.script-hebrew h3 { line-height: 1.35; }
+body.script-thai, body.script-devanagari { line-height: 1.7; }
+/* Arrows after links point the way the text reads. */
+[dir='rtl'] .arr { display: inline-block; transform: scaleX(-1); }

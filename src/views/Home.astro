@@ -47,7 +47,7 @@ const ui = UI[locale];
       <h2>{h.historyTitle}</h2>
       <p class="prose">{h.historyBody}</p>
       <ul class="dots">{h.bullets.map((b) => <li>{b}</li>)}</ul>
-      <p style="margin-top:24px"><a href={pathFor('features', locale)}>{c.labels.readMore} →</a></p>
+      <p style="margin-top:24px"><a href={pathFor('features', locale)}>{c.labels.readMore} <span class="arr" aria-hidden="true">→</span></a></p>
     </div>
   </div>
 </section>

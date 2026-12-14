@@ -1,5 +1,5 @@
 // Route table: every page key and its URL path in each locale.
-// Latin-script locales get translated slugs; ja, ko, ru and zh use the English
+// Latin-script locales get translated slugs; ar, el, he, hi, ja, ko, ru, th, uk and zh use the English
 // slugs so links stay readable when shared (Google indexes either form).
 
 import { LOCALES, DEFAULT_LOCALE, localeInfo, type Locale } from './locales';
@@ -116,12 +116,74 @@ const NB: SlugSet = {
   tool: { 'how-often': 'hvor-ofte', 'next-due': 'datokalkulator' },
 };
 
+const CA: SlugSet = {
+  section: { features: 'funcions', 'use-cases': 'idees', compare: 'comparar', support: 'suport' },
+  useCase: { chores: 'tasques-de-casa', bills: 'factures', pets: 'mascotes', 'home-maintenance': 'manteniment-de-casa', 'car-maintenance': 'manteniment-del-cotxe', plants: 'plantes', 'self-care': 'autocura', family: 'familia' },
+  tool: { 'how-often': 'cada-quant', 'next-due': 'calculadora-de-dates' },
+};
+
+const CS: SlugSet = {
+  section: { features: 'funkce', 'use-cases': 'napady', compare: 'srovnani', support: 'podpora' },
+  useCase: { chores: 'domaci-prace', bills: 'platby', pets: 'mazlicci', 'home-maintenance': 'udrzba-domu', 'car-maintenance': 'udrzba-auta', plants: 'rostliny', 'self-care': 'pece-o-sebe', family: 'rodina' },
+  tool: { 'how-often': 'jak-casto', 'next-due': 'kalkulacka-terminu' },
+};
+
+const FI: SlugSet = {
+  section: { features: 'ominaisuudet', 'use-cases': 'ideat', compare: 'vertailu', support: 'tuki' },
+  useCase: { chores: 'kotityot', bills: 'laskut', pets: 'lemmikit', 'home-maintenance': 'kodin-huolto', 'car-maintenance': 'auton-huolto', plants: 'kasvit', 'self-care': 'itsestaan-huolehtiminen', family: 'perhe' },
+  tool: { 'how-often': 'kuinka-usein', 'next-due': 'paivamaaralaskuri' },
+};
+
+const FIL: SlugSet = {
+  section: { features: 'mga-feature', 'use-cases': 'mga-ideya', compare: 'paghahambing', support: 'suporta' },
+  useCase: { chores: 'gawaing-bahay', bills: 'mga-bayarin', pets: 'alagang-hayop', 'home-maintenance': 'pagpapanatili-ng-bahay', 'car-maintenance': 'pagpapanatili-ng-sasakyan', plants: 'halaman', 'self-care': 'pangangalaga-sa-sarili', family: 'pamilya' },
+  tool: { 'how-often': 'gaano-kadalas', 'next-due': 'kalkulador-ng-petsa' },
+};
+
+const HU: SlugSet = {
+  section: { features: 'funkciok', 'use-cases': 'otletek', compare: 'osszehasonlitas', support: 'tamogatas' },
+  useCase: { chores: 'hazimunka', bills: 'szamlak', pets: 'haziallatok', 'home-maintenance': 'otthon-karbantartas', 'car-maintenance': 'auto-karbantartas', plants: 'novenyek', 'self-care': 'ontodondoskodas', family: 'csalad' },
+  tool: { 'how-often': 'milyen-gyakran', 'next-due': 'datumkalkulator' },
+};
+
+const ID: SlugSet = {
+  section: { features: 'fitur', 'use-cases': 'ide', compare: 'bandingkan', support: 'dukungan' },
+  useCase: { chores: 'pekerjaan-rumah', bills: 'tagihan', pets: 'hewan-peliharaan', 'home-maintenance': 'perawatan-rumah', 'car-maintenance': 'perawatan-mobil', plants: 'tanaman', 'self-care': 'perawatan-diri', family: 'keluarga' },
+  tool: { 'how-often': 'seberapa-sering', 'next-due': 'kalkulator-tanggal' },
+};
+
+const MS: SlugSet = {
+  section: { features: 'ciri', 'use-cases': 'idea', compare: 'bandingkan', support: 'sokongan' },
+  useCase: { chores: 'kerja-rumah', bills: 'bil', pets: 'haiwan-peliharaan', 'home-maintenance': 'penyelenggaraan-rumah', 'car-maintenance': 'penyelenggaraan-kereta', plants: 'tumbuhan', 'self-care': 'penjagaan-diri', family: 'keluarga' },
+  tool: { 'how-often': 'berapa-kerap', 'next-due': 'kalkulator-tarikh' },
+};
+
+const RO: SlugSet = {
+  section: { features: 'functii', 'use-cases': 'idei', compare: 'comparatie', support: 'asistenta' },
+  useCase: { chores: 'treburi-casnice', bills: 'facturi', pets: 'animale', 'home-maintenance': 'intretinerea-casei', 'car-maintenance': 'intretinerea-masinii', plants: 'plante', 'self-care': 'ingrijire-personala', family: 'familie' },
+  tool: { 'how-often': 'cat-de-des', 'next-due': 'calculator-de-date' },
+};
+
+const SK: SlugSet = {
+  section: { features: 'funkcie', 'use-cases': 'napady', compare: 'porovnanie', support: 'podpora' },
+  useCase: { chores: 'domace-prace', bills: 'platby', pets: 'zvierata', 'home-maintenance': 'udrzba-domu', 'car-maintenance': 'udrzba-auta', plants: 'rastliny', 'self-care': 'starostlivost-o-seba', family: 'rodina' },
+  tool: { 'how-often': 'ako-casto', 'next-due': 'kalkulacka-terminov' },
+};
+
+const VI: SlugSet = {
+  section: { features: 'tinh-nang', 'use-cases': 'y-tuong', compare: 'so-sanh', support: 'ho-tro' },
+  useCase: { chores: 'viec-nha', bills: 'hoa-don', pets: 'thu-cung', 'home-maintenance': 'bao-tri-nha', 'car-maintenance': 'bao-duong-xe', plants: 'cay-trong', 'self-care': 'cham-soc-ban-than', family: 'gia-dinh' },
+  tool: { 'how-often': 'bao-lau-mot-lan', 'next-due': 'tinh-ngay-den-han' },
+};
+
 const SLUGS: Record<Locale, SlugSet> = {
   'en-US': EN, 'en-GB': EN, 'en-AU': EN, 'en-CA': EN,
   de: DE, es: ES_MX, 'es-ES': ES, fr: FR, 'fr-CA': FR,
   ja: EN, ko: EN, ru: EN, 'zh-Hans': EN, 'zh-Hant': EN,
   'pt-BR': PT_BR, 'pt-PT': PT_PT,
   da: DA, it: IT, nb: NB, nl: NL, pl: PL, sv: SV, tr: TR,
+  ca: CA, cs: CS, fi: FI, fil: FIL, hu: HU, id: ID, ms: MS, ro: RO, sk: SK, vi: VI,
+  ar: EN, el: EN, he: EN, hi: EN, th: EN, uk: EN,
 };
 
 /** Path segments (no locale prefix) for a page in a locale. */

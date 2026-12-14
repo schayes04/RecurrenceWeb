@@ -28,6 +28,22 @@ import tr from './tr';
 import sv from './sv';
 import da from './da';
 import nb from './nb';
+import th from './th';
+import hi from './hi';
+import he from './he';
+import ar from './ar';
+import uk from './uk';
+import el from './el';
+import vi from './vi';
+import fil from './fil';
+import ms from './ms';
+import id from './id';
+import ro from './ro';
+import hu from './hu';
+import fi from './fi';
+import sk from './sk';
+import cs from './cs';
+import ca from './ca';
 
 const CONTENT: Partial<Record<Locale, SiteContent>> = {
   'en-US': enUS,
@@ -53,6 +69,22 @@ const CONTENT: Partial<Record<Locale, SiteContent>> = {
   sv,
   da,
   nb,
+  ca,
+  cs,
+  sk,
+  fi,
+  hu,
+  ro,
+  id,
+  ms,
+  fil,
+  vi,
+  el,
+  uk,
+  ar,
+  he,
+  hi,
+  th,
 };
 
 export const hasContent = (locale: Locale): boolean => Boolean(CONTENT[locale]);
