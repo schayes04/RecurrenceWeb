@@ -1,6 +1,8 @@
 // The site locales: one per app localization (Localizable.xcstrings).
 // `prefix` is the URL prefix ('' = site root). `hreflang` lists every code the
 // locale's pages are announced under; the first is the primary one.
+// The UK pages also serve Indian English (en-IN), as on the Progress and Countdowns
+// sites: the app's Indian English is its British English.
 
 export type Locale =
   | 'en-US' | 'en-GB' | 'en-AU' | 'en-CA'
@@ -37,7 +39,7 @@ export const DEFAULT_LOCALE: Locale = 'en-US';
 
 export const LOCALES: LocaleInfo[] = [
   { code: 'en-US', prefix: '', htmlLang: 'en-US', hreflang: ['en-US', 'en'], name: 'English (US)', storefront: 'us', badge: 'en-us', ogLocale: 'en_US', script: 'latin' },
-  { code: 'en-GB', prefix: 'en-gb', htmlLang: 'en-GB', hreflang: ['en-GB'], name: 'English (UK)', storefront: 'gb', badge: 'en-us', ogLocale: 'en_GB', script: 'latin' },
+  { code: 'en-GB', prefix: 'en-gb', htmlLang: 'en-GB', hreflang: ['en-GB', 'en-IN'], name: 'English (UK)', storefront: 'gb', badge: 'en-us', ogLocale: 'en_GB', script: 'latin' },
   { code: 'en-AU', prefix: 'en-au', htmlLang: 'en-AU', hreflang: ['en-AU'], name: 'English (Australia)', storefront: 'au', badge: 'en-us', ogLocale: 'en_AU', script: 'latin' },
   { code: 'en-CA', prefix: 'en-ca', htmlLang: 'en-CA', hreflang: ['en-CA'], name: 'English (Canada)', storefront: 'ca', badge: 'en-us', ogLocale: 'en_CA', script: 'latin' },
   { code: 'ar', prefix: 'ar', htmlLang: 'ar', hreflang: ['ar'], name: 'العربية', storefront: 'sa', badge: 'ar-ar', ogLocale: 'ar_AR', script: 'arabic', rtl: true },
