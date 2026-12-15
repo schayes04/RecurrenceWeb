@@ -34,3 +34,13 @@
 /zh-hant/press/                   /press/Recurrence_Press_Kit.zip  301
 /zh-hant/press                    /press/Recurrence_Press_Kit.zip  301
 /index.html                       /        301
+# Dec 15: URLs match countdowns-app.com. Spain moved from /es-es/ to /es/,
+# Latin America from /es/ to /es-mx/, and Portugal from /pt-pt/ to /pt/.
+# Latin American pages whose slugs Spain doesn't share go to /es-mx/; the rest
+# of /es/ is now the Spain copy.
+/es/ideas/quehaceres/             /es-mx/ideas/quehaceres/  301
+/es/ideas/quehaceres              /es-mx/ideas/quehaceres/  301
+/es/ideas/mantenimiento-del-auto/ /es-mx/ideas/mantenimiento-del-auto/  301
+/es/ideas/mantenimiento-del-auto  /es-mx/ideas/mantenimiento-del-auto/  301
+/es-es/*                          /es/:splat  301
+/pt-pt/*                          /pt/:splat  301
