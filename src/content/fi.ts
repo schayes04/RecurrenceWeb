@@ -36,7 +36,6 @@ const fi: SiteContent = {
       { q: 'Miten Recurrence eroaa tehtävälistasta?', a: 'Tehtävälista unohtaa tehtävän, kun ruksaat sen. Recurrence ajoittaa seuraavan kerran ja tallentaa jokaisen suorituksen muistiinpanoineen, joten tiedät aina, milloin teit jotain viimeksi.' },
       { q: 'Voinko jakaa tehtäviä perheen kanssa?', a: 'Voit. Jaa mikä tahansa tehtävä iCloudin kautta, niin kutsutut voivat myös merkitä sen tehdyksi. Jokaisen tehtävän historia näyttää, kuka sen teki ja milloin.' },
       { q: 'Mitä jos tehtävä jää tekemättä?', a: 'Se siirtyy myöhässä oleviin ja muistuttaa edelleen. Jos tehtävän pitää vain alkaa alusta, kun teet sen, valitse toisto viimeisestä kerrasta, niin väliin jääneet viikot eivät kasaannu.' },
-      { q: 'Onko sovellus suomeksi?', a: 'Ei vielä. Tämä sivusto on suomeksi, mutta sovellus on toistaiseksi englanniksi.' },
     ],
   },
 

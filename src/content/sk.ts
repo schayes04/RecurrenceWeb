@@ -36,7 +36,6 @@ const sk: SiteContent = {
       { q: 'Čím sa Recurrence líši od zoznamu úloh?', a: 'Zoznam úloh na úlohu zabudne, keď ju odškrtnete. Recurrence naplánuje ďalší termín a uloží každé splnenie aj s poznámkami, takže vždy viete, kedy ste niečo robili naposledy.' },
       { q: 'Môžem úlohy zdieľať s rodinou?', a: 'Áno. Zdieľajte ľubovoľnú úlohu cez iCloud a pozvaní ju môžu tiež odškrtávať. História každej úlohy ukazuje, kto ju splnil a kedy.' },
       { q: 'Čo ak úlohu nestihnem?', a: 'Presunie sa medzi oneskorené a ďalej vám ju pripomína. Pri úlohách, ktoré majú jednoducho začať odznova, keď ich urobíte, zvoľte opakovanie od posledného splnenia, aby sa zmeškané týždne nehromadili.' },
-      { q: 'Je aplikácia v slovenčine?', a: 'Zatiaľ nie. Tento web je v slovenčine, ale aplikácia je zatiaľ v angličtine.' },
     ],
   },
 

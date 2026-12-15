@@ -36,7 +36,6 @@ const ms: SiteContent = {
       { q: 'Apakah beza Recurrence dengan senarai tugasan biasa?', a: 'Senarai tugasan melupakan tugasan sebaik sahaja anda menandanya. Recurrence menjadualkan kali seterusnya dan menyimpan setiap penyiapan bersama nota, jadi anda sentiasa tahu bila kali terakhir anda melakukan sesuatu.' },
       { q: 'Bolehkah saya berkongsi tugasan dengan keluarga?', a: 'Boleh. Kongsi mana-mana tugasan melalui iCloud, dan orang yang anda jemput juga boleh menandanya. Sejarah setiap tugasan menunjukkan siapa yang melakukannya dan bila.' },
       { q: 'Bagaimana jika saya terlepas tugasan?', a: 'Ia berpindah ke senarai lewat dan terus mengingatkan anda. Untuk tugasan yang hanya perlu bermula semula apabila dibuat, pilih ulang sejak kali terakhir siap supaya minggu yang terlepas tidak bertimbun.' },
-      { q: 'Adakah aplikasi ini dalam bahasa Melayu?', a: 'Belum lagi. Laman web ini dalam bahasa Melayu, tetapi buat masa ini aplikasinya dalam bahasa Inggeris.' },
     ],
   },
 

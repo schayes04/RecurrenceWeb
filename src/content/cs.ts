@@ -36,7 +36,6 @@ const cs: SiteContent = {
       { q: 'Čím se Recurrence liší od seznamu úkolů?', a: 'Seznam úkolů na úkol zapomene, jakmile ho odškrtnete. Recurrence naplánuje další termín a uloží každé splnění i s poznámkami, takže vždy víte, kdy jste něco dělali naposledy.' },
       { q: 'Můžu úkoly sdílet s rodinou?', a: 'Ano. Sdílejte libovolný úkol přes iCloud a pozvaní ho můžou také odškrtávat. Historie každého úkolu ukazuje, kdo ho splnil a kdy.' },
       { q: 'Co když úkol nestihnu?', a: 'Přesune se mezi zpožděné a dál vám ho připomíná. U úkolů, které mají jednoduše začít znovu, až je uděláte, zvolte opakování od posledního splnění, aby se zmeškané týdny nehromadily.' },
-      { q: 'Je aplikace v češtině?', a: 'Zatím ne. Tento web je v češtině, ale aplikace je prozatím v angličtině.' },
     ],
   },
 

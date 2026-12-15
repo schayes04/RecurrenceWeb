@@ -36,7 +36,6 @@ const vi: SiteContent = {
       { q: 'Recurrence khác danh sách việc cần làm thế nào?', a: 'Danh sách việc cần làm quên việc ngay khi bạn đánh dấu xong. Recurrence lên lịch lần tiếp theo và lưu mỗi lần hoàn thành kèm ghi chú, nên bạn luôn biết lần cuối mình làm là khi nào.' },
       { q: 'Tôi có thể chia sẻ việc với gia đình không?', a: 'Có. Chia sẻ bất kỳ việc nào qua iCloud, và người được mời cũng có thể đánh dấu hoàn thành. Lịch sử của mỗi việc cho thấy ai đã làm và khi nào.' },
       { q: 'Nếu tôi lỡ một việc thì sao?', a: 'Việc đó chuyển sang mục quá hạn và tiếp tục nhắc bạn. Với những việc chỉ cần bắt đầu lại khi bạn làm, hãy chọn lặp từ lần hoàn thành gần nhất để các tuần bị lỡ không dồn lại.' },
-      { q: 'Ứng dụng có tiếng Việt không?', a: 'Chưa có. Trang web này bằng tiếng Việt, nhưng hiện tại ứng dụng vẫn bằng tiếng Anh.' },
     ],
   },
 

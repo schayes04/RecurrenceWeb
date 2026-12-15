@@ -36,7 +36,6 @@ const ro: SiteContent = {
       { q: 'Prin ce e diferit Recurrence de o listă de sarcini?', a: 'O listă de sarcini uită sarcina imediat ce o bifezi. Recurrence programează următoarea dată și salvează fiecare finalizare cu note, așa că știi mereu când ai făcut ceva ultima dată.' },
       { q: 'Pot partaja sarcini cu familia?', a: 'Da. Partajează orice sarcină prin iCloud, iar cei invitați o pot bifa și ei. Istoricul fiecărei sarcini arată cine a făcut-o și când.' },
       { q: 'Ce se întâmplă dacă ratez o sarcină?', a: 'Trece la cele întârziate și continuă să-ți amintească. Pentru sarcinile care trebuie doar să reînceapă când le faci, alege repetarea de la ultima finalizare, ca săptămânile ratate să nu se adune.' },
-      { q: 'Aplicația e în română?', a: 'Încă nu. Acest site e în română, dar aplicația e deocamdată în engleză.' },
     ],
   },
 

@@ -36,7 +36,6 @@ const id: SiteContent = {
       { q: 'Apa bedanya Recurrence dengan daftar tugas biasa?', a: 'Daftar tugas melupakan tugas begitu kamu mencentangnya. Recurrence menjadwalkan waktu berikutnya dan menyimpan setiap penyelesaian beserta catatannya, jadi kamu selalu tahu kapan terakhir mengerjakan sesuatu.' },
       { q: 'Bisakah saya berbagi tugas dengan keluarga?', a: 'Bisa. Bagikan tugas apa pun lewat iCloud, dan orang yang kamu undang juga bisa mencentangnya. Riwayat setiap tugas menunjukkan siapa yang mengerjakan dan kapan.' },
       { q: 'Bagaimana kalau saya melewatkan tugas?', a: 'Tugas itu pindah ke daftar terlambat dan terus mengingatkan. Untuk tugas yang cukup dimulai ulang saat dikerjakan, pilih berulang sejak terakhir selesai agar minggu yang terlewat tidak menumpuk.' },
-      { q: 'Apakah aplikasinya tersedia dalam bahasa Indonesia?', a: 'Belum. Situs ini berbahasa Indonesia, tetapi untuk sementara aplikasinya masih berbahasa Inggris.' },
     ],
   },
 

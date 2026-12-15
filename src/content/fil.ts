@@ -37,7 +37,6 @@ const fil: SiteContent = {
       { q: 'Paano naiiba ang Recurrence sa karaniwang to-do list?', a: 'Kinakalimutan ng to-do list ang gawain kapag na-check mo na. Iniiskedyul ng Recurrence ang susunod na beses at sine-save ang bawat pagkumpleto kasama ang mga tala, kaya lagi mong alam kung kailan mo huling ginawa ang isang bagay.' },
       { q: 'Puwede ko bang ibahagi ang mga gawain sa pamilya?', a: 'Oo. Ibahagi ang kahit anong gawain sa iCloud, at puwede rin itong i-check ng mga inimbitahan mo. Ipinapakita ng kasaysayan ng bawat gawain kung sino ang gumawa at kailan.' },
       { q: 'Paano kung makaligtaan ko ang isang gawain?', a: 'Lilipat ito sa mga overdue at patuloy kang papaalalahanan. Para sa mga gawaing dapat lang magsimula ulit kapag ginawa mo, piliin ang pag-ulit mula sa huling pagkumpleto para hindi magpatong-patong ang mga linggong nalaktawan.' },
-      { q: 'Nasa Filipino ba ang app?', a: 'Hindi pa. Nasa Filipino ang website na ito, pero nasa English muna ang app sa ngayon.' },
     ],
   },
 

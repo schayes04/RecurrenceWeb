@@ -36,7 +36,6 @@ const hu: SiteContent = {
       { q: 'Miben más a Recurrence, mint egy teendőlista?', a: 'A teendőlista elfelejti a feladatot, amint kipipálod. A Recurrence beütemezi a következő alkalmat, és minden elvégzést jegyzetekkel együtt ment, így mindig tudod, mikor csináltál valamit utoljára.' },
       { q: 'Megoszthatom a feladatokat a családommal?', a: 'Igen. Bármelyik feladatot megoszthatod iCloudon, és a meghívottak is kipipálhatják. Minden feladat előzménye mutatja, ki és mikor végezte el.' },
       { q: 'Mi van, ha lemaradok egy feladattal?', a: 'Átkerül a lejártak közé, és tovább emlékeztet. Ha egy feladatnak egyszerűen újra kell indulnia, amikor elvégzed, válaszd az utolsó elvégzéstől számított ismétlést, így nem halmozódnak a kihagyott hetek.' },
-      { q: 'Magyarul is elérhető az app?', a: 'Még nem. Ez a weboldal magyar, de az app egyelőre angol nyelvű.' },
     ],
   },
 

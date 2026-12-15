@@ -36,7 +36,6 @@ const ca: SiteContent = {
       { q: 'En què es diferencia Recurrence d’una llista de tasques?', a: 'Una llista de tasques s’oblida d’una tasca quan la marques. Recurrence programa la vegada següent i desa cada vegada que la completes, amb notes, perquè sempre sàpigues quan vas fer alguna cosa per última vegada.' },
       { q: 'Puc compartir tasques amb la meva família?', a: 'Sí. Comparteix qualsevol tasca per iCloud i les persones que convidis també la podran marcar. L’historial de cada tasca mostra qui l’ha completada i quan.' },
       { q: 'Què passa si em salto una tasca?', a: 'Passa a les endarrerides i et continua avisant. Per a les tasques que simplement han de tornar a començar quan les fas, tria una repetició des de l’última vegada, i les setmanes perdudes no s’acumularan.' },
-      { q: 'L’app està en català?', a: 'Encara no. Aquest web està en català, però l’app es mostra en anglès de moment.' },
     ],
   },
 
