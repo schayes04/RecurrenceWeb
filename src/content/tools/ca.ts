@@ -5,7 +5,7 @@ import type { ToolsContent } from '../types';
 const tools: ToolsContent = {
   howOften: {
     meta: {
-      title: 'Cada quant s’ha de netejar, canviar o revisar? | Tasques',
+      title: 'Cada quant s’ha de netejar, canviar o revisar? | Feines',
       description: 'Cada quant cal rentar els llençols, canviar el raspall o el filtre d’aire, o posar l’antipuces? Els intervals habituals de les coses de cada dia, en un sol lloc.',
     },
     name: 'Cada quant he de…?',
@@ -82,11 +82,11 @@ const tools: ToolsContent = {
     nextDate: 'Data següent',
     disclaimer: 'Són intervals habituals, no normes. Si el fabricant, el veterinari, el dentista o el metge diuen una altra cosa, fes-los cas.',
     ctaTitle: 'Deixa d’endevinar quan ho vas fer',
-    ctaBody: 'Afegeix qualsevol d’aquestes coses a l’app Tasques. T’avisa quan toca i desa cada vegada que ho fas.',
+    ctaBody: 'Afegeix qualsevol d’aquestes coses a l’app Feines. T’avisa quan toca i desa cada vegada que ho fas.',
   },
   nextDue: {
     meta: {
-      title: 'Calculadora de la data següent: quan torna a tocar? | Tasques',
+      title: 'Calculadora de la data següent: quan torna a tocar? | Feines',
       description: 'Indica quan vas fer una cosa per última vegada i cada quant es repeteix, i veuràs la data següent i les que vénen després. Gratis, privat i sense registre.',
     },
     name: 'Calculadora de dates',
@@ -122,8 +122,8 @@ const tools: ToolsContent = {
     popularTitle: 'El que més es controla',
     popularBody: 'Toca’n una per posar-hi l’interval habitual.',
     guideLink: 'Mira tota la guia “Cada quant”',
-    ctaTitle: 'Deixa que l’app Tasques faci els càlculs',
-    ctaBody: 'Marca una tasca com a feta i l’app Tasques calcula la data següent, t’avisa quan toca i recorda cada vegada que la fas.',
+    ctaTitle: 'Deixa que l’app Feines faci els càlculs',
+    ctaBody: 'Marca una tasca com a feta i l’app Feines calcula la data següent, t’avisa quan toca i recorda cada vegada que la fas.',
     howTitle: 'Com es calcula la data següent',
     howSteps: [
       'Es parteix del dia que ho vas fer per última vegada.',
@@ -131,13 +131,13 @@ const tools: ToolsContent = {
       'Si aquell dia no existeix, com el 30 de febrer, la data passa a l’últim dia del mes.',
       'Les dates següents es compten des de la primera, així que una cosa feta el dia 31 queda a final de cada mes.',
     ],
-    howNote: 'L’app Tasques pot repetir una tasca així, comptant des de l’última vegada, o amb un calendari fix, com cada dijous o el dia 1 de cada mes. Cada tasca fa servir el que li va millor.',
+    howNote: 'L’app Feines pot repetir una tasca així, comptant des de l’última vegada, o amb un calendari fix, com cada dijous o el dia 1 de cada mes. Cada tasca fa servir el que li va millor.',
     faqTitle: 'Sobre la calculadora',
     faq: [
       { q: 'He d’indicar el dia que tocava o el dia que ho vaig fer?', a: 'El dia que ho vas fer de debò. Comptant des d’aquí, l’interval entre vegades es manté igual, i això és el que importa per a filtres, medicaments i revisions.' },
       { q: 'Què passa els dies 29, 30 o 31?', a: 'Si el mes següent és més curt, la data passa al seu últim dia. El 31 de gener més un mes és el 28 de febrer, o el 29 en un any de traspàs. Les dates següents tornen al 31 quan el mes en té.' },
       { q: 'El que escric es desa o s’envia?', a: 'No. Les dates es calculen al teu navegador. No es desa ni s’envia res.' },
-      { q: 'Com puc rebre un recordatori quan toqui?', a: 'Afegeix-ho a l’app Tasques a l’iPhone, l’iPad o el Mac. Marca-ho cada vegada i l’app calcula la data següent, t’avisa i desa cada vegada.' },
+      { q: 'Com puc rebre un recordatori quan toqui?', a: 'Afegeix-ho a l’app Feines a l’iPhone, l’iPad o el Mac. Marca-ho cada vegada i l’app calcula la data següent, t’avisa i desa cada vegada.' },
     ],
   },
 };

@@ -328,7 +328,7 @@ const ar: UiStrings = {
 };
 
 const ca: UiStrings = {
-  appName: 'Tasques',
+  appName: 'Feines',
   skipToContent: 'Ves al contingut',
   nav: { features: 'Funcions', useCases: 'Idees', compare: 'Comparar', press: 'Kit de premsa', support: 'Suport' },
   download: 'Descarregar a l’App Store',
@@ -339,8 +339,8 @@ const ca: UiStrings = {
   footer: { policies: 'Privadesa i condicions', support: 'Suport', social: 'Ajuda i xarxes', madeBy: 'Fet per Shayes Apps', track: 'Què pots controlar', tools: 'Eines gratuïtes' },
   notFound: { title: 'No s’ha trobat la pàgina', body: 'La pàgina que buscaves s’ha mogut o no ha existit mai.', home: 'Ves a la pàgina d’inici' },
   breadcrumbHome: 'Inici',
-  opening: 'S’està obrint l’app Tasques…',
-  shared: { title: 'Algú ha compartit tasques amb tu', body: 'Descarrega l’app Tasques i torna a tocar l’enllaç que has rebut per afegir-les.', open: 'Obre a l’app Tasques' },
+  opening: 'S’està obrint l’app Feines…',
+  shared: { title: 'Algú ha compartit tasques amb tu', body: 'Descarrega l’app Feines i torna a tocar l’enllaç que has rebut per afegir-les.', open: 'Obre a l’app Feines' },
 };
 
 const cs: UiStrings = {
@@ -360,7 +360,7 @@ const cs: UiStrings = {
 };
 
 const el: UiStrings = {
-  appName: 'Εργασίες',
+  appName: 'Δουλειές',
   skipToContent: 'Μετάβαση στο περιεχόμενο',
   nav: { features: 'Λειτουργίες', useCases: 'Ιδέες', compare: 'Σύγκριση', press: 'Υλικό Τύπου', support: 'Υποστήριξη' },
   download: 'Λήψη από το App Store',
@@ -371,8 +371,8 @@ const el: UiStrings = {
   footer: { policies: 'Απόρρητο και όροι', support: 'Υποστήριξη', social: 'Βοήθεια και κοινωνικά δίκτυα', madeBy: 'Από τη Shayes Apps', track: 'Τι μπορείτε να παρακολουθείτε', tools: 'Δωρεάν εργαλεία' },
   notFound: { title: 'Η σελίδα δεν βρέθηκε', body: 'Η σελίδα που αναζητάτε έχει μετακινηθεί ή δεν υπήρξε ποτέ.', home: 'Στην αρχική σελίδα' },
   breadcrumbHome: 'Αρχική',
-  opening: 'Άνοιγμα της εφαρμογής Εργασίες…',
-  shared: { title: 'Κάποιος μοιράστηκε εργασίες μαζί σας', body: 'Κατεβάστε την εφαρμογή Εργασίες και πατήστε ξανά τον σύνδεσμο που λάβατε για να τις προσθέσετε.', open: 'Άνοιγμα στην εφαρμογή Εργασίες' },
+  opening: 'Άνοιγμα της εφαρμογής Δουλειές…',
+  shared: { title: 'Κάποιος μοιράστηκε εργασίες μαζί σας', body: 'Κατεβάστε την εφαρμογή Δουλειές και πατήστε ξανά τον σύνδεσμο που λάβατε για να τις προσθέσετε.', open: 'Άνοιγμα στην εφαρμογή Δουλειές' },
 };
 
 const fi: UiStrings = {
