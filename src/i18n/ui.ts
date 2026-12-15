@@ -200,7 +200,7 @@ const zhHant: UiStrings = {
 const zhHK: UiStrings = zhHant;
 
 const it: UiStrings = {
-  appName: 'Attività',
+  appName: 'Da fare',
   skipToContent: 'Vai al contenuto',
   nav: { features: 'Funzionalità', useCases: 'Idee', compare: 'Confronto', press: 'Press kit', support: 'Assistenza' },
   download: 'Scarica su App Store',
@@ -211,8 +211,8 @@ const it: UiStrings = {
   footer: { policies: 'Privacy e termini', support: 'Assistenza', social: 'Aiuto e social', madeBy: 'Creata da Shayes Apps', track: 'Cosa puoi tenere sotto controllo', tools: 'Strumenti gratuiti' },
   notFound: { title: 'Pagina non trovata', body: 'La pagina che cercavi è stata spostata o non è mai esistita.', home: 'Vai alla home' },
   breadcrumbHome: 'Home',
-  opening: 'Apertura dell’app Attività…',
-  shared: { title: 'Qualcuno ha condiviso delle attività con te', body: 'Scarica l’app Attività, poi tocca di nuovo il link che hai ricevuto per aggiungerle.', open: 'Apri nell’app Attività' },
+  opening: 'Apertura dell’app Da fare…',
+  shared: { title: 'Qualcuno ha condiviso delle attività con te', body: 'Scarica l’app Da fare, poi tocca di nuovo il link che hai ricevuto per aggiungerle.', open: 'Apri nell’app Da fare' },
 };
 
 const nl: UiStrings = {

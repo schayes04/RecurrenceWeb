@@ -8,13 +8,13 @@ import tools from './tools/it';
 const it: SiteContent = {
   home: {
     meta: {
-      title: 'Attività: gestisci le attività ricorrenti su iPhone, iPad e Mac',
-      description: 'Faccende, bollette, farmaci per gli animali e manutenzione di casa. Attività ti ricorda le attività ricorrenti e registra ogni volta che le fai. Gratis.',
+      title: 'Da fare: gestisci le attività ricorrenti su iPhone, iPad e Mac',
+      description: 'Faccende, bollette, farmaci per gli animali e manutenzione di casa. L’app Da fare ti ricorda le attività ricorrenti e registra ogni volta che le fai. Gratis.',
     },
     heroAccentBefore: 'Tieni sotto controllo ogni ',
     heroAccent: 'attività ricorrente',
     heroAccentAfter: '',
-    intro: 'Faccende, bollette, farmaci per gli animali e manutenzione di casa. Attività ti avvisa quando qualcosa è in scadenza e ricorda ogni volta che l’hai fatto.',
+    intro: 'Faccende, bollette, farmaci per gli animali e manutenzione di casa. L’app Da fare ti avvisa quando qualcosa è in scadenza e ricorda ogni volta che l’hai fatto.',
     useCasesTitle: 'Un’app per tutto ciò che si ripete',
     useCasesIntro: 'Dal giorno della spazzatura alla visita annuale dal veterinario: ogni attività ha la sua pianificazione e la sua cronologia.',
     historyKicker: 'Cronologia',
@@ -33,7 +33,7 @@ const it: SiteContent = {
     freeBody: 'Gestisci fino a 5 attività gratis. Recurrence Premium sblocca attività illimitate e condivise, con un abbonamento mensile o annuale o con un acquisto a vita una tantum.',
     faqTitle: 'Domande',
     faq: [
-      { q: 'In cosa è diversa Attività da una lista di cose da fare?', a: 'Una lista di cose da fare dimentica un’attività appena la spunti. Attività pianifica la volta successiva e registra ogni completamento, con le note, così sai sempre quando hai fatto qualcosa l’ultima volta.' },
+      { q: 'In cosa è diversa l’app Da fare da una lista di cose da fare?', a: 'Una lista di cose da fare dimentica un’attività appena la spunti. L’app Da fare pianifica la volta successiva e registra ogni completamento, con le note, così sai sempre quando hai fatto qualcosa l’ultima volta.' },
       { q: 'Posso condividere le attività con la mia famiglia?', a: 'Sì. Condividi qualsiasi attività tramite iCloud e le persone che inviti potranno completarla a loro volta. La cronologia di ogni attività mostra chi l’ha completata e quando.' },
       { q: 'Cosa succede se salto un’attività?', a: 'Passa tra quelle in ritardo e continua a ricordartelo. Per le attività che devono semplicemente ripartire quando le fai, scegli una ripetizione che conta dall’ultimo completamento, così le settimane perse non si accumulano.' },
     ],
@@ -41,11 +41,11 @@ const it: SiteContent = {
 
   features: {
     meta: {
-      title: 'Funzionalità: ripetizioni, promemoria e cronologia | Attività',
+      title: 'Funzionalità: ripetizioni, promemoria e cronologia | Da fare',
       description: 'Ripetizioni flessibili, promemoria prima e dopo la scadenza, cronologia completa con note, widget, condivisione con iCloud e sincronizzazione tra iPhone, iPad e Mac.',
     },
     h1: 'Tutto quello che ti serve per stare al passo con ciò che si ripete',
-    intro: 'Attività nasce da un’idea: un’attività ricorrente non è mai finita davvero. Torna, e conviene sapere quando l’hai fatta l’ultima volta.',
+    intro: 'L’app Da fare nasce da un’idea: un’attività ricorrente non è mai finita davvero. Torna, e conviene sapere quando l’hai fatta l’ultima volta.',
     sections: [
       {
         title: 'Ripeti con qualsiasi cadenza',
@@ -76,20 +76,20 @@ const it: SiteContent = {
 
   useCasesHub: {
     meta: {
-      title: 'Faccende, bollette, animali e altro | Attività',
-      description: 'Idee per Attività: faccende, bollette, farmaci per gli animali, manutenzione di casa e auto, piante, cura di sé e famiglia, con liste pronte.',
+      title: 'Faccende, bollette, animali e altro | Da fare',
+      description: 'Idee per l’app Da fare: faccende, bollette, farmaci per gli animali, manutenzione di casa e auto, piante, cura di sé e famiglia, con liste pronte.',
     },
     h1: 'Cosa vuoi tenere sotto controllo?',
-    intro: 'Attività funziona per tutto ciò che si ripete. Ecco i modi più diffusi in cui la usano le persone, ognuno con una lista pronta da cui partire.',
+    intro: 'L’app Da fare funziona per tutto ciò che si ripete. Ecco i modi più diffusi in cui la usano le persone, ognuno con una lista pronta da cui partire.',
   },
 
   useCases: {
     chores: {
-      meta: { title: 'App per le faccende domestiche ricorrenti | Attività', description: 'Spazzatura, bucato e pulizie: Attività gestisce le faccende ricorrenti, ti avvisa alla scadenza e mostra quando le hai fatte l’ultima volta.' },
+      meta: { title: 'App per le faccende domestiche ricorrenti | Da fare', description: 'Spazzatura, bucato e pulizie: l’app Da fare gestisce le faccende ricorrenti, ti avvisa alla scadenza e mostra quando le hai fatte l’ultima volta.' },
       name: 'Faccende domestiche',
       blurb: 'Spazzatura, bucato, pulizie',
       h1: 'Un’app per le faccende che ricorda quando le hai fatte l’ultima volta',
-      intro: 'Alcune faccende hanno un giorno fisso, come la spazzatura il giovedì sera. Altre vanno fatte ogni tanto, come lavare le lenzuola. Attività gestisce entrambe e tiene una cronologia, così nessuno deve tirare a indovinare.',
+      intro: 'Alcune faccende hanno un giorno fisso, come la spazzatura il giovedì sera. Altre vanno fatte ogni tanto, come lavare le lenzuola. L’app Da fare gestisce entrambe e tiene una cronologia, così nessuno deve tirare a indovinare.',
       sampleTitle: 'Una lista di faccende per iniziare',
       sample: [
         { name: 'Porta fuori la spazzatura', schedule: 'Ogni giovedì' },
@@ -106,7 +106,7 @@ const it: SiteContent = {
       related: ['family', 'home-maintenance', 'plants'],
     },
     bills: {
-      meta: { title: 'App promemoria per bollette e abbonamenti | Attività', description: 'Non dimenticare più affitto, carta di credito o rinnovi. Attività ti avvisa prima della scadenza delle bollette e tiene traccia di ogni pagamento.' },
+      meta: { title: 'App promemoria per bollette e abbonamenti | Da fare', description: 'Non dimenticare più affitto, carta di credito o rinnovi. L’app Da fare ti avvisa prima della scadenza delle bollette e tiene traccia di ogni pagamento.' },
       name: 'Bollette e abbonamenti',
       blurb: 'Affitto, carta di credito, rinnovi',
       h1: 'Promemoria per le bollette prima della scadenza, e una traccia dopo',
@@ -126,11 +126,11 @@ const it: SiteContent = {
       related: ['family', 'home-maintenance', 'car-maintenance'],
     },
     pets: {
-      meta: { title: 'Promemoria per farmaci e cura degli animali | Attività', description: 'Ricorda filariosi, antipulci, toelettatura e veterinario. Attività ti avvisa in tempo e registra ogni dose e ogni controllo con note.' },
+      meta: { title: 'Promemoria per farmaci e cura degli animali | Da fare', description: 'Ricorda filariosi, antipulci, toelettatura e veterinario. L’app Da fare ti avvisa in tempo e registra ogni dose e ogni controllo con note.' },
       name: 'Animali',
       blurb: 'Farmaci, toelettatura, veterinario',
       h1: 'Promemoria per la cura degli animali, con una traccia di ogni dose',
-      intro: 'Farmaci mensili, toelettatura ogni qualche settimana e un controllo all’anno: è facile perdere il conto. Attività te li ricorda e li registra uno per uno, così puoi dire al veterinario esattamente quando è stata l’ultima dose.',
+      intro: 'Farmaci mensili, toelettatura ogni qualche settimana e un controllo all’anno: è facile perdere il conto. L’app Da fare te li ricorda e li registra uno per uno, così puoi dire al veterinario esattamente quando è stata l’ultima dose.',
       sampleTitle: 'Una lista per gli animali per iniziare',
       sample: [
         { name: 'Prevenzione filariosi', schedule: 'Ogni mese il 1º' },
@@ -147,11 +147,11 @@ const it: SiteContent = {
       related: ['family', 'chores', 'self-care'],
     },
     'home-maintenance': {
-      meta: { title: 'App per la manutenzione della casa | Attività', description: 'Filtri dell’aria e dell’acqua, rilevatori di fumo e lavori stagionali: Attività ti avvisa quando sono in scadenza e ne tiene un registro.' },
+      meta: { title: 'App per la manutenzione della casa | Da fare', description: 'Filtri dell’aria e dell’acqua, rilevatori di fumo e lavori stagionali: l’app Da fare ti avvisa quando sono in scadenza e ne tiene un registro.' },
       name: 'Manutenzione della casa',
       blurb: 'Filtri, rilevatori di fumo, lavori stagionali',
       h1: 'Promemoria per i lavori di casa che fai solo poche volte l’anno',
-      intro: 'Filtri, rilevatori di fumo e lavori stagionali capitano così di rado che è facile dimenticarli. Attività conta dall’ultima volta che li hai fatti e ti dice quando è di nuovo il momento.',
+      intro: 'Filtri, rilevatori di fumo e lavori stagionali capitano così di rado che è facile dimenticarli. L’app Da fare conta dall’ultima volta che li hai fatti e ti dice quando è di nuovo il momento.',
       sampleTitle: 'Una lista di manutenzione per iniziare',
       sample: [
         { name: 'Cambia il filtro dell’aria', schedule: '3 mesi dopo il completamento' },
@@ -167,11 +167,11 @@ const it: SiteContent = {
       related: ['chores', 'car-maintenance', 'bills'],
     },
     'car-maintenance': {
-      meta: { title: 'App promemoria per la manutenzione dell’auto | Attività', description: 'Cambio dell’olio, pressione delle gomme, tergicristalli: Attività ti avvisa quando la manutenzione è in scadenza e registra chilometri e note.' },
+      meta: { title: 'App promemoria per la manutenzione dell’auto | Da fare', description: 'Cambio dell’olio, pressione delle gomme, tergicristalli: l’app Da fare ti avvisa quando la manutenzione è in scadenza e registra chilometri e note.' },
       name: 'Manutenzione dell’auto',
       blurb: 'Olio, gomme, tergicristalli',
       h1: 'Promemoria per la manutenzione dell’auto, con i chilometri nelle note',
-      intro: 'Cambio dell’olio, controllo delle gomme e tergicristalli nuovi hanno scadenze diverse. Attività li tiene in un unico posto e ricorda cosa hai fatto l’ultima volta.',
+      intro: 'Cambio dell’olio, controllo delle gomme e tergicristalli nuovi hanno scadenze diverse. L’app Da fare li tiene in un unico posto e ricorda cosa hai fatto l’ultima volta.',
       sampleTitle: 'Una lista per l’auto per iniziare',
       sample: [
         { name: 'Cambio dell’olio', schedule: '6 mesi dopo il completamento' },
@@ -188,11 +188,11 @@ const it: SiteContent = {
       related: ['home-maintenance', 'bills', 'family'],
     },
     plants: {
-      meta: { title: 'App promemoria per annaffiare le piante | Attività', description: 'Annaffia ogni pianta con la sua cadenza. Attività ti ricorda quando serve acqua, conta dall’ultima annaffiatura e mostra chi l’ha fatta.' },
+      meta: { title: 'App promemoria per annaffiare le piante | Da fare', description: 'Annaffia ogni pianta con la sua cadenza. L’app Da fare ti ricorda quando serve acqua, conta dall’ultima annaffiatura e mostra chi l’ha fatta.' },
       name: 'Piante e giardino',
       blurb: 'Annaffiare, concimare, rinvasare',
       h1: 'Promemoria per annaffiare che contano dall’ultima annaffiatura',
-      intro: 'Le piante non seguono il calendario. Attività te lo ricorda un certo tempo dopo l’ultima annaffiatura, così se annaffi in ritardo anche la volta successiva si sposta.',
+      intro: 'Le piante non seguono il calendario. L’app Da fare te lo ricorda un certo tempo dopo l’ultima annaffiatura, così se annaffi in ritardo anche la volta successiva si sposta.',
       sampleTitle: 'Una lista per le piante per iniziare',
       sample: [
         { name: 'Annaffia le piante', schedule: '1 settimana dopo il completamento' },
@@ -206,11 +206,11 @@ const it: SiteContent = {
       related: ['chores', 'family', 'home-maintenance'],
     },
     'self-care': {
-      meta: { title: 'Promemoria per parrucchiere, dentista e altro | Attività', description: 'Ricorda parrucchiere, dentista, spazzolino nuovo e vitamine. Attività ti avvisa in tempo e tiene traccia di quando ci sei andato l’ultima volta.' },
+      meta: { title: 'Promemoria per parrucchiere, dentista e altro | Da fare', description: 'Ricorda parrucchiere, dentista, spazzolino nuovo e vitamine. L’app Da fare ti avvisa in tempo e tiene traccia di quando ci sei andato l’ultima volta.' },
       name: 'Cura di sé',
       blurb: 'Capelli, dentista, vitamine',
       h1: 'Promemoria per la cura di sé, per gli appuntamenti che si rimandano',
-      intro: 'Un taglio di capelli ogni sei settimane, il dentista due volte l’anno e uno spazzolino nuovo ogni tre mesi. Attività tiene a mente le date al posto tuo.',
+      intro: 'Un taglio di capelli ogni sei settimane, il dentista due volte l’anno e uno spazzolino nuovo ogni tre mesi. L’app Da fare tiene a mente le date al posto tuo.',
       sampleTitle: 'Una lista per la cura di sé per iniziare',
       sample: [
         { name: 'Taglio di capelli', schedule: '6 settimane dopo il completamento' },
@@ -227,7 +227,7 @@ const it: SiteContent = {
       related: ['pets', 'chores', 'bills'],
     },
     family: {
-      meta: { title: 'App per attività e faccende condivise in famiglia | Attività', description: 'Condividi le attività ricorrenti con la famiglia tramite iCloud. Tutti possono completarle e la cronologia di ogni attività mostra chi l’ha fatta e quando.' },
+      meta: { title: 'App per attività e faccende condivise in famiglia | Da fare', description: 'Condividi le attività ricorrenti con la famiglia tramite iCloud. Tutti possono completarle e la cronologia di ogni attività mostra chi l’ha fatta e quando.' },
       name: 'Attività in famiglia',
       blurb: 'Vedi chi l’ha fatto, e quando',
       h1: 'Attività ricorrenti condivise per tutta la casa',
@@ -239,7 +239,7 @@ const it: SiteContent = {
         { name: 'Prevenzione filariosi', schedule: 'Ogni mese il 1º' },
       ],
       points: [
-        { title: 'Condivisa con iCloud', body: 'Invita i tuoi familiari a qualsiasi attività con la condivisione di iCloud. Serve solo l’app Attività e un account iCloud.' },
+        { title: 'Condivisa con iCloud', body: 'Invita i tuoi familiari a qualsiasi attività con la condivisione di iCloud. Serve solo l’app Da fare e un account iCloud.' },
         { title: 'Vedi chi l’ha fatto', body: 'Ogni completamento di un’attività condivisa mostra chi l’ha segnato.' },
         { title: 'Promemoria per tutti', body: 'Ognuno imposta i promemoria che preferisce.' },
       ],
@@ -254,18 +254,18 @@ const it: SiteContent = {
 
   support: {
     meta: {
-      title: 'Assistenza e aiuto | Attività',
-      description: 'Aiuto per l’app Attività: sincronizzazione, condivisione, promemoria, widget e Premium. Risposte alle domande più comuni e come contattarci.',
+      title: 'Assistenza e aiuto | Da fare',
+      description: 'Aiuto per l’app Da fare: sincronizzazione, condivisione, promemoria, widget e Premium. Risposte alle domande più comuni e come contattarci.',
     },
     h1: 'Come possiamo aiutarti?',
-    intro: 'Le risposte alle domande più comuni sull’app Attività.',
+    intro: 'Le risposte alle domande più comuni sull’app Da fare.',
     contact: { q: 'Hai un’altra domanda?', a: 'Scrivici a support@shayesapps.com.' },
     faqTitle: 'Domande frequenti',
     faq: [
-      { q: 'Le mie attività non si sincronizzano tra i dispositivi.', a: 'Attività si sincronizza tramite iCloud. Su ogni dispositivo controlla di aver effettuato l’accesso a iCloud con lo stesso Apple Account, di essere online e di avere spazio libero su iCloud. Controlla anche che Attività possa usare iCloud nell’app Impostazioni, sotto il tuo nome > iCloud. In Attività, Impostazioni > iCloud mostra lo stato della sincronizzazione. Se ancora non si sincronizza, tocca lì “Condividi rapporto di sincronizzazione” e inviaci il rapporto.' },
-      { q: 'Come condivido le attività con qualcuno?', a: 'Tieni premuta un’attività nella lista e scegli Condividi, oppure tocca il pulsante di condivisione in alto nell’attività. Scegli chi invitare e se può apportare modifiche o solo visualizzare. Le persone che inviti hanno bisogno dell’app Attività e di un account iCloud. Per interrompere la condivisione, apri lo stesso menu, che ora si chiama Condivisione. Se elimini un’attività condivisa, viene eliminata per tutti.' },
-      { q: 'Non ricevo i promemoria.', a: 'Per prima cosa controlla che le notifiche siano consentite per Attività nell’app Impostazioni, sotto Notifiche, e che una modalità Full immersion non le silenzi. In Attività, Impostazioni > Notifiche mostra se il permesso è attivo. Ogni attività ha i suoi promemoria nella sezione Notifiche quando la modifichi: prima della scadenza, il giorno stesso o quando è in ritardo. Impostazioni > Valori predefiniti > Notifiche imposta i promemoria con cui partono le nuove attività. iOS limita il numero di promemoria che un’app può programmare in anticipo, quindi apri Attività ogni tanto perché continuino ad arrivare.' },
-      { q: 'Come ripristino l’acquisto di Premium?', a: 'In Attività vai in Impostazioni, tocca Scopri sul banner di Recurrence Premium, poi tocca Ripristina in fondo alla schermata. Assicurati di aver effettuato l’accesso con l’Apple Account con cui hai acquistato Premium.' },
+      { q: 'Le mie attività non si sincronizzano tra i dispositivi.', a: 'L’app Da fare si sincronizza tramite iCloud. Su ogni dispositivo controlla di aver effettuato l’accesso a iCloud con lo stesso Apple Account, di essere online e di avere spazio libero su iCloud. Controlla anche che l’app Da fare possa usare iCloud nell’app Impostazioni, sotto il tuo nome > iCloud. Nell’app Da fare, Impostazioni > iCloud mostra lo stato della sincronizzazione. Se ancora non si sincronizza, tocca lì “Condividi rapporto di sincronizzazione” e inviaci il rapporto.' },
+      { q: 'Come condivido le attività con qualcuno?', a: 'Tieni premuta un’attività nella lista e scegli Condividi, oppure tocca il pulsante di condivisione in alto nell’attività. Scegli chi invitare e se può apportare modifiche o solo visualizzare. Le persone che inviti hanno bisogno dell’app Da fare e di un account iCloud. Per interrompere la condivisione, apri lo stesso menu, che ora si chiama Condivisione. Se elimini un’attività condivisa, viene eliminata per tutti.' },
+      { q: 'Non ricevo i promemoria.', a: 'Per prima cosa controlla che le notifiche siano consentite per l’app Da fare nell’app Impostazioni, sotto Notifiche, e che una modalità Full immersion non le silenzi. Nell’app Da fare, Impostazioni > Notifiche mostra se il permesso è attivo. Ogni attività ha i suoi promemoria nella sezione Notifiche quando la modifichi: prima della scadenza, il giorno stesso o quando è in ritardo. Impostazioni > Valori predefiniti > Notifiche imposta i promemoria con cui partono le nuove attività. iOS limita il numero di promemoria che un’app può programmare in anticipo, quindi apri l’app Da fare ogni tanto perché continuino ad arrivare.' },
+      { q: 'Come ripristino l’acquisto di Premium?', a: 'Nell’app Da fare vai in Impostazioni, tocca Scopri sul banner di Recurrence Premium, poi tocca Ripristina in fondo alla schermata. Assicurati di aver effettuato l’accesso con l’Apple Account con cui hai acquistato Premium.' },
       { q: 'Posso provare Premium prima?', a: 'Sì. Recurrence Premium include una prova gratuita, indicata su App Store prima di abbonarti.' },
       { q: 'Premium funziona su tutti i miei dispositivi?', a: 'Sì. Un solo acquisto sblocca Premium su iPhone, iPad e Mac, e puoi condividerlo con la famiglia tramite In famiglia.' },
       { q: 'Come disdico l’abbonamento?', a: 'Gli abbonamenti si gestiscono nelle impostazioni del tuo account Apple e puoi disdirli in qualsiasi momento, almeno 24 ore prima del rinnovo successivo.' },
@@ -274,9 +274,9 @@ const it: SiteContent = {
 
   tools,
   screenAlt: {
-    home: 'La lista di Attività su iPhone con attività in ritardo, di oggi e in arrivo',
+    home: 'La lista dell’app Da fare su iPhone con attività in ritardo, di oggi e in arrivo',
     history: 'La cronologia dei completamenti di un’attività con date e note',
-    widgets: 'I widget di Attività nella schermata Home di iPhone',
+    widgets: 'I widget dell’app Da fare nella schermata Home di iPhone',
     add: 'Modifica di un’attività che si ripete 4 settimane dopo l’ultimo completamento',
   },
 

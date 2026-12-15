@@ -6,7 +6,7 @@ import type { ToolsContent } from '../types';
 const tools: ToolsContent = {
   howOften: {
     meta: {
-      title: 'Ogni quanto pulire, cambiare o controllare? | Attività',
+      title: 'Ogni quanto pulire, cambiare o controllare? | Da fare',
       description: 'Ogni quanto cambiare le lenzuola, lo spazzolino o il filtro dell’aria, o dare l’antipulci? Le cadenze tipiche delle cose di tutti i giorni, in un unico posto.',
     },
     name: 'Ogni quanto devo…?',
@@ -83,11 +83,11 @@ const tools: ToolsContent = {
     nextDate: 'Prossima scadenza',
     disclaimer: 'Sono cadenze tipiche, non regole. Se il produttore, il veterinario, il dentista o il medico dicono altro, segui loro.',
     ctaTitle: 'Basta tirare a indovinare quando l’hai fatto',
-    ctaBody: 'Aggiungi una di queste cose all’app Attività. Ti avvisa quando è in scadenza e tiene la cronologia di ogni volta che l’hai fatta.',
+    ctaBody: 'Aggiungi una di queste cose all’app Da fare. Ti avvisa quando è in scadenza e tiene la cronologia di ogni volta che l’hai fatta.',
   },
   nextDue: {
     meta: {
-      title: 'Calcolatore della prossima scadenza | Attività',
+      title: 'Calcolatore della prossima scadenza | Da fare',
       description: 'Inserisci quando hai fatto qualcosa l’ultima volta e ogni quanto si ripete per vedere la prossima scadenza e le date successive. Gratis e senza registrazione.',
     },
     name: 'Calcolatore della prossima scadenza',
@@ -123,8 +123,8 @@ const tools: ToolsContent = {
     popularTitle: 'Cose che si tengono d’occhio spesso',
     popularBody: 'Toccane una per inserire la sua cadenza tipica.',
     guideLink: 'Vedi la guida completa “Ogni quanto”',
-    ctaTitle: 'Lascia fare i conti all’app Attività',
-    ctaBody: 'Segna un’attività come completata e Attività calcola la data successiva, ti avvisa quando è in scadenza e ricorda ogni volta che l’hai fatta.',
+    ctaTitle: 'Lascia fare i conti all’app Da fare',
+    ctaBody: 'Segna un’attività come completata e l’app Da fare calcola la data successiva, ti avvisa quando è in scadenza e ricorda ogni volta che l’hai fatta.',
     howTitle: 'Come si calcola la prossima scadenza',
     howSteps: [
       'Si parte dal giorno in cui l’hai fatto l’ultima volta.',
@@ -132,13 +132,13 @@ const tools: ToolsContent = {
       'Se quel giorno non esiste, come il 30 febbraio, la data passa all’ultimo giorno del mese.',
       'Le date successive si contano dalla prima, così qualcosa fatto il 31 resta a fine mese.',
     ],
-    howNote: 'Attività può ripetere un’attività in questo modo, contando dall’ultima volta che l’hai fatta, oppure in date fisse, come ogni giovedì o il 1º di ogni mese. Ogni attività usa il metodo che le si addice.',
+    howNote: 'L’app Da fare può ripetere un’attività in questo modo, contando dall’ultima volta che l’hai fatta, oppure in date fisse, come ogni giovedì o il 1º di ogni mese. Ogni attività usa il metodo che le si addice.',
     faqTitle: 'Sul calcolatore',
     faq: [
       { q: 'Devo inserire il giorno della scadenza o quello in cui l’ho fatto?', a: 'Il giorno in cui l’hai fatto davvero. Contando da lì l’intervallo tra una volta e l’altra resta uguale, ed è questo che conta per filtri, farmaci e controlli.' },
       { q: 'Cosa succede il 29, il 30 o il 31?', a: 'Se il mese successivo è più corto, la data passa al suo ultimo giorno. Il 31 gennaio più un mese è il 28 febbraio, o il 29 negli anni bisestili. Le date successive tornano al 31 quando il mese lo ha.' },
       { q: 'Quello che inserisco viene salvato o inviato?', a: 'No. Le date vengono calcolate nel tuo browser. Non viene salvato né inviato nulla.' },
-      { q: 'Come ricevo un promemoria alla scadenza?', a: 'Aggiungilo all’app Attività su iPhone, iPad o Mac. Segnalo come completato ogni volta e l’app calcola la data successiva, ti avvisa e tiene la cronologia di ogni volta.' },
+      { q: 'Come ricevo un promemoria alla scadenza?', a: 'Aggiungilo all’app Da fare su iPhone, iPad o Mac. Segnalo come completato ogni volta e l’app calcola la data successiva, ti avvisa e tiene la cronologia di ogni volta.' },
     ],
   },
 };
