@@ -5,7 +5,7 @@ import type { ToolsContent } from '../types';
 const tools: ToolsContent = {
   howOften: {
     meta: {
-      title: 'Cât de des să cureți, să schimbi sau să verifici? | Recurrence',
+      title: 'Cât de des să cureți, să schimbi sau să verifici? | Sarcini',
       description: 'Cât de des speli lenjeria, schimbi periuța sau filtrul de aer ori dai tratament antipurici? Intervalele obișnuite pentru lucrurile de zi cu zi, într-un singur loc.',
     },
     name: 'Cât de des ar trebui…?',
@@ -82,11 +82,11 @@ const tools: ToolsContent = {
     nextDate: 'Data următoare',
     disclaimer: 'Acestea sunt intervale obișnuite, nu reguli. Dacă producătorul, veterinarul, dentistul sau medicul spun altceva, urmează sfatul lor.',
     ctaTitle: 'Nu mai ghici când ai făcut-o',
-    ctaBody: 'Adaugă oricare dintre ele în Recurrence. Îți amintește când e momentul și salvează fiecare dată.',
+    ctaBody: 'Adaugă oricare dintre ele în aplicația Sarcini. Îți amintește când e momentul și salvează fiecare dată.',
   },
   nextDue: {
     meta: {
-      title: 'Calculator de dată următoare: când e din nou? | Recurrence',
+      title: 'Calculator de dată următoare: când e din nou? | Sarcini',
       description: 'Spune când ai făcut ceva ultima dată și cât de des se repetă, și vezi data următoare și pe cele de după. Gratuit, privat și fără înregistrare.',
     },
     name: 'Calculator de date',
@@ -122,8 +122,8 @@ const tools: ToolsContent = {
     popularTitle: 'Cele mai urmărite',
     popularBody: 'Atinge unul ca să completezi intervalul obișnuit.',
     guideLink: 'Vezi tot ghidul „Cât de des”',
-    ctaTitle: 'Lasă Recurrence să calculeze',
-    ctaBody: 'Bifează o sarcină ca făcută, iar Recurrence calculează data următoare, îți amintește și ține minte fiecare dată.',
+    ctaTitle: 'Lasă aplicația Sarcini să calculeze',
+    ctaBody: 'Bifează o sarcină ca făcută, iar aplicația Sarcini calculează data următoare, îți amintește și ține minte fiecare dată.',
     howTitle: 'Cum se calculează data următoare',
     howSteps: [
       'Se pornește de la ziua în care ai făcut-o ultima dată.',
@@ -131,13 +131,13 @@ const tools: ToolsContent = {
       'Dacă ziua aceea nu există, de exemplu 30 februarie, data trece pe ultima zi a lunii.',
       'Datele următoare se numără de la prima, așa că ceva făcut pe 31 rămâne la sfârșitul fiecărei luni.',
     ],
-    howNote: 'Recurrence poate repeta o sarcină așa, de la ultima finalizare, sau după un calendar fix, de exemplu în fiecare joi sau pe 1 ale lunii. Fiecare sarcină folosește ce i se potrivește.',
+    howNote: 'Aplicația Sarcini poate repeta o sarcină așa, de la ultima finalizare, sau după un calendar fix, de exemplu în fiecare joi sau pe 1 ale lunii. Fiecare sarcină folosește ce i se potrivește.',
     faqTitle: 'Despre calculator',
     faq: [
       { q: 'Introduc data scadenței sau ziua în care am făcut-o?', a: 'Ziua în care ai făcut-o de fapt. Numărând de acolo, intervalul dintre ori rămâne același, iar asta contează la filtre, medicamente și controale.' },
       { q: 'Ce se întâmplă pe 29, 30 sau 31?', a: 'Dacă luna următoare e mai scurtă, data trece pe ultima ei zi. 31 ianuarie plus o lună e 28 februarie, sau 29 într-un an bisect. Datele următoare revin pe 31 când luna are această zi.' },
       { q: 'Se salvează sau se trimite ce introduc?', a: 'Nu. Datele se calculează în browserul tău. Nu se salvează și nu se trimite nimic.' },
-      { q: 'Cum primesc un memento când e momentul?', a: 'Adaug-o în Recurrence pe iPhone, iPad sau Mac. Bifeaz-o de fiecare dată, iar aplicația calculează data următoare, îți amintește și salvează fiecare dată.' },
+      { q: 'Cum primesc un memento când e momentul?', a: 'Adaug-o în aplicația Sarcini pe iPhone, iPad sau Mac. Bifeaz-o de fiecare dată, iar aplicația calculează data următoare, îți amintește și salvează fiecare dată.' },
     ],
   },
 };

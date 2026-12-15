@@ -5,7 +5,7 @@ import type { ToolsContent } from '../types';
 const tools: ToolsContent = {
   howOften: {
     meta: {
-      title: 'Milyen gyakran kell tisztítani vagy cserélni? | Recurrence',
+      title: 'Milyen gyakran kell tisztítani vagy cserélni? | Feladatok',
       description: 'Milyen gyakran kell ágyneműt mosni, fogkefét vagy légszűrőt cserélni, vagy bolhairtót adni? A hétköznapi dolgok szokásos időközei egy helyen.',
     },
     name: 'Milyen gyakran kell…?',
@@ -82,11 +82,11 @@ const tools: ToolsContent = {
     nextDate: 'Következő alkalom',
     disclaimer: 'Ezek szokásos időközök, nem szabályok. Ha a gyártó, az állatorvos, a fogorvos vagy az orvos mást mond, fogadd meg az ő tanácsát.',
     ctaTitle: 'Ne találgasd, mikor csináltad',
-    ctaBody: 'Add hozzá bármelyiket a Recurrence-hez. Szól, amikor esedékes, és minden alkalmat ment.',
+    ctaBody: 'Add hozzá bármelyiket a Feladatok apphoz. Szól, amikor esedékes, és minden alkalmat ment.',
   },
   nextDue: {
     meta: {
-      title: 'Következő időpont kalkulátor: mikor esedékes újra? | Recurrence',
+      title: 'Következő időpont kalkulátor: mikor esedékes újra? | Feladatok',
       description: 'Add meg, mikor csináltál valamit utoljára és milyen gyakran ismétlődik, és látod a következő időpontot és az utána jövőket. Ingyenes, privát, regisztráció nélkül.',
     },
     name: 'Időpont-kalkulátor',
@@ -122,8 +122,8 @@ const tools: ToolsContent = {
     popularTitle: 'A legnépszerűbbek',
     popularBody: 'Koppints egyre, és kitöltjük a szokásos időközt.',
     guideLink: 'A teljes „Milyen gyakran” útmutató',
-    ctaTitle: 'Bízd a számolást a Recurrence-re',
-    ctaBody: 'Jelöld késznek a feladatot, és a Recurrence kiszámolja a következő időpontot, emlékeztet rá, és minden alkalmat megjegyez.',
+    ctaTitle: 'Bízd a számolást a Feladatok appra',
+    ctaBody: 'Jelöld késznek a feladatot, és a Feladatok app kiszámolja a következő időpontot, emlékeztet rá, és minden alkalmat megjegyez.',
     howTitle: 'Hogyan számoljuk a következő időpontot',
     howSteps: [
       'Abból a napból indulunk ki, amikor utoljára csináltad.',
@@ -131,13 +131,13 @@ const tools: ToolsContent = {
       'Ha az a nap nem létezik, például február 30., a dátum a hónap utolsó napjára kerül.',
       'A további dátumokat az elsőtől számoljuk, így ami 31-én történt, minden hónap végén marad.',
     ],
-    howNote: 'A Recurrence így is ismételhet egy feladatot, az utolsó elvégzéstől számolva, vagy fix naptár szerint, például minden csütörtökön vagy a hónap 1-jén. Minden feladat azt használja, ami illik hozzá.',
+    howNote: 'A Feladatok app így is ismételhet egy feladatot, az utolsó elvégzéstől számolva, vagy fix naptár szerint, például minden csütörtökön vagy a hónap 1-jén. Minden feladat azt használja, ami illik hozzá.',
     faqTitle: 'A kalkulátorról',
     faq: [
       { q: 'Az esedékesség napját vagy az elvégzés napját adjam meg?', a: 'Azt a napot, amikor ténylegesen elvégezted. Innen számolva az alkalmak közötti időköz ugyanaz marad, és ez számít a szűrőknél, gyógyszereknél és ellenőrzéseknél.' },
       { q: 'Mi történik 29-én, 30-án vagy 31-én?', a: 'Ha a következő hónap rövidebb, a dátum annak utolsó napjára kerül. Január 31. plusz egy hónap február 28., szökőévben 29. A további dátumok visszatérnek 31-re, amikor a hónapban van ilyen nap.' },
       { q: 'Elmentitek vagy elküldtök bármit, amit beírok?', a: 'Nem. A dátumokat a böngésződ számolja ki. Semmi sem mentődik és semmi sem kerül elküldésre.' },
-      { q: 'Hogyan kapok emlékeztetőt, amikor esedékes?', a: 'Add hozzá a Recurrence-hez iPhone-on, iPaden vagy Macen. Minden alkalommal pipáld ki, és az app kiszámolja a következő időpontot, emlékeztet, és minden alkalmat ment.' },
+      { q: 'Hogyan kapok emlékeztetőt, amikor esedékes?', a: 'Add hozzá a Feladatok apphoz iPhone-on, iPaden vagy Macen. Minden alkalommal pipáld ki, és az app kiszámolja a következő időpontot, emlékeztet, és minden alkalmat ment.' },
     ],
   },
 };

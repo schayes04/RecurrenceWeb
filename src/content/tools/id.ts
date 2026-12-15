@@ -5,7 +5,7 @@ import type { ToolsContent } from '../types';
 const tools: ToolsContent = {
   howOften: {
     meta: {
-      title: 'Seberapa sering membersihkan atau mengganti? | Recurrence',
+      title: 'Seberapa sering membersihkan atau mengganti? | Tugas',
       description: 'Seberapa sering mencuci seprai, mengganti sikat gigi atau filter udara, atau memberi obat kutu? Interval umum untuk hal sehari-hari, di satu tempat.',
     },
     name: 'Seberapa sering harus…?',
@@ -82,11 +82,11 @@ const tools: ToolsContent = {
     nextDate: 'Tanggal berikutnya',
     disclaimer: 'Ini interval umum, bukan aturan. Jika produsen, dokter hewan, dokter gigi, atau dokter mengatakan lain, ikuti saran mereka.',
     ctaTitle: 'Berhenti menebak kapan terakhir kamu melakukannya',
-    ctaBody: 'Tambahkan salah satunya ke Recurrence. Ia mengingatkan saat waktunya dan menyimpan setiap kali kamu mengerjakannya.',
+    ctaBody: 'Tambahkan salah satunya ke aplikasi Tugas. Ia mengingatkan saat waktunya dan menyimpan setiap kali kamu mengerjakannya.',
   },
   nextDue: {
     meta: {
-      title: 'Kalkulator tanggal berikutnya: kapan lagi? | Recurrence',
+      title: 'Kalkulator tanggal berikutnya: kapan lagi? | Tugas',
       description: 'Masukkan kapan terakhir kamu melakukan sesuatu dan seberapa sering berulang, lalu lihat tanggal berikutnya dan seterusnya. Gratis, privat, tanpa daftar.',
     },
     name: 'Kalkulator tanggal',
@@ -122,8 +122,8 @@ const tools: ToolsContent = {
     popularTitle: 'Yang paling sering dipantau',
     popularBody: 'Ketuk salah satu untuk mengisi interval umumnya.',
     guideLink: 'Lihat panduan lengkap “Seberapa sering”',
-    ctaTitle: 'Biarkan Recurrence yang menghitung',
-    ctaBody: 'Tandai tugas selesai dan Recurrence menghitung tanggal berikutnya, mengingatkanmu, dan menyimpan setiap kali kamu mengerjakannya.',
+    ctaTitle: 'Biarkan aplikasi Tugas yang menghitung',
+    ctaBody: 'Tandai tugas selesai dan aplikasi Tugas menghitung tanggal berikutnya, mengingatkanmu, dan menyimpan setiap kali kamu mengerjakannya.',
     howTitle: 'Cara menghitung tanggal berikutnya',
     howSteps: [
       'Dimulai dari hari terakhir kamu melakukannya.',
@@ -131,13 +131,13 @@ const tools: ToolsContent = {
       'Jika tanggal itu tidak ada, seperti 30 Februari, tanggalnya pindah ke hari terakhir bulan itu.',
       'Tanggal-tanggal berikutnya dihitung dari yang pertama, jadi sesuatu yang dilakukan tanggal 31 tetap di akhir setiap bulan.',
     ],
-    howNote: 'Recurrence bisa mengulang tugas seperti ini, dihitung dari terakhir selesai, atau dengan kalender tetap, seperti setiap Kamis atau tanggal 1 tiap bulan. Setiap tugas memakai cara yang paling cocok.',
+    howNote: 'Aplikasi Tugas bisa mengulang tugas seperti ini, dihitung dari terakhir selesai, atau dengan kalender tetap, seperti setiap Kamis atau tanggal 1 tiap bulan. Setiap tugas memakai cara yang paling cocok.',
     faqTitle: 'Tentang kalkulator',
     faq: [
       { q: 'Masukkan tanggal jatuh tempo atau tanggal saya mengerjakannya?', a: 'Tanggal kamu benar-benar mengerjakannya. Dihitung dari situ, jarak antarwaktu tetap sama, dan itu yang penting untuk filter, obat, dan pemeriksaan.' },
       { q: 'Bagaimana dengan tanggal 29, 30, atau 31?', a: 'Jika bulan berikutnya lebih pendek, tanggalnya pindah ke hari terakhir bulan itu. 31 Januari ditambah sebulan menjadi 28 Februari, atau 29 di tahun kabisat. Tanggal berikutnya kembali ke 31 jika bulannya punya tanggal itu.' },
       { q: 'Apakah yang saya masukkan disimpan atau dikirim?', a: 'Tidak. Tanggal dihitung di browsermu. Tidak ada yang disimpan atau dikirim.' },
-      { q: 'Bagaimana agar diingatkan saat waktunya?', a: 'Tambahkan ke Recurrence di iPhone, iPad, atau Mac. Centang setiap kali selesai, dan aplikasinya menghitung tanggal berikutnya, mengingatkanmu, dan menyimpan setiap kali.' },
+      { q: 'Bagaimana agar diingatkan saat waktunya?', a: 'Tambahkan ke aplikasi Tugas di iPhone, iPad, atau Mac. Centang setiap kali selesai, dan aplikasinya menghitung tanggal berikutnya, mengingatkanmu, dan menyimpan setiap kali.' },
     ],
   },
 };

@@ -1,5 +1,4 @@
-// Czech copy, written from en-US. Formal "vy". The app isn't localized in Czech
-// yet, so it's called Recurrence and its buttons are quoted in English.
+// Czech copy, written from en-US. Formal "vy". The app's Home Screen name is Úkoly.
 
 import type { SiteContent } from './types';
 import enUS from './en-US';
@@ -8,13 +7,13 @@ import tools from './tools/cs';
 const cs: SiteContent = {
   home: {
     meta: {
-      title: 'Recurrence: opakované úkoly na iPhonu, iPadu a Macu',
-      description: 'Domácí práce, platby, léky pro mazlíčka a údržba domu. Recurrence vám připomene opakované úkoly a zapamatuje si, kdy jste je udělali. Zdarma na začátek.',
+      title: 'Úkoly: připomínky opakovaných úkolů na iPhonu, iPadu a Macu',
+      description: 'Domácí práce, platby, léky pro mazlíčka a údržba domu. Aplikace Úkoly vám připomene opakované úkoly a zapamatuje si, kdy jste je udělali. Zdarma na začátek.',
     },
     heroAccentBefore: 'Mějte pod kontrolou každý ',
     heroAccent: 'opakovaný úkol',
     heroAccentAfter: '',
-    intro: 'Domácí práce, platby, léky pro mazlíčka a údržba domu. Recurrence vám připomene, když je něco potřeba, a pamatuje si každé splnění.',
+    intro: 'Domácí práce, platby, léky pro mazlíčka a údržba domu. Aplikace Úkoly vám připomene, když je něco potřeba, a pamatuje si každé splnění.',
     useCasesTitle: 'Jedna aplikace na všechno, co se opakuje',
     useCasesIntro: 'Od vynášení odpadků po každoroční návštěvu veterináře, každý úkol má vlastní plán a historii.',
     historyKicker: 'Historie',
@@ -33,7 +32,7 @@ const cs: SiteContent = {
     freeBody: 'Až 5 úkolů můžete sledovat zdarma. Recurrence Premium odemkne neomezené a sdílené úkoly, jako měsíční nebo roční předplatné, nebo jako jednorázový doživotní nákup.',
     faqTitle: 'Otázky',
     faq: [
-      { q: 'Čím se Recurrence liší od seznamu úkolů?', a: 'Seznam úkolů na úkol zapomene, jakmile ho odškrtnete. Recurrence naplánuje další termín a uloží každé splnění i s poznámkami, takže vždy víte, kdy jste něco dělali naposledy.' },
+      { q: 'Čím se aplikace Úkoly liší od seznamu úkolů?', a: 'Seznam úkolů na úkol zapomene, jakmile ho odškrtnete. Aplikace Úkoly naplánuje další termín a uloží každé splnění i s poznámkami, takže vždy víte, kdy jste něco dělali naposledy.' },
       { q: 'Můžu úkoly sdílet s rodinou?', a: 'Ano. Sdílejte libovolný úkol přes iCloud a pozvaní ho můžou také odškrtávat. Historie každého úkolu ukazuje, kdo ho splnil a kdy.' },
       { q: 'Co když úkol nestihnu?', a: 'Přesune se mezi zpožděné a dál vám ho připomíná. U úkolů, které mají jednoduše začít znovu, až je uděláte, zvolte opakování od posledního splnění, aby se zmeškané týdny nehromadily.' },
     ],
@@ -41,11 +40,11 @@ const cs: SiteContent = {
 
   features: {
     meta: {
-      title: 'Funkce: plány, připomínky a historie | Recurrence',
+      title: 'Funkce: plány, připomínky a historie | Úkoly',
       description: 'Flexibilní opakování, připomínky před termínem i po něm, úplná historie s poznámkami, widgety, sdílení přes iCloud a synchronizace mezi iPhonem, iPadem a Macem.',
     },
     h1: 'Všechno, co potřebujete, abyste stíhali to, co se opakuje',
-    intro: 'Recurrence stojí na jedné myšlence: opakovaný úkol není nikdy úplně hotový. Vrací se a pomáhá vědět, kdy jste ho dělali naposledy.',
+    intro: 'Aplikace Úkoly stojí na jedné myšlence: opakovaný úkol není nikdy úplně hotový. Vrací se a pomáhá vědět, kdy jste ho dělali naposledy.',
     sections: [
       {
         title: 'Opakujte podle libovolného plánu',
@@ -76,20 +75,20 @@ const cs: SiteContent = {
 
   useCasesHub: {
     meta: {
-      title: 'Domácí práce, platby, mazlíčci a další | Recurrence',
-      description: 'Nápady pro Recurrence: domácí práce, platby, léky pro mazlíčky, údržba domu a auta, rostliny, péče o sebe a rodina, s hotovými seznamy.',
+      title: 'Domácí práce, platby, mazlíčci a další | Úkoly',
+      description: 'Nápady pro aplikaci Úkoly: domácí práce, platby, léky pro mazlíčky, údržba domu a auta, rostliny, péče o sebe a rodina, s hotovými seznamy.',
     },
     h1: 'Co chcete mít pod kontrolou?',
-    intro: 'Recurrence se hodí na všechno, co se opakuje. Tady jsou nejoblíbenější způsoby použití, každý s hotovým seznamem pro začátek.',
+    intro: 'Aplikace Úkoly se hodí na všechno, co se opakuje. Tady jsou nejoblíbenější způsoby použití, každý s hotovým seznamem pro začátek.',
   },
 
   useCases: {
     chores: {
-      meta: { title: 'Aplikace na opakované domácí práce | Recurrence', description: 'Odpadky, praní a úklid: Recurrence hlídá opakované domácí práce, připomene je, když jsou na řadě, a ukáže, kdy se dělaly naposledy.' },
+      meta: { title: 'Aplikace na opakované domácí práce | Úkoly', description: 'Odpadky, praní a úklid: aplikace Úkoly hlídá opakované domácí práce, připomene je, když jsou na řadě, a ukáže, kdy se dělaly naposledy.' },
       name: 'Domácí práce',
       blurb: 'Odpadky, praní, úklid',
       h1: 'Plán domácích prací, který si pamatuje, kdy jste je dělali',
-      intro: 'Některé práce mají pevný den, třeba vynášení odpadků ve čtvrtek. Jiné stačí dělat jednou za čas, třeba praní povlečení. Recurrence zvládne obojí a vede historii, takže nikdo nemusí hádat.',
+      intro: 'Některé práce mají pevný den, třeba vynášení odpadků ve čtvrtek. Jiné stačí dělat jednou za čas, třeba praní povlečení. Aplikace Úkoly zvládne obojí a vede historii, takže nikdo nemusí hádat.',
       sampleTitle: 'Seznam domácích prací pro začátek',
       sample: [
         { name: 'Vynést odpadky', schedule: 'Každý čtvrtek' },
@@ -106,7 +105,7 @@ const cs: SiteContent = {
       related: ['family', 'home-maintenance', 'plants'],
     },
     bills: {
-      meta: { title: 'Aplikace na připomínky plateb a předplatných | Recurrence', description: 'Nezapomeňte na nájem, splátku kreditky ani prodloužení. Recurrence vám platby připomene před splatností a uloží každou z nich.' },
+      meta: { title: 'Aplikace na připomínky plateb a předplatných | Úkoly', description: 'Nezapomeňte na nájem, splátku kreditky ani prodloužení. Aplikace Úkoly vám platby připomene před splatností a uloží každou z nich.' },
       name: 'Platby a předplatné',
       blurb: 'Nájem, kreditka, prodloužení',
       h1: 'Připomínky před splatností a záznam po zaplacení',
@@ -126,11 +125,11 @@ const cs: SiteContent = {
       related: ['family', 'home-maintenance', 'car-maintenance'],
     },
     pets: {
-      meta: { title: 'Připomínky léků a péče o mazlíčky | Recurrence', description: 'Pamatujte na odčervení, přípravek proti blechám, stříhání a veterináře. Recurrence vám vše včas připomene a zapíše každou dávku i prohlídku.' },
+      meta: { title: 'Připomínky léků a péče o mazlíčky | Úkoly', description: 'Pamatujte na odčervení, přípravek proti blechám, stříhání a veterináře. Aplikace Úkoly vám vše včas připomene a zapíše každou dávku i prohlídku.' },
       name: 'Péče o mazlíčky',
       blurb: 'Léky, stříhání, veterinář',
       h1: 'Připomínky péče o mazlíčka se záznamem každé dávky',
-      intro: 'Měsíční léky, stříhání každých pár týdnů a roční prohlídka se snadno pletou. Recurrence vám je připomene a každou zapíše, takže veterináři řeknete přesně, kdy byla poslední dávka.',
+      intro: 'Měsíční léky, stříhání každých pár týdnů a roční prohlídka se snadno pletou. Aplikace Úkoly vám je připomene a každou zapíše, takže veterináři řeknete přesně, kdy byla poslední dávka.',
       sampleTitle: 'Seznam pro mazlíčka pro začátek',
       sample: [
         { name: 'Lék proti srdečním červům', schedule: 'Každý měsíc 1. dne' },
@@ -147,11 +146,11 @@ const cs: SiteContent = {
       related: ['family', 'chores', 'self-care'],
     },
     'home-maintenance': {
-      meta: { title: 'Aplikace na údržbu domu | Recurrence', description: 'Vzduchové a vodní filtry, hlásiče kouře a sezónní práce: Recurrence vám připomene údržbu domu, když je na řadě, a vede její úplný záznam.' },
+      meta: { title: 'Aplikace na údržbu domu | Úkoly', description: 'Vzduchové a vodní filtry, hlásiče kouře a sezónní práce: aplikace Úkoly vám připomene údržbu domu, když je na řadě, a vede její úplný záznam.' },
       name: 'Údržba domu',
       blurb: 'Filtry, hlásiče kouře, sezónní práce',
       h1: 'Připomínky údržby, kterou děláte jen párkrát do roka',
-      intro: 'Filtry, hlásiče kouře a sezónní práce přicházejí tak zřídka, že se na ně snadno zapomene. Recurrence počítá od posledního splnění a řekne vám, kdy je zase čas.',
+      intro: 'Filtry, hlásiče kouře a sezónní práce přicházejí tak zřídka, že se na ně snadno zapomene. Aplikace Úkoly počítá od posledního splnění a řekne vám, kdy je zase čas.',
       sampleTitle: 'Seznam údržby pro začátek',
       sample: [
         { name: 'Vyměnit vzduchový filtr', schedule: '3 měsíce po splnění' },
@@ -167,11 +166,11 @@ const cs: SiteContent = {
       related: ['chores', 'car-maintenance', 'bills'],
     },
     'car-maintenance': {
-      meta: { title: 'Aplikace na připomínky údržby auta | Recurrence', description: 'Výměna oleje, tlak v pneumatikách a stěrače: Recurrence vám připomene údržbu auta, když je na řadě, a zapíše nájezd i poznámky.' },
+      meta: { title: 'Aplikace na připomínky údržby auta | Úkoly', description: 'Výměna oleje, tlak v pneumatikách a stěrače: aplikace Úkoly vám připomene údržbu auta, když je na řadě, a zapíše nájezd i poznámky.' },
       name: 'Údržba auta',
       blurb: 'Olej, pneumatiky, stěrače',
       h1: 'Připomínky údržby auta s nájezdem v poznámkách',
-      intro: 'Výměna oleje, kontrola pneumatik a nové stěrače mají každá jiný plán. Recurrence je drží pohromadě a pamatuje si, co jste dělali minule.',
+      intro: 'Výměna oleje, kontrola pneumatik a nové stěrače mají každá jiný plán. Aplikace Úkoly je drží pohromadě a pamatuje si, co jste dělali minule.',
       sampleTitle: 'Seznam pro auto pro začátek',
       sample: [
         { name: 'Výměna oleje', schedule: '6 měsíců po splnění' },
@@ -188,11 +187,11 @@ const cs: SiteContent = {
       related: ['home-maintenance', 'bills', 'family'],
     },
     plants: {
-      meta: { title: 'Aplikace na připomínky zalévání květin | Recurrence', description: 'Zalévejte každou rostlinu podle jejího plánu. Recurrence vám připomene, kdy potřebuje vodu, počítá od posledního zalití a ukáže, kdo zaléval.' },
+      meta: { title: 'Aplikace na připomínky zalévání květin | Úkoly', description: 'Zalévejte každou rostlinu podle jejího plánu. Aplikace Úkoly vám připomene, kdy potřebuje vodu, počítá od posledního zalití a ukáže, kdo zaléval.' },
       name: 'Rostliny a zahrada',
       blurb: 'Zalévání, hnojení, přesazování',
       h1: 'Připomínky zalévání, které počítají od posledního zalití',
-      intro: 'Rostliny se neřídí kalendářem. Recurrence vám připomene zalití určitou dobu po tom posledním, takže když zalijete později, posune se i další.',
+      intro: 'Rostliny se neřídí kalendářem. Aplikace Úkoly vám připomene zalití určitou dobu po tom posledním, takže když zalijete později, posune se i další.',
       sampleTitle: 'Seznam rostlin pro začátek',
       sample: [
         { name: 'Zalít květiny', schedule: '1 týden po splnění' },
@@ -206,11 +205,11 @@ const cs: SiteContent = {
       related: ['chores', 'family', 'home-maintenance'],
     },
     'self-care': {
-      meta: { title: 'Připomínky kadeřníka, zubaře a dalšího | Recurrence', description: 'Pamatujte na kadeřníka, zubaře, nový zubní kartáček a vitamíny. Recurrence vám vše včas připomene a ví, kdy jste tam byli naposledy.' },
+      meta: { title: 'Připomínky kadeřníka, zubaře a dalšího | Úkoly', description: 'Pamatujte na kadeřníka, zubaře, nový zubní kartáček a vitamíny. Aplikace Úkoly vám vše včas připomene a ví, kdy jste tam byli naposledy.' },
       name: 'Péče o sebe',
       blurb: 'Kadeřník, zubař, vitamíny',
       h1: 'Připomínky péče o sebe pro návštěvy, které se snadno odkládají',
-      intro: 'Stříhání každých šest týdnů, zubař dvakrát do roka a nový kartáček každé tři měsíce. Recurrence si data pamatuje za vás.',
+      intro: 'Stříhání každých šest týdnů, zubař dvakrát do roka a nový kartáček každé tři měsíce. Aplikace Úkoly si data pamatuje za vás.',
       sampleTitle: 'Seznam péče o sebe pro začátek',
       sample: [
         { name: 'Ostříhat se', schedule: '6 týdnů po splnění' },
@@ -227,7 +226,7 @@ const cs: SiteContent = {
       related: ['pets', 'chores', 'bills'],
     },
     family: {
-      meta: { title: 'Sdílené úkoly a domácí práce pro rodinu | Recurrence', description: 'Sdílejte opakované úkoly s rodinou přes iCloud. Každý je může odškrtnout a historie každého úkolu ukazuje, kdo ho udělal a kdy.' },
+      meta: { title: 'Sdílené úkoly a domácí práce pro rodinu | Úkoly', description: 'Sdílejte opakované úkoly s rodinou přes iCloud. Každý je může odškrtnout a historie každého úkolu ukazuje, kdo ho udělal a kdy.' },
       name: 'Sdílené rodinné úkoly',
       blurb: 'Kdo to udělal a kdy',
       h1: 'Sdílené opakované úkoly pro celou domácnost',
@@ -239,7 +238,7 @@ const cs: SiteContent = {
         { name: 'Lék proti srdečním červům', schedule: 'Každý měsíc 1. dne' },
       ],
       points: [
-        { title: 'Sdílené přes iCloud', body: 'Pozvěte členy rodiny k libovolnému úkolu přes sdílení iCloudu. Potřebují jen Recurrence a účet iCloud.' },
+        { title: 'Sdílené přes iCloud', body: 'Pozvěte členy rodiny k libovolnému úkolu přes sdílení iCloudu. Potřebují jen aplikaci Úkoly a účet iCloud.' },
         { title: 'Uvidíte, kdo to udělal', body: 'U každého splnění sdíleného úkolu je vidět, kdo ho odškrtl.' },
         { title: 'Připomínky pro každého', body: 'Každý si nastaví připomínky, které mu vyhovují.' },
       ],
@@ -254,18 +253,18 @@ const cs: SiteContent = {
 
   support: {
     meta: {
-      title: 'Podpora a nápověda | Recurrence',
-      description: 'Pomoc s Recurrence: synchronizace, sdílení, připomínky, widgety a Premium. Odpovědi na časté otázky a jak nás kontaktovat.',
+      title: 'Podpora a nápověda | Úkoly',
+      description: 'Pomoc s aplikací Úkoly: synchronizace, sdílení, připomínky, widgety a Premium. Odpovědi na časté otázky a jak nás kontaktovat.',
     },
     h1: 'Jak vám můžeme pomoct?',
-    intro: 'Odpovědi na nejčastější otázky o Recurrence. Aplikace je v angličtině, proto uvádíme názvy tlačítek anglicky.',
+    intro: 'Odpovědi na nejčastější otázky o aplikaci Úkoly.',
     contact: { q: 'Máte jinou otázku?', a: 'Napište nám na support@shayesapps.com.' },
     faqTitle: 'Časté otázky',
     faq: [
-      { q: 'Úkoly se mezi zařízeními nesynchronizují.', a: 'Recurrence se synchronizuje přes iCloud. Na každém zařízení ověřte, že jste přihlášeni k iCloudu stejným Apple účtem, jste online a úložiště iCloud není plné. V aplikaci Nastavení pod svým jménem > iCloud také ověřte, že Recurrence může iCloud používat. V Recurrence ukazuje Settings > iCloud stav synchronizace. Pokud se to stále nesynchronizuje, klepněte tam na Share Sync Report a pošlete nám hlášení.' },
-      { q: 'Jak s někým sdílet úkoly?', a: 'Podržte úkol v seznamu a zvolte Share, nebo klepněte na tlačítko sdílení nahoře v úkolu. Vyberte, koho pozvete a jestli může dělat změny, nebo jen prohlížet. Pozvaní potřebují Recurrence a účet iCloud. Sdílení ukončíte ve stejné nabídce, která se teď jmenuje Sharing. Když sdílený úkol smažete, smaže se všem.' },
-      { q: 'Nechodí mi připomínky.', a: 'Nejdřív v aplikaci Nastavení v části Oznámení ověřte, že Recurrence smí posílat oznámení a že je neztlumuje žádný režim soustředění. V Recurrence ukazuje Settings > Notifications, jestli je oprávnění zapnuté. Každý úkol má při úpravě vlastní připomínky v části Notifications: před termínem, v den termínu nebo po něm. Settings > Defaults > Notifications určuje, s jakými připomínkami začínají nové úkoly. iOS omezuje, kolik připomínek může aplikace naplánovat dopředu, proto Recurrence občas otevřete, aby chodily dál.' },
-      { q: 'Jak obnovit nákup Premium?', a: 'V Recurrence přejděte do Settings, na banneru Recurrence Premium klepněte na Explore a pak dole na obrazovce na Restore. Ujistěte se, že jste přihlášeni Apple účtem, kterým jste Premium koupili.' },
+      { q: 'Úkoly se mezi zařízeními nesynchronizují.', a: 'Aplikace Úkoly se synchronizuje přes iCloud. Na každém zařízení ověřte, že jste přihlášeni k iCloudu stejným Apple účtem, jste online a úložiště iCloud není plné. V aplikaci Nastavení pod svým jménem > iCloud také ověřte, že aplikace Úkoly může iCloud používat. V aplikaci Úkoly ukazuje Nastavení > iCloud stav synchronizace. Pokud se to stále nesynchronizuje, sdílejte odtud hlášení o synchronizaci a pošlete nám ho.' },
+      { q: 'Jak s někým sdílet úkoly?', a: 'Podržte úkol v seznamu a zvolte Sdílet, nebo klepněte na tlačítko sdílení nahoře v úkolu. Vyberte, koho pozvete a jestli může dělat změny, nebo jen prohlížet. Pozvaní potřebují aplikaci Úkoly a účet iCloud. Sdílení ukončíte ve stejné nabídce, která se teď jmenuje Sdílení. Když sdílený úkol smažete, smaže se všem.' },
+      { q: 'Nechodí mi připomínky.', a: 'Nejdřív v aplikaci Nastavení v části Oznámení ověřte, že aplikace Úkoly smí posílat oznámení a že je neztlumuje žádný režim soustředění. V aplikaci Úkoly ukazuje Nastavení > Oznámení, jestli je oprávnění zapnuté. Každý úkol má při úpravě vlastní připomínky v části Oznámení: před termínem, v den termínu nebo po něm. Nastavení > Výchozí hodnoty > Oznámení určuje, s jakými připomínkami začínají nové úkoly. iOS omezuje, kolik připomínek může aplikace naplánovat dopředu, proto aplikaci Úkoly občas otevřete, aby chodily dál.' },
+      { q: 'Jak obnovit nákup Premium?', a: 'V aplikaci Úkoly přejděte do Nastavení, na banneru Recurrence Premium klepněte na Prozkoumat a pak dole na obrazovce na Obnovit nákupy. Ujistěte se, že jste přihlášeni Apple účtem, kterým jste Premium koupili.' },
       { q: 'Můžu si Premium nejdřív vyzkoušet?', a: 'Ano. Recurrence Premium nabízí zkušební dobu zdarma, kterou uvidíte v App Storu ještě před předplacením.' },
       { q: 'Funguje Premium na všech mých zařízeních?', a: 'Ano. Jeden nákup odemkne Premium na iPhonu, iPadu i Macu a přes Rodinné sdílení ho můžete sdílet s rodinou.' },
       { q: 'Jak zruším předplatné?', a: 'Předplatné spravujete v nastavení svého Apple účtu a můžete ho kdykoli zrušit, nejpozději 24 hodin před dalším obnovením.' },
@@ -274,9 +273,9 @@ const cs: SiteContent = {
 
   tools,
   screenAlt: {
-    home: 'Seznam v Recurrence na iPhonu s úkoly po termínu, na dnes a nadcházejícími',
+    home: 'Seznam v aplikaci Úkoly na iPhonu s úkoly po termínu, na dnes a nadcházejícími',
     history: 'Historie splnění úkolu s daty a poznámkami',
-    widgets: 'Widgety Recurrence na ploše iPhonu',
+    widgets: 'Widgety aplikace Úkoly na ploše iPhonu',
     add: 'Úprava úkolu, který se opakuje 4 týdny po posledním splnění',
   },
 

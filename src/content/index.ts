@@ -28,6 +28,7 @@ import tr from './tr';
 import sv from './sv';
 import da from './da';
 import nb from './nb';
+import zhHK from './zh-HK';
 import th from './th';
 import hi from './hi';
 import he from './he';
@@ -85,6 +86,7 @@ const CONTENT: Partial<Record<Locale, SiteContent>> = {
   he,
   hi,
   th,
+  'zh-HK': zhHK,
 };
 
 export const hasContent = (locale: Locale): boolean => Boolean(CONTENT[locale]);

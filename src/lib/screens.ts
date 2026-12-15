@@ -16,5 +16,9 @@ const forFolder = (folder: string): Record<ScreenKey, ImageMetadata> | undefined
 const EN = forFolder('en')!;
 
 
-/** The locale's own capture, or English when the locale has none. */
-export const screenFor = (key: ScreenKey, locale: Locale): ImageMetadata => (forFolder(locale) ?? EN)[key];
+/** Locales whose screenshots come from a sibling locale's captures. */
+const SHARED: Partial<Record<Locale, Locale>> = { 'zh-HK': 'zh-Hant' };
+
+/** The locale's own capture, a sibling's, or English when there's none. */
+export const screenFor = (key: ScreenKey, locale: Locale): ImageMetadata =>
+  (forFolder(locale) ?? forFolder(SHARED[locale] ?? 'en') ?? EN)[key];

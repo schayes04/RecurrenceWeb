@@ -5,7 +5,7 @@ import type { ToolsContent } from '../types';
 const tools: ToolsContent = {
   howOften: {
     meta: {
-      title: 'Jak často čistit, měnit nebo kontrolovat? | Recurrence',
+      title: 'Jak často čistit, měnit nebo kontrolovat? | Úkoly',
       description: 'Jak často prát povlečení, měnit zubní kartáček nebo vzduchový filtr či dávat přípravek proti blechám? Běžné intervaly každodenních věcí na jednom místě.',
     },
     name: 'Jak často mám…?',
@@ -82,11 +82,11 @@ const tools: ToolsContent = {
     nextDate: 'Další termín',
     disclaimer: 'Jde o běžné intervaly, ne o pravidla. Pokud výrobce, veterinář, zubař nebo lékař říká něco jiného, řiďte se jimi.',
     ctaTitle: 'Přestaňte hádat, kdy jste to dělali',
-    ctaBody: 'Přidejte cokoli z toho do Recurrence. Připomene vám, až to bude na řadě, a uloží každé splnění.',
+    ctaBody: 'Přidejte cokoli z toho do aplikace Úkoly. Připomene vám, až to bude na řadě, a uloží každé splnění.',
   },
   nextDue: {
     meta: {
-      title: 'Kalkulačka dalšího termínu: kdy je to zase na řadě? | Recurrence',
+      title: 'Kalkulačka dalšího termínu: kdy je to zase na řadě? | Úkoly',
       description: 'Zadejte, kdy jste něco dělali naposledy a jak často se to opakuje, a uvidíte další termín i ty následující. Zdarma, soukromě a bez registrace.',
     },
     name: 'Kalkulačka termínů',
@@ -122,8 +122,8 @@ const tools: ToolsContent = {
     popularTitle: 'Co se sleduje nejčastěji',
     popularBody: 'Klepnutím vyplníte běžný interval.',
     guideLink: 'Celý průvodce „Jak často“',
-    ctaTitle: 'Nechte počítání na Recurrence',
-    ctaBody: 'Označte úkol jako hotový a Recurrence spočítá další termín, připomene vám ho a zapamatuje si každé splnění.',
+    ctaTitle: 'Nechte počítání na aplikaci Úkoly',
+    ctaBody: 'Označte úkol jako hotový a aplikace Úkoly spočítá další termín, připomene vám ho a zapamatuje si každé splnění.',
     howTitle: 'Jak se počítá další termín',
     howSteps: [
       'Začíná se dnem, kdy jste to dělali naposledy.',
@@ -131,13 +131,13 @@ const tools: ToolsContent = {
       'Pokud ten den neexistuje, třeba 30. února, termín se posune na poslední den měsíce.',
       'Další termíny se počítají od prvního, takže věc dělaná 31. zůstane na konci každého měsíce.',
     ],
-    howNote: 'Recurrence umí úkol opakovat takto, od posledního splnění, nebo podle pevného kalendáře, třeba každý čtvrtek nebo 1. v měsíci. Každý úkol použije to, co mu sedí.',
+    howNote: 'Aplikace Úkoly umí úkol opakovat takto, od posledního splnění, nebo podle pevného kalendáře, třeba každý čtvrtek nebo 1. v měsíci. Každý úkol použije to, co mu sedí.',
     faqTitle: 'O kalkulačce',
     faq: [
       { q: 'Mám zadat den, kdy to bylo na řadě, nebo kdy jsem to udělal?', a: 'Den, kdy jste to opravdu udělali. Když se počítá odtud, rozestup mezi splněními zůstává stejný, a to je u filtrů, léků a prohlídek podstatné.' },
       { q: 'Co se stane 29., 30. nebo 31.?', a: 'Pokud je další měsíc kratší, termín připadne na jeho poslední den. 31. ledna plus měsíc je 28. února, v přestupném roce 29. Další termíny se vrátí na 31., kdykoli ho měsíc má.' },
       { q: 'Ukládá se nebo odesílá to, co zadám?', a: 'Ne. Data se počítají ve vašem prohlížeči. Nic se neukládá ani neodesílá.' },
-      { q: 'Jak dostanu připomínku, až to bude na řadě?', a: 'Přidejte to do Recurrence na iPhonu, iPadu nebo Macu. Pokaždé to odškrtněte a aplikace spočítá další termín, připomene vám ho a uloží každé splnění.' },
+      { q: 'Jak dostanu připomínku, až to bude na řadě?', a: 'Přidejte to do aplikace Úkoly na iPhonu, iPadu nebo Macu. Pokaždé to odškrtněte a aplikace spočítá další termín, připomene vám ho a uloží každé splnění.' },
     ],
   },
 };

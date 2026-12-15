@@ -1,6 +1,5 @@
 // Filipino copy, written from en-US. Friendly "ka/mo", with the everyday English
-// loanwords Filipinos actually use (app, widget, bill). The app isn't localized in
-// Filipino yet, so it's called Recurrence and its buttons are quoted in English.
+// loanwords Filipinos actually use (app, widget, bill). The app's Home Screen name is Mga Gawain.
 
 import type { SiteContent } from './types';
 import enUS from './en-US';
@@ -9,13 +8,13 @@ import tools from './tools/fil';
 const fil: SiteContent = {
   home: {
     meta: {
-      title: 'Recurrence: paulit-ulit na gawain sa iPhone, iPad at Mac',
-      description: 'Gawaing-bahay, bayarin, gamot ng alaga at maintenance ng bahay. Pinapaalala ng Recurrence ang paulit-ulit na gawain at tinatandaan kung kailan mo ginawa ang mga ito.',
+      title: 'Mga Gawain app: paulit-ulit na gawain sa iPhone, iPad at Mac',
+      description: 'Gawaing-bahay, bayarin, gamot ng alaga at maintenance ng bahay. Pinapaalala ng Mga Gawain app ang paulit-ulit na gawain at tinatandaan kung kailan mo ito ginawa.',
     },
     heroAccentBefore: 'Subaybayan ang bawat ',
     heroAccent: 'paulit-ulit na gawain',
     heroAccentAfter: '',
-    intro: 'Gawaing-bahay, bayarin, gamot ng alaga at maintenance ng bahay. Pinapaalala ng Recurrence kapag oras na, at tinatandaan nito ang bawat beses na ginawa mo.',
+    intro: 'Gawaing-bahay, bayarin, gamot ng alaga at maintenance ng bahay. Pinapaalala ng Mga Gawain app kapag oras na, at tinatandaan nito ang bawat beses na ginawa mo.',
     useCasesTitle: 'Isang app para sa lahat ng umuulit',
     useCasesIntro: 'Mula sa pagtatapon ng basura hanggang sa taunang pagpapatingin ng alaga sa beterinaryo, may sariling iskedyul at kasaysayan ang bawat gawain.',
     historyKicker: 'Kasaysayan',
@@ -34,7 +33,7 @@ const fil: SiteContent = {
     freeBody: 'Subaybayan ang hanggang 5 gawain nang libre. Binubuksan ng Recurrence Premium ang walang limitasyon at shared na mga gawain, sa buwanan o taunang subscription o sa isang beses na lifetime na bili.',
     faqTitle: 'Mga tanong',
     faq: [
-      { q: 'Paano naiiba ang Recurrence sa karaniwang to-do list?', a: 'Kinakalimutan ng to-do list ang gawain kapag na-check mo na. Iniiskedyul ng Recurrence ang susunod na beses at sine-save ang bawat pagkumpleto kasama ang mga tala, kaya lagi mong alam kung kailan mo huling ginawa ang isang bagay.' },
+      { q: 'Paano naiiba ang Mga Gawain app sa karaniwang to-do list?', a: 'Kinakalimutan ng to-do list ang gawain kapag na-check mo na. Iniiskedyul ng Mga Gawain app ang susunod na beses at sine-save ang bawat pagkumpleto kasama ang mga tala, kaya lagi mong alam kung kailan mo huling ginawa ang isang bagay.' },
       { q: 'Puwede ko bang ibahagi ang mga gawain sa pamilya?', a: 'Oo. Ibahagi ang kahit anong gawain sa iCloud, at puwede rin itong i-check ng mga inimbitahan mo. Ipinapakita ng kasaysayan ng bawat gawain kung sino ang gumawa at kailan.' },
       { q: 'Paano kung makaligtaan ko ang isang gawain?', a: 'Lilipat ito sa mga overdue at patuloy kang papaalalahanan. Para sa mga gawaing dapat lang magsimula ulit kapag ginawa mo, piliin ang pag-ulit mula sa huling pagkumpleto para hindi magpatong-patong ang mga linggong nalaktawan.' },
     ],
@@ -42,11 +41,11 @@ const fil: SiteContent = {
 
   features: {
     meta: {
-      title: 'Mga feature: iskedyul, paalala at kasaysayan | Recurrence',
+      title: 'Mga feature: iskedyul, paalala at kasaysayan | Mga Gawain',
       description: 'Flexible na pag-ulit, paalala bago at pagkatapos ng takdang araw, buong kasaysayan na may tala, mga widget, pagbabahagi sa iCloud at sync sa iyong mga device.',
     },
     h1: 'Lahat ng kailangan mo para makasabay sa mga bagay na umuulit',
-    intro: 'Nakabatay ang Recurrence sa isang ideya: hindi kailanman tuluyang tapos ang paulit-ulit na gawain. Bumabalik ito, at nakakatulong na malaman kung kailan mo ito huling ginawa.',
+    intro: 'Nakabatay ang Mga Gawain app sa isang ideya: hindi kailanman tuluyang tapos ang paulit-ulit na gawain. Bumabalik ito, at nakakatulong na malaman kung kailan mo ito huling ginawa.',
     sections: [
       {
         title: 'Umulit sa kahit anong iskedyul',
@@ -77,20 +76,20 @@ const fil: SiteContent = {
 
   useCasesHub: {
     meta: {
-      title: 'Gawaing-bahay, bayarin, alaga at iba pa | Recurrence',
-      description: 'Mga ideya para sa Recurrence: gawaing-bahay, bayarin, gamot ng alaga, maintenance ng bahay at kotse, halaman, pag-aalaga sa sarili at pamilya, may handang listahan.',
+      title: 'Gawaing-bahay, bayarin, alaga at iba pa | Mga Gawain',
+      description: 'Mga ideya para sa Mga Gawain app: gawaing-bahay, bayarin, gamot ng alaga, maintenance ng bahay at kotse, halaman, sarili at pamilya, may handang listahan.',
     },
     h1: 'Ano ang gusto mong subaybayan?',
-    intro: 'Bagay ang Recurrence sa kahit anong umuulit. Narito ang mga pinakasikat na gamit, bawat isa may handang listahan para makapagsimula.',
+    intro: 'Bagay ang Mga Gawain app sa kahit anong umuulit. Narito ang mga pinakasikat na gamit, bawat isa may handang listahan para makapagsimula.',
   },
 
   useCases: {
     chores: {
-      meta: { title: 'App para sa paulit-ulit na gawaing-bahay | Recurrence', description: 'Basura, labada at paglilinis: sinusubaybayan ng Recurrence ang paulit-ulit na gawaing-bahay, pinapaalala kapag oras na, at ipinapakita kung kailan huling ginawa.' },
+      meta: { title: 'App para sa paulit-ulit na gawaing-bahay | Mga Gawain', description: 'Basura, labada at paglilinis: sinusubaybayan ng Mga Gawain app ang paulit-ulit na gawaing-bahay, pinapaalala kapag oras na, at ipinapakita kung kailan huling ginawa.' },
       name: 'Gawaing-bahay',
       blurb: 'Basura, labada, paglilinis',
       h1: 'Iskedyul ng gawaing-bahay na naaalala kung kailan ginawa',
-      intro: 'May mga gawaing may takdang araw, gaya ng pagtatapon ng basura tuwing Huwebes. Ang iba ay ginagawa lang paminsan-minsan, gaya ng paglalaba ng kobre-kama. Kaya ng Recurrence ang dalawa at may kasaysayan pa, kaya walang kailangang manghula.',
+      intro: 'May mga gawaing may takdang araw, gaya ng pagtatapon ng basura tuwing Huwebes. Ang iba ay ginagawa lang paminsan-minsan, gaya ng paglalaba ng kobre-kama. Kaya ng Mga Gawain app ang dalawa at may kasaysayan pa, kaya walang kailangang manghula.',
       sampleTitle: 'Panimulang listahan ng gawaing-bahay',
       sample: [
         { name: 'Itapon ang basura', schedule: 'Tuwing Huwebes' },
@@ -107,7 +106,7 @@ const fil: SiteContent = {
       related: ['family', 'home-maintenance', 'plants'],
     },
     bills: {
-      meta: { title: 'App na paalala para sa bayarin at subscription | Recurrence', description: 'Huwag kalimutan ang upa, credit card o renewal. Pinapaalala ng Recurrence ang bayarin bago ang due date at itinatala ang bawat bayad.' },
+      meta: { title: 'App na paalala para sa bayarin at subscription | Mga Gawain', description: 'Huwag kalimutan ang upa, credit card o renewal. Pinapaalala ng Mga Gawain app ang bayarin bago ang due date at itinatala ang bawat bayad.' },
       name: 'Bayarin at subscription',
       blurb: 'Upa, credit card, renewal',
       h1: 'Paalala bago ang due date, talaan pagkatapos magbayad',
@@ -127,11 +126,11 @@ const fil: SiteContent = {
       related: ['family', 'home-maintenance', 'car-maintenance'],
     },
     pets: {
-      meta: { title: 'Paalala sa gamot at pag-aalaga ng alaga | Recurrence', description: 'Tandaan ang pampurga, gamot sa pulgas, grooming at beterinaryo. Pinapaalala ng Recurrence sa tamang oras at itinatala ang bawat dosis at pagpapatingin.' },
+      meta: { title: 'Paalala sa gamot at pag-aalaga ng alaga | Mga Gawain', description: 'Tandaan ang pampurga, gamot sa pulgas, grooming at beterinaryo. Pinapaalala ng Mga Gawain app sa tamang oras at itinatala ang bawat dosis at pagpapatingin.' },
       name: 'Pag-aalaga ng alaga',
       blurb: 'Gamot, grooming, beterinaryo',
       h1: 'Paalala sa pag-aalaga ng alaga na may talaan ng bawat dosis',
-      intro: 'Madaling magkahalo ang buwanang gamot, grooming tuwing ilang linggo at taunang check-up. Pinapaalala ng Recurrence ang lahat at itinatala ang bawat isa, kaya masasabi mo sa beterinaryo kung kailan ang huling dosis.',
+      intro: 'Madaling magkahalo ang buwanang gamot, grooming tuwing ilang linggo at taunang check-up. Pinapaalala ng Mga Gawain app ang lahat at itinatala ang bawat isa, kaya masasabi mo sa beterinaryo kung kailan ang huling dosis.',
       sampleTitle: 'Panimulang listahan para sa alaga',
       sample: [
         { name: 'Gamot laban sa heartworm', schedule: 'Buwan-buwan tuwing ika-1' },
@@ -148,11 +147,11 @@ const fil: SiteContent = {
       related: ['family', 'chores', 'self-care'],
     },
     'home-maintenance': {
-      meta: { title: 'App para sa maintenance ng bahay | Recurrence', description: 'Air at water filter, smoke alarm at pana-panahong gawain: pinapaalala ng Recurrence ang maintenance ng bahay kapag oras na at may buong talaan.' },
+      meta: { title: 'App para sa maintenance ng bahay | Mga Gawain', description: 'Air at water filter, smoke alarm at pana-panahong gawain: pinapaalala ng Mga Gawain app ang maintenance ng bahay kapag oras na at may buong talaan.' },
       name: 'Maintenance ng bahay',
       blurb: 'Filter, smoke alarm, pana-panahong gawain',
       h1: 'Paalala para sa maintenance na ginagawa mo lang ilang beses sa isang taon',
-      intro: 'Napakadalang dumating ng filter, smoke alarm at pana-panahong gawain kaya madali silang makalimutan. Nagbibilang ang Recurrence mula sa huling pagkumpleto at sasabihan ka kapag oras na ulit.',
+      intro: 'Napakadalang dumating ng filter, smoke alarm at pana-panahong gawain kaya madali silang makalimutan. Nagbibilang ang Mga Gawain app mula sa huling pagkumpleto at sasabihan ka kapag oras na ulit.',
       sampleTitle: 'Panimulang listahan ng maintenance',
       sample: [
         { name: 'Palitan ang air filter', schedule: '3 buwan matapos gawin' },
@@ -168,11 +167,11 @@ const fil: SiteContent = {
       related: ['chores', 'car-maintenance', 'bills'],
     },
     'car-maintenance': {
-      meta: { title: 'App na paalala sa maintenance ng kotse | Recurrence', description: 'Change oil, presyon ng gulong at wiper: pinapaalala ng Recurrence ang maintenance ng kotse kapag oras na at itinatala ang mileage at mga tala.' },
+      meta: { title: 'App na paalala sa maintenance ng kotse | Mga Gawain', description: 'Change oil, presyon ng gulong at wiper: pinapaalala ng Mga Gawain app ang maintenance ng kotse kapag oras na at itinatala ang mileage at mga tala.' },
       name: 'Maintenance ng kotse',
       blurb: 'Langis, gulong, wiper',
       h1: 'Paalala sa maintenance ng kotse, may mileage sa mga tala',
-      intro: 'Magkakaiba ang iskedyul ng change oil, pagsusuri ng gulong at bagong wiper. Pinagsasama-sama ng Recurrence ang mga ito at naaalala kung ano ang ginawa mo noong nakaraan.',
+      intro: 'Magkakaiba ang iskedyul ng change oil, pagsusuri ng gulong at bagong wiper. Pinagsasama-sama ng Mga Gawain app ang mga ito at naaalala kung ano ang ginawa mo noong nakaraan.',
       sampleTitle: 'Panimulang listahan para sa kotse',
       sample: [
         { name: 'Change oil', schedule: '6 na buwan matapos gawin' },
@@ -189,11 +188,11 @@ const fil: SiteContent = {
       related: ['home-maintenance', 'bills', 'family'],
     },
     plants: {
-      meta: { title: 'App na paalala sa pagdidilig ng halaman | Recurrence', description: 'Diligan ang bawat halaman ayon sa sarili nitong iskedyul. Pinapaalala ng Recurrence kapag kailangan na ng tubig at ipinapakita kung sino ang nagdilig.' },
+      meta: { title: 'App na paalala sa pagdidilig ng halaman | Mga Gawain', description: 'Diligan ang bawat halaman ayon sa sarili nitong iskedyul. Pinapaalala ng Mga Gawain app kapag kailangan na ng tubig at ipinapakita kung sino ang nagdilig.' },
       name: 'Halaman at hardin',
       blurb: 'Pagdidilig, abono, paglipat ng paso',
       h1: 'Paalala sa pagdidilig na nagbibilang mula sa huling dilig',
-      intro: 'Hindi sumusunod sa kalendaryo ang mga halaman. Pinapaalala ng Recurrence ang pagdidilig pagkalipas ng takdang panahon mula sa huling dilig, kaya kung late kang nagdilig, uusog din ang susunod.',
+      intro: 'Hindi sumusunod sa kalendaryo ang mga halaman. Pinapaalala ng Mga Gawain app ang pagdidilig pagkalipas ng takdang panahon mula sa huling dilig, kaya kung late kang nagdilig, uusog din ang susunod.',
       sampleTitle: 'Panimulang listahan ng halaman',
       sample: [
         { name: 'Diligan ang mga halaman', schedule: '1 linggo matapos gawin' },
@@ -207,11 +206,11 @@ const fil: SiteContent = {
       related: ['chores', 'family', 'home-maintenance'],
     },
     'self-care': {
-      meta: { title: 'Paalala sa gupit, dentista at iba pa | Recurrence', description: 'Tandaan ang gupit, dentista, bagong sipilyo at bitamina. Pinapaalala ng Recurrence sa tamang oras at alam kung kailan ka huling pumunta.' },
+      meta: { title: 'Paalala sa gupit, dentista at iba pa | Mga Gawain', description: 'Tandaan ang gupit, dentista, bagong sipilyo at bitamina. Pinapaalala ng Mga Gawain app sa tamang oras at alam kung kailan ka huling pumunta.' },
       name: 'Pag-aalaga sa sarili',
       blurb: 'Gupit, dentista, bitamina',
       h1: 'Paalala sa pag-aalaga sa sarili para sa mga appointment na madaling ipagpaliban',
-      intro: 'Gupit tuwing anim na linggo, dentista dalawang beses isang taon at bagong sipilyo tuwing tatlong buwan. Tinatandaan ng Recurrence ang mga petsa para sa iyo.',
+      intro: 'Gupit tuwing anim na linggo, dentista dalawang beses isang taon at bagong sipilyo tuwing tatlong buwan. Tinatandaan ng Mga Gawain app ang mga petsa para sa iyo.',
       sampleTitle: 'Panimulang listahan para sa sarili',
       sample: [
         { name: 'Magpagupit', schedule: '6 na linggo matapos gawin' },
@@ -228,7 +227,7 @@ const fil: SiteContent = {
       related: ['pets', 'chores', 'bills'],
     },
     family: {
-      meta: { title: 'Shared na gawain at gawaing-bahay ng pamilya | Recurrence', description: 'Ibahagi ang paulit-ulit na gawain sa pamilya sa iCloud. Kahit sino ay puwedeng mag-check, at ipinapakita ng kasaysayan kung sino ang gumawa at kailan.' },
+      meta: { title: 'Shared na gawain at gawaing-bahay ng pamilya | Mga Gawain', description: 'Ibahagi ang paulit-ulit na gawain sa pamilya sa iCloud. Kahit sino ay puwedeng mag-check, at ipinapakita ng kasaysayan kung sino ang gumawa at kailan.' },
       name: 'Shared na gawain ng pamilya',
       blurb: 'Sino ang gumawa at kailan',
       h1: 'Shared na paulit-ulit na gawain para sa buong bahay',
@@ -240,7 +239,7 @@ const fil: SiteContent = {
         { name: 'Gamot laban sa heartworm', schedule: 'Buwan-buwan tuwing ika-1' },
       ],
       points: [
-        { title: 'Shared sa iCloud', body: 'Imbitahan ang pamilya sa kahit anong gawain gamit ang iCloud sharing. Recurrence at iCloud account lang ang kailangan nila.' },
+        { title: 'Shared sa iCloud', body: 'Imbitahan ang pamilya sa kahit anong gawain gamit ang iCloud sharing. Ang Mga Gawain app at iCloud account lang ang kailangan nila.' },
         { title: 'Tingnan kung sino ang gumawa', body: 'Makikita sa bawat pagkumpleto ng shared na gawain kung sino ang nag-check.' },
         { title: 'Paalala para sa lahat', body: 'Bawat isa ay nagtatakda ng paalalang bagay sa kanila.' },
       ],
@@ -255,18 +254,18 @@ const fil: SiteContent = {
 
   support: {
     meta: {
-      title: 'Suporta at tulong | Recurrence',
-      description: 'Tulong sa Recurrence: sync, pagbabahagi, paalala, widget at Premium. Mga sagot sa karaniwang tanong at kung paano kami makokontak.',
+      title: 'Suporta at tulong | Mga Gawain',
+      description: 'Tulong sa Mga Gawain app: sync, pagbabahagi, paalala, widget at Premium. Mga sagot sa karaniwang tanong at kung paano kami makokontak.',
     },
     h1: 'Paano ka namin matutulungan?',
-    intro: 'Mga sagot sa pinakakaraniwang tanong tungkol sa Recurrence. Nasa English ang app, kaya English ang pangalan ng mga button dito.',
+    intro: 'Mga sagot sa pinakakaraniwang tanong tungkol sa Mga Gawain app.',
     contact: { q: 'May iba ka pang tanong?', a: 'Mag-email sa amin sa support@shayesapps.com.' },
     faqTitle: 'Mga karaniwang tanong',
     faq: [
-      { q: 'Hindi nagsi-sync ang mga gawain sa mga device ko.', a: 'Nagsi-sync ang Recurrence sa iCloud. Sa bawat device, tiyaking naka-sign in ka sa iCloud gamit ang parehong Apple Account, online ka, at hindi puno ang iCloud storage. Tingnan din sa Settings app, sa pangalan mo > iCloud, na pinapayagang gumamit ng iCloud ang Recurrence. Sa Recurrence, ipinapakita ng Settings > iCloud ang status ng sync. Kung hindi pa rin nagsi-sync, i-tap ang Share Sync Report doon at ipadala sa amin ang report.' },
-      { q: 'Paano ko ibabahagi ang gawain sa iba?', a: 'Pindutin nang matagal ang gawain sa listahan at piliin ang Share, o i-tap ang share button sa itaas ng gawain. Piliin kung sino ang iimbitahan at kung puwede silang mag-edit o tumingin lang. Kailangan ng mga inimbitahan ang Recurrence at iCloud account. Ihinto ang pagbabahagi sa parehong menu, na Sharing na ang pangalan. Kapag binura ang shared na gawain, mabubura ito para sa lahat.' },
-      { q: 'Hindi ako nakakatanggap ng paalala.', a: 'Una, sa Settings app sa Notifications, tiyaking pinapayagang magpadala ng notification ang Recurrence at walang Focus na nagpapatahimik dito. Sa Recurrence, ipinapakita ng Settings > Notifications kung naka-on ang pahintulot. May sariling paalala ang bawat gawain kapag ine-edit, sa bahaging Notifications: bago, sa mismong araw o pagkatapos ng takdang araw. Itinatakda ng Settings > Defaults > Notifications ang mga paalalang kasama ng bagong gawain. Nililimitahan ng iOS kung ilang paalala ang puwedeng iiskedyul nang maaga ng isang app, kaya buksan paminsan-minsan ang Recurrence para tuloy-tuloy ang mga paalala.' },
-      { q: 'Paano ibalik ang nabili kong Premium?', a: 'Sa Recurrence, pumunta sa Settings, i-tap ang Explore sa banner ng Recurrence Premium, saka i-tap ang Restore sa ibaba ng screen. Tiyaking naka-sign in ka gamit ang Apple Account na ginamit mo sa pagbili ng Premium.' },
+      { q: 'Hindi nagsi-sync ang mga gawain sa mga device ko.', a: 'Nagsi-sync ang Mga Gawain app sa iCloud. Sa bawat device, tiyaking naka-sign in ka sa iCloud gamit ang parehong Apple Account, online ka, at hindi puno ang iCloud storage. Tingnan din sa Settings app, sa pangalan mo > iCloud, na pinapayagang gumamit ng iCloud ang Mga Gawain app. Sa Mga Gawain app, ipinapakita ng Mga Setting > iCloud ang status ng sync. Kung hindi pa rin nagsi-sync, ibahagi sa amin ang sync report mula roon.' },
+      { q: 'Paano ko ibabahagi ang gawain sa iba?', a: 'Pindutin nang matagal ang gawain sa listahan at piliin ang Ibahagi, o i-tap ang share button sa itaas ng gawain. Piliin kung sino ang iimbitahan at kung puwede silang mag-edit o tumingin lang. Kailangan ng mga inimbitahan ang Mga Gawain app at iCloud account. Ihinto ang pagbabahagi sa parehong menu, na Pagbabahagi na ang pangalan. Kapag binura ang shared na gawain, mabubura ito para sa lahat.' },
+      { q: 'Hindi ako nakakatanggap ng paalala.', a: 'Una, sa Settings app sa Notifications, tiyaking pinapayagang magpadala ng notification ang Mga Gawain app at walang Focus na nagpapatahimik dito. Sa Mga Gawain app, ipinapakita ng Mga Setting > Mga Notification kung naka-on ang pahintulot. May sariling paalala ang bawat gawain kapag ine-edit, sa bahaging Mga Notification: bago, sa mismong araw o pagkatapos ng takdang araw. Itinatakda ng Mga Setting > Mga Default > Mga Notification ang mga paalalang kasama ng bagong gawain. Nililimitahan ng iOS kung ilang paalala ang puwedeng iiskedyul nang maaga ng isang app, kaya buksan paminsan-minsan ang Mga Gawain app para tuloy-tuloy ang mga paalala.' },
+      { q: 'Paano ibalik ang nabili kong Premium?', a: 'Sa Mga Gawain app, pumunta sa Mga Setting, i-tap ang Tuklasin sa banner ng Recurrence Premium, saka i-tap ang I-restore sa ibaba ng screen. Tiyaking naka-sign in ka gamit ang Apple Account na ginamit mo sa pagbili ng Premium.' },
       { q: 'Puwede ko bang subukan muna ang Premium?', a: 'Oo. May libreng trial ang Recurrence Premium, na makikita mo sa App Store bago mag-subscribe.' },
       { q: 'Gumagana ba ang Premium sa lahat ng device ko?', a: 'Oo. Isang bili lang para mabuksan ang Premium sa iPhone, iPad at Mac, at puwede mo itong ibahagi sa pamilya sa Family Sharing.' },
       { q: 'Paano ko kakanselahin ang subscription ko?', a: 'Pinamamahalaan ang subscription sa settings ng iyong Apple Account, at puwede mo itong kanselahin anumang oras, hanggang 24 oras bago ang susunod na renewal.' },
@@ -275,9 +274,9 @@ const fil: SiteContent = {
 
   tools,
   screenAlt: {
-    home: 'Listahan ng Recurrence sa iPhone na may overdue, ngayon at paparating na gawain',
+    home: 'Listahan ng Mga Gawain app sa iPhone na may overdue, ngayon at paparating na gawain',
     history: 'Kasaysayan ng pagkumpleto ng isang gawain, may petsa at tala',
-    widgets: 'Mga widget ng Recurrence sa Home Screen ng iPhone',
+    widgets: 'Mga widget ng Mga Gawain app sa Home Screen ng iPhone',
     add: 'Pag-edit ng gawaing umuulit 4 na linggo matapos ang huling pagkumpleto',
   },
 

@@ -1,5 +1,4 @@
-// Hungarian copy, written from en-US. Informal "te". The app isn't localized in
-// Hungarian yet, so it's called Recurrence and its buttons are quoted in English.
+// Hungarian copy, written from en-US. Informal "te". The app's Home Screen name is Feladatok.
 
 import type { SiteContent } from './types';
 import enUS from './en-US';
@@ -8,13 +7,13 @@ import tools from './tools/hu';
 const hu: SiteContent = {
   home: {
     meta: {
-      title: 'Recurrence: ismétlődő feladatok iPhone-ra, iPadre és Macre',
-      description: 'Házimunka, számlák, a kisállat gyógyszerei és a ház karbantartása. A Recurrence emlékeztet az ismétlődő feladatokra, és megjegyzi, mikor végezted el őket. Ingyenes.',
+      title: 'Feladatok app: ismétlődő feladatok iPhone-ra, iPadre és Macre',
+      description: 'Házimunka, számlák, a kisállat gyógyszerei és a ház karbantartása. A Feladatok app emlékeztet az ismétlődő feladatokra, és megjegyzi, mikor végezted el őket.',
     },
     heroAccentBefore: 'Légy képben minden ',
     heroAccent: 'ismétlődő feladattal',
     heroAccentAfter: '',
-    intro: 'Házimunka, számlák, a kisállat gyógyszerei és a ház karbantartása. A Recurrence szól, amikor valami esedékes, és minden alkalmat megjegyez.',
+    intro: 'Házimunka, számlák, a kisállat gyógyszerei és a ház karbantartása. A Feladatok app szól, amikor valami esedékes, és minden alkalmat megjegyez.',
     useCasesTitle: 'Egy app mindenre, ami ismétlődik',
     useCasesIntro: 'A szemétkiviteltől a kisállat éves állatorvosi vizsgálatáig minden feladatnak saját ütemezése és előzménye van.',
     historyKicker: 'Előzmények',
@@ -33,7 +32,7 @@ const hu: SiteContent = {
     freeBody: 'Legfeljebb 5 feladatot ingyen követhetsz. A Recurrence Premium korlátlan és megosztott feladatokat nyit meg havi vagy éves előfizetéssel, vagy egyszeri, örökös vásárlással.',
     faqTitle: 'Kérdések',
     faq: [
-      { q: 'Miben más a Recurrence, mint egy teendőlista?', a: 'A teendőlista elfelejti a feladatot, amint kipipálod. A Recurrence beütemezi a következő alkalmat, és minden elvégzést jegyzetekkel együtt ment, így mindig tudod, mikor csináltál valamit utoljára.' },
+      { q: 'Miben más a Feladatok app, mint egy teendőlista?', a: 'A teendőlista elfelejti a feladatot, amint kipipálod. A Feladatok app beütemezi a következő alkalmat, és minden elvégzést jegyzetekkel együtt ment, így mindig tudod, mikor csináltál valamit utoljára.' },
       { q: 'Megoszthatom a feladatokat a családommal?', a: 'Igen. Bármelyik feladatot megoszthatod iCloudon, és a meghívottak is kipipálhatják. Minden feladat előzménye mutatja, ki és mikor végezte el.' },
       { q: 'Mi van, ha lemaradok egy feladattal?', a: 'Átkerül a lejártak közé, és tovább emlékeztet. Ha egy feladatnak egyszerűen újra kell indulnia, amikor elvégzed, válaszd az utolsó elvégzéstől számított ismétlést, így nem halmozódnak a kihagyott hetek.' },
     ],
@@ -41,11 +40,11 @@ const hu: SiteContent = {
 
   features: {
     meta: {
-      title: 'Funkciók: ütemezés, emlékeztetők és előzmények | Recurrence',
+      title: 'Funkciók: ütemezés, emlékeztetők és előzmények | Feladatok',
       description: 'Rugalmas ismétlés, emlékeztetők a határidő előtt és után, teljes előzmény jegyzetekkel, widgetek, iCloud-megosztás és szinkronizálás az eszközeid között.',
     },
     h1: 'Minden, ami kell, hogy lépést tarts azzal, ami ismétlődik',
-    intro: 'A Recurrence egy gondolatra épül: egy ismétlődő feladat sosincs végleg kész. Visszatér, és jó tudni, mikor csináltad utoljára.',
+    intro: 'A Feladatok app egy gondolatra épül: egy ismétlődő feladat sosincs végleg kész. Visszatér, és jó tudni, mikor csináltad utoljára.',
     sections: [
       {
         title: 'Ismételd bármilyen ütemezéssel',
@@ -76,20 +75,20 @@ const hu: SiteContent = {
 
   useCasesHub: {
     meta: {
-      title: 'Házimunka, számlák, kisállatok és más | Recurrence',
-      description: 'Ötletek a Recurrence használatához: házimunka, számlák, kisállat-gyógyszerek, ház- és autókarbantartás, növények, öngondoskodás és család, kész listákkal.',
+      title: 'Házimunka, számlák, kisállatok és más | Feladatok',
+      description: 'Ötletek a Feladatok app használatához: házimunka, számlák, kisállat-gyógyszerek, ház- és autókarbantartás, növények, öngondoskodás és család, kész listákkal.',
     },
     h1: 'Mit szeretnél számon tartani?',
-    intro: 'A Recurrence mindenre jó, ami ismétlődik. Íme a legnépszerűbb felhasználások, mindegyikhez kész lista az induláshoz.',
+    intro: 'A Feladatok app mindenre jó, ami ismétlődik. Íme a legnépszerűbb felhasználások, mindegyikhez kész lista az induláshoz.',
   },
 
   useCases: {
     chores: {
-      meta: { title: 'App az ismétlődő házimunkákhoz | Recurrence', description: 'Szemét, mosás és takarítás: a Recurrence nyilvántartja az ismétlődő házimunkákat, szól, amikor esedékesek, és mutatja, mikor végezték el utoljára.' },
+      meta: { title: 'App az ismétlődő házimunkákhoz | Feladatok', description: 'Szemét, mosás és takarítás: a Feladatok app nyilvántartja az ismétlődő házimunkákat, szól, amikor esedékesek, és mutatja, mikor végezték el utoljára.' },
       name: 'Házimunka',
       blurb: 'Szemét, mosás, takarítás',
       h1: 'Házimunka-beosztás, amely emlékszik, mikor végezték el',
-      intro: 'Egyes munkáknak fix napjuk van, például csütörtökön a szemétkivitel. Másokat elég időnként elvégezni, mint az ágynemű mosását. A Recurrence mindkettőt kezeli, és vezeti az előzményeket, így senkinek sem kell találgatnia.',
+      intro: 'Egyes munkáknak fix napjuk van, például csütörtökön a szemétkivitel. Másokat elég időnként elvégezni, mint az ágynemű mosását. A Feladatok app mindkettőt kezeli, és vezeti az előzményeket, így senkinek sem kell találgatnia.',
       sampleTitle: 'Kezdő házimunkalista',
       sample: [
         { name: 'Szemetet kivinni', schedule: 'Minden csütörtökön' },
@@ -106,7 +105,7 @@ const hu: SiteContent = {
       related: ['family', 'home-maintenance', 'plants'],
     },
     bills: {
-      meta: { title: 'App számla- és előfizetés-emlékeztetőkhöz | Recurrence', description: 'Ne felejtsd el a lakbért, a hitelkártya-számlát vagy a megújításokat. A Recurrence a határidő előtt emlékeztet, és minden befizetést ment.' },
+      meta: { title: 'App számla- és előfizetés-emlékeztetőkhöz | Feladatok', description: 'Ne felejtsd el a lakbért, a hitelkártya-számlát vagy a megújításokat. A Feladatok app a határidő előtt emlékeztet, és minden befizetést ment.' },
       name: 'Számlák és előfizetések',
       blurb: 'Lakbér, hitelkártya, megújítások',
       h1: 'Számlaemlékeztetők a határidő előtt, nyilvántartás fizetés után',
@@ -126,11 +125,11 @@ const hu: SiteContent = {
       related: ['family', 'home-maintenance', 'car-maintenance'],
     },
     pets: {
-      meta: { title: 'Kisállat-gyógyszer és ápolási emlékeztetők | Recurrence', description: 'Ne felejtsd el a féreghajtót, a bolhairtót, a kozmetikust és az állatorvost. A Recurrence időben szól, és minden adagot és vizsgálatot rögzít.' },
+      meta: { title: 'Kisállat-gyógyszer és ápolási emlékeztetők | Feladatok', description: 'Ne felejtsd el a féreghajtót, a bolhairtót, a kozmetikust és az állatorvost. A Feladatok app időben szól, és minden adagot és vizsgálatot rögzít.' },
       name: 'Kisállatgondozás',
       blurb: 'Gyógyszer, kozmetika, állatorvos',
       h1: 'Kisállatgondozási emlékeztetők minden adag nyilvántartásával',
-      intro: 'A havi gyógyszerek, a néhány hetente esedékes kozmetika és az éves vizsgálat könnyen összekeveredik. A Recurrence emlékeztet rájuk és mindet rögzíti, így pontosan megmondhatod az állatorvosnak, mikor volt az utolsó adag.',
+      intro: 'A havi gyógyszerek, a néhány hetente esedékes kozmetika és az éves vizsgálat könnyen összekeveredik. A Feladatok app emlékeztet rájuk és mindet rögzíti, így pontosan megmondhatod az állatorvosnak, mikor volt az utolsó adag.',
       sampleTitle: 'Kezdő kisállatlista',
       sample: [
         { name: 'Szívféreg elleni gyógyszer', schedule: 'Minden hónap 1-jén' },
@@ -147,11 +146,11 @@ const hu: SiteContent = {
       related: ['family', 'chores', 'self-care'],
     },
     'home-maintenance': {
-      meta: { title: 'App a ház karbantartásához | Recurrence', description: 'Lég- és vízszűrők, füstérzékelők és szezonális munkák: a Recurrence emlékeztet a ház karbantartására, amikor esedékes, és teljes nyilvántartást vezet.' },
+      meta: { title: 'App a ház karbantartásához | Feladatok', description: 'Lég- és vízszűrők, füstérzékelők és szezonális munkák: a Feladatok app emlékeztet a ház karbantartására, amikor esedékes, és teljes nyilvántartást vezet.' },
       name: 'Ház karbantartása',
       blurb: 'Szűrők, füstérzékelők, szezonális munkák',
       h1: 'Emlékeztetők a karbantartásokra, amiket évente csak párszor végzel',
-      intro: 'Szűrők, füstérzékelők és szezonális munkák olyan ritkán jönnek, hogy könnyű elfelejteni őket. A Recurrence az utolsó elvégzéstől számol, és szól, amikor újra esedékes.',
+      intro: 'Szűrők, füstérzékelők és szezonális munkák olyan ritkán jönnek, hogy könnyű elfelejteni őket. A Feladatok app az utolsó elvégzéstől számol, és szól, amikor újra esedékes.',
       sampleTitle: 'Kezdő karbantartási lista',
       sample: [
         { name: 'Légszűrőt cserélni', schedule: '3 hónappal az elvégzés után' },
@@ -167,11 +166,11 @@ const hu: SiteContent = {
       related: ['chores', 'car-maintenance', 'bills'],
     },
     'car-maintenance': {
-      meta: { title: 'App autókarbantartási emlékeztetőkhöz | Recurrence', description: 'Olajcsere, guminyomás és ablaktörlők: a Recurrence emlékeztet az autó karbantartására, amikor esedékes, és rögzíti a kilométert és a jegyzeteket.' },
+      meta: { title: 'App autókarbantartási emlékeztetőkhöz | Feladatok', description: 'Olajcsere, guminyomás és ablaktörlők: a Feladatok app emlékeztet az autó karbantartására, amikor esedékes, és rögzíti a kilométert és a jegyzeteket.' },
       name: 'Autókarbantartás',
       blurb: 'Olaj, gumik, ablaktörlők',
       h1: 'Autókarbantartási emlékeztetők, a kilométeróra állásával a jegyzetekben',
-      intro: 'Az olajcserének, a gumiellenőrzésnek és az új ablaktörlőknek mind más az ütemezése. A Recurrence együtt tartja őket, és megjegyzi, mit csináltál legutóbb.',
+      intro: 'Az olajcserének, a gumiellenőrzésnek és az új ablaktörlőknek mind más az ütemezése. A Feladatok app együtt tartja őket, és megjegyzi, mit csináltál legutóbb.',
       sampleTitle: 'Kezdő autós lista',
       sample: [
         { name: 'Olajcsere', schedule: '6 hónappal az elvégzés után' },
@@ -188,11 +187,11 @@ const hu: SiteContent = {
       related: ['home-maintenance', 'bills', 'family'],
     },
     plants: {
-      meta: { title: 'App növénylocsolási emlékeztetőkhöz | Recurrence', description: 'Locsolj minden növényt a saját ütemében. A Recurrence szól, amikor egy növény vizet kér, az utolsó locsolástól számol, és mutatja, ki locsolt.' },
+      meta: { title: 'App növénylocsolási emlékeztetőkhöz | Feladatok', description: 'Locsolj minden növényt a saját ütemében. A Feladatok app szól, amikor egy növény vizet kér, az utolsó locsolástól számol, és mutatja, ki locsolt.' },
       name: 'Növények és kert',
       blurb: 'Locsolás, tápoldat, átültetés',
       h1: 'Locsolási emlékeztetők, amelyek az utolsó locsolástól számolnak',
-      intro: 'A növények nem követik a naptárt. A Recurrence adott idővel az előző locsolás után emlékeztet, így ha később locsolsz, a következő is csúszik.',
+      intro: 'A növények nem követik a naptárt. A Feladatok app adott idővel az előző locsolás után emlékeztet, így ha később locsolsz, a következő is csúszik.',
       sampleTitle: 'Kezdő növénylista',
       sample: [
         { name: 'Növényeket locsolni', schedule: '1 héttel az elvégzés után' },
@@ -206,11 +205,11 @@ const hu: SiteContent = {
       related: ['chores', 'family', 'home-maintenance'],
     },
     'self-care': {
-      meta: { title: 'Fodrász-, fogorvos- és más emlékeztetők | Recurrence', description: 'Ne felejtsd el a fodrászt, a fogorvost, az új fogkefét és a vitaminokat. A Recurrence időben szól, és tudja, mikor voltál utoljára.' },
+      meta: { title: 'Fodrász-, fogorvos- és más emlékeztetők | Feladatok', description: 'Ne felejtsd el a fodrászt, a fogorvost, az új fogkefét és a vitaminokat. A Feladatok app időben szól, és tudja, mikor voltál utoljára.' },
       name: 'Öngondoskodás',
       blurb: 'Fodrász, fogorvos, vitaminok',
       h1: 'Öngondoskodási emlékeztetők a könnyen halogatott időpontokhoz',
-      intro: 'Hajvágás hathetente, fogorvos évente kétszer és új fogkefe háromhavonta. A Recurrence megjegyzi helyetted a dátumokat.',
+      intro: 'Hajvágás hathetente, fogorvos évente kétszer és új fogkefe háromhavonta. A Feladatok app megjegyzi helyetted a dátumokat.',
       sampleTitle: 'Kezdő öngondoskodási lista',
       sample: [
         { name: 'Hajvágás', schedule: '6 héttel az elvégzés után' },
@@ -227,7 +226,7 @@ const hu: SiteContent = {
       related: ['pets', 'chores', 'bills'],
     },
     family: {
-      meta: { title: 'Megosztott családi feladatok és házimunka | Recurrence', description: 'Oszd meg az ismétlődő feladatokat a családdal iCloudon. Bárki kipipálhatja őket, és minden feladat előzménye mutatja, ki és mikor végezte el.' },
+      meta: { title: 'Megosztott családi feladatok és házimunka | Feladatok', description: 'Oszd meg az ismétlődő feladatokat a családdal iCloudon. Bárki kipipálhatja őket, és minden feladat előzménye mutatja, ki és mikor végezte el.' },
       name: 'Megosztott családi feladatok',
       blurb: 'Ki csinálta és mikor',
       h1: 'Megosztott ismétlődő feladatok az egész háztartásnak',
@@ -239,7 +238,7 @@ const hu: SiteContent = {
         { name: 'Szívféreg elleni gyógyszer', schedule: 'Minden hónap 1-jén' },
       ],
       points: [
-        { title: 'Megosztás iCloudon', body: 'Hívd meg a családtagokat bármelyik feladathoz iCloud-megosztással. Csak a Recurrence és egy iCloud-fiók kell nekik.' },
+        { title: 'Megosztás iCloudon', body: 'Hívd meg a családtagokat bármelyik feladathoz iCloud-megosztással. Csak a Feladatok app és egy iCloud-fiók kell nekik.' },
         { title: 'Látod, ki csinálta', body: 'A megosztott feladat minden elvégzésénél látszik, ki pipálta ki.' },
         { title: 'Emlékeztető mindenkinek', body: 'Mindenki beállítja a neki megfelelő emlékeztetőket.' },
       ],
@@ -254,18 +253,18 @@ const hu: SiteContent = {
 
   support: {
     meta: {
-      title: 'Támogatás és súgó | Recurrence',
-      description: 'Segítség a Recurrence-hez: szinkronizálás, megosztás, emlékeztetők, widgetek és Premium. Válaszok a gyakori kérdésekre és elérhetőségünk.',
+      title: 'Támogatás és súgó | Feladatok',
+      description: 'Segítség a Feladatok apphoz: szinkronizálás, megosztás, emlékeztetők, widgetek és Premium. Válaszok a gyakori kérdésekre és elérhetőségünk.',
     },
     h1: 'Miben segíthetünk?',
-    intro: 'Válaszok a Recurrence-szel kapcsolatos leggyakoribb kérdésekre. Az app angol nyelvű, ezért a gombok nevét angolul írjuk.',
+    intro: 'Válaszok a Feladatok appal kapcsolatos leggyakoribb kérdésekre.',
     contact: { q: 'Más kérdésed van?', a: 'Írj nekünk: support@shayesapps.com.' },
     faqTitle: 'Gyakori kérdések',
     faq: [
-      { q: 'A feladatok nem szinkronizálódnak az eszközeim között.', a: 'A Recurrence iCloudon szinkronizál. Minden eszközön ellenőrizd, hogy ugyanazzal az Apple-fiókkal vagy bejelentkezve az iCloudba, van internet, és az iCloud-tárhely nincs tele. A Beállítások app neved > iCloud részében is nézd meg, hogy a Recurrence használhatja-e az iCloudot. A Recurrence-ben a Settings > iCloud mutatja a szinkronizálás állapotát. Ha még mindig nem szinkronizál, koppints ott a Share Sync Report gombra, és küldd el nekünk a jelentést.' },
-      { q: 'Hogyan oszthatok meg feladatot valakivel?', a: 'Nyomd meg hosszan a feladatot a listában, és válaszd a Share lehetőséget, vagy koppints a megosztás gombra a feladat tetején. Válaszd ki, kit hívsz meg, és hogy módosíthat-e vagy csak megtekintheti. A meghívottaknak a Recurrence és egy iCloud-fiók kell. A megosztást ugyanabban a menüben állíthatod le, amely ekkor már Sharing néven szerepel. Egy megosztott feladat törlése mindenkinél törli.' },
-      { q: 'Nem kapok emlékeztetőket.', a: 'Először a Beállítások app Értesítések részében ellenőrizd, hogy a Recurrence küldhet-e értesítéseket, és hogy egy Fókusz mód sem némítja-e őket. A Recurrence-ben a Settings > Notifications mutatja, be van-e kapcsolva az engedély. Minden feladatnak szerkesztéskor saját emlékeztetői vannak a Notifications részben: határidő előtt, aznap vagy utána. A Settings > Defaults > Notifications határozza meg, milyen emlékeztetőkkel indulnak az új feladatok. Az iOS korlátozza, hány emlékeztetőt ütemezhet előre egy app, ezért nyisd meg néha a Recurrence-t, hogy az emlékeztetők folytatódjanak.' },
-      { q: 'Hogyan állíthatom vissza a Premium-vásárlást?', a: 'A Recurrence-ben menj a Settings részbe, a Recurrence Premium szalagon koppints az Explore gombra, majd a képernyő alján a Restore gombra. Győződj meg róla, hogy azzal az Apple-fiókkal vagy bejelentkezve, amellyel a Premiumot vetted.' },
+      { q: 'A feladatok nem szinkronizálódnak az eszközeim között.', a: 'A Feladatok app iCloudon szinkronizál. Minden eszközön ellenőrizd, hogy ugyanazzal az Apple-fiókkal vagy bejelentkezve az iCloudba, van internet, és az iCloud-tárhely nincs tele. A Beállítások app neved > iCloud részében is nézd meg, hogy a Feladatok app használhatja-e az iCloudot. A Feladatok appban a Beállítások > iCloud mutatja a szinkronizálás állapotát. Ha még mindig nem szinkronizál, oszd meg onnan velünk a szinkronizálási jelentést.' },
+      { q: 'Hogyan oszthatok meg feladatot valakivel?', a: 'Nyomd meg hosszan a feladatot a listában, és válaszd a Megosztás lehetőséget, vagy koppints a megosztás gombra a feladat tetején. Válaszd ki, kit hívsz meg, és hogy módosíthat-e vagy csak megtekintheti. A meghívottaknak a Feladatok app és egy iCloud-fiók kell. A megosztást ugyanabban a menüben állíthatod le, amely ekkor már Megosztás néven szerepel. Egy megosztott feladat törlése mindenkinél törli.' },
+      { q: 'Nem kapok emlékeztetőket.', a: 'Először a Beállítások app Értesítések részében ellenőrizd, hogy a Feladatok app küldhet-e értesítéseket, és hogy egy Fókusz mód sem némítja-e őket. A Feladatok appban a Beállítások > Értesítések mutatja, be van-e kapcsolva az engedély. Minden feladatnak szerkesztéskor saját emlékeztetői vannak az Értesítések részben: határidő előtt, aznap vagy utána. A Beállítások > Alapértékek > Értesítések határozza meg, milyen emlékeztetőkkel indulnak az új feladatok. Az iOS korlátozza, hány emlékeztetőt ütemezhet előre egy app, ezért nyisd meg néha a Feladatok appot, hogy az emlékeztetők folytatódjanak.' },
+      { q: 'Hogyan állíthatom vissza a Premium-vásárlást?', a: 'A Feladatok appban menj a Beállítások részbe, a Recurrence Premium szalagon koppints a Felfedezés gombra, majd a képernyő alján a Vásárlások visszaállítása gombra. Győződj meg róla, hogy azzal az Apple-fiókkal vagy bejelentkezve, amellyel a Premiumot vetted.' },
       { q: 'Kipróbálhatom először a Premiumot?', a: 'Igen. A Recurrence Premium ingyenes próbaidőszakot kínál, amelyet előfizetés előtt látsz az App Store-ban.' },
       { q: 'Minden eszközömön működik a Premium?', a: 'Igen. Egy vásárlás megnyitja a Premiumot iPhone-on, iPaden és Macen, és Családi megosztással megoszthatod a családoddal.' },
       { q: 'Hogyan mondhatom le az előfizetésemet?', a: 'Az előfizetést az Apple-fiókod beállításaiban kezeled, és bármikor lemondhatod, legkésőbb 24 órával a következő megújítás előtt.' },
@@ -274,9 +273,9 @@ const hu: SiteContent = {
 
   tools,
   screenAlt: {
-    home: 'Recurrence-lista iPhone-on lejárt, mai és közelgő feladatokkal',
+    home: 'A Feladatok app listája iPhone-on lejárt, mai és közelgő feladatokkal',
     history: 'Egy feladat elvégzési előzményei dátumokkal és jegyzetekkel',
-    widgets: 'Recurrence-widgetek az iPhone Főképernyőjén',
+    widgets: 'A Feladatok app widgetjei az iPhone Főképernyőjén',
     add: 'Egy feladat szerkesztése, amely 4 héttel az utolsó elvégzés után ismétlődik',
   },
 

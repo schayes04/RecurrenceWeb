@@ -1,5 +1,4 @@
-// Indonesian copy, written from en-US. Friendly "kamu". The app isn't localized in
-// Indonesian yet, so it's called Recurrence and its buttons are quoted in English.
+// Indonesian copy, written from en-US. Friendly "kamu". The app's Home Screen name is Tugas.
 
 import type { SiteContent } from './types';
 import enUS from './en-US';
@@ -8,13 +7,13 @@ import tools from './tools/id';
 const id: SiteContent = {
   home: {
     meta: {
-      title: 'Recurrence: tugas berulang di iPhone, iPad, dan Mac',
-      description: 'Pekerjaan rumah, tagihan, obat hewan peliharaan, dan perawatan rumah. Recurrence mengingatkan tugas berulang dan mencatat kapan kamu mengerjakannya. Gratis.',
+      title: 'Aplikasi Tugas: tugas berulang di iPhone, iPad, dan Mac',
+      description: 'Pekerjaan rumah, tagihan, obat hewan peliharaan, dan perawatan rumah. Aplikasi Tugas mengingatkan tugas berulang dan mencatat kapan kamu mengerjakannya. Gratis.',
     },
     heroAccentBefore: 'Pantau setiap ',
     heroAccent: 'tugas berulang',
     heroAccentAfter: '',
-    intro: 'Pekerjaan rumah, tagihan, obat hewan peliharaan, dan perawatan rumah. Recurrence mengingatkan saat sesuatu jatuh tempo dan mencatat setiap kali kamu mengerjakannya.',
+    intro: 'Pekerjaan rumah, tagihan, obat hewan peliharaan, dan perawatan rumah. Aplikasi Tugas mengingatkan saat sesuatu jatuh tempo dan mencatat setiap kali kamu mengerjakannya.',
     useCasesTitle: 'Satu aplikasi untuk semua yang berulang',
     useCasesIntro: 'Dari membuang sampah sampai pemeriksaan tahunan ke dokter hewan, setiap tugas punya jadwal dan riwayatnya sendiri.',
     historyKicker: 'Riwayat',
@@ -33,7 +32,7 @@ const id: SiteContent = {
     freeBody: 'Pantau hingga 5 tugas secara gratis. Recurrence Premium membuka tugas tanpa batas dan tugas bersama, dengan langganan bulanan atau tahunan, atau sekali beli seumur hidup.',
     faqTitle: 'Pertanyaan',
     faq: [
-      { q: 'Apa bedanya Recurrence dengan daftar tugas biasa?', a: 'Daftar tugas melupakan tugas begitu kamu mencentangnya. Recurrence menjadwalkan waktu berikutnya dan menyimpan setiap penyelesaian beserta catatannya, jadi kamu selalu tahu kapan terakhir mengerjakan sesuatu.' },
+      { q: 'Apa bedanya aplikasi Tugas dengan daftar tugas biasa?', a: 'Daftar tugas melupakan tugas begitu kamu mencentangnya. Aplikasi Tugas menjadwalkan waktu berikutnya dan menyimpan setiap penyelesaian beserta catatannya, jadi kamu selalu tahu kapan terakhir mengerjakan sesuatu.' },
       { q: 'Bisakah saya berbagi tugas dengan keluarga?', a: 'Bisa. Bagikan tugas apa pun lewat iCloud, dan orang yang kamu undang juga bisa mencentangnya. Riwayat setiap tugas menunjukkan siapa yang mengerjakan dan kapan.' },
       { q: 'Bagaimana kalau saya melewatkan tugas?', a: 'Tugas itu pindah ke daftar terlambat dan terus mengingatkan. Untuk tugas yang cukup dimulai ulang saat dikerjakan, pilih berulang sejak terakhir selesai agar minggu yang terlewat tidak menumpuk.' },
     ],
@@ -41,11 +40,11 @@ const id: SiteContent = {
 
   features: {
     meta: {
-      title: 'Fitur: jadwal, pengingat, dan riwayat | Recurrence',
+      title: 'Fitur: jadwal, pengingat, dan riwayat | Tugas',
       description: 'Pengulangan fleksibel, pengingat sebelum dan sesudah jatuh tempo, riwayat lengkap dengan catatan, widget, berbagi lewat iCloud, dan sinkronisasi antarperangkat.',
     },
     h1: 'Semua yang kamu butuhkan untuk mengikuti hal-hal yang berulang',
-    intro: 'Recurrence dibangun di atas satu gagasan: tugas berulang tidak pernah benar-benar selesai. Ia kembali lagi, dan berguna untuk tahu kapan terakhir kamu melakukannya.',
+    intro: 'Aplikasi Tugas dibangun di atas satu gagasan: tugas berulang tidak pernah benar-benar selesai. Ia kembali lagi, dan berguna untuk tahu kapan terakhir kamu melakukannya.',
     sections: [
       {
         title: 'Ulangi dengan jadwal apa pun',
@@ -76,20 +75,20 @@ const id: SiteContent = {
 
   useCasesHub: {
     meta: {
-      title: 'Pekerjaan rumah, tagihan, hewan, dan lainnya | Recurrence',
-      description: 'Ide untuk Recurrence: pekerjaan rumah, tagihan, obat hewan, perawatan rumah dan mobil, tanaman, perawatan diri, dan keluarga, dengan daftar siap pakai.',
+      title: 'Pekerjaan rumah, tagihan, hewan, dan lainnya | Tugas',
+      description: 'Ide untuk aplikasi Tugas: pekerjaan rumah, tagihan, obat hewan, perawatan rumah dan mobil, tanaman, perawatan diri, dan keluarga, dengan daftar siap pakai.',
     },
     h1: 'Apa yang ingin kamu pantau?',
-    intro: 'Recurrence cocok untuk apa saja yang berulang. Ini cara pakai paling populer, masing-masing dengan daftar siap pakai untuk memulai.',
+    intro: 'Aplikasi Tugas cocok untuk apa saja yang berulang. Ini cara pakai paling populer, masing-masing dengan daftar siap pakai untuk memulai.',
   },
 
   useCases: {
     chores: {
-      meta: { title: 'Aplikasi untuk pekerjaan rumah berulang | Recurrence', description: 'Sampah, cucian, dan bersih-bersih: Recurrence memantau pekerjaan rumah berulang, mengingatkan saat waktunya, dan menunjukkan kapan terakhir dikerjakan.' },
+      meta: { title: 'Aplikasi untuk pekerjaan rumah berulang | Tugas', description: 'Sampah, cucian, dan bersih-bersih: aplikasi Tugas memantau pekerjaan rumah berulang, mengingatkan saat waktunya, dan menunjukkan kapan terakhir dikerjakan.' },
       name: 'Pekerjaan rumah',
       blurb: 'Sampah, cucian, bersih-bersih',
       h1: 'Jadwal pekerjaan rumah yang ingat kapan semuanya dikerjakan',
-      intro: 'Sebagian pekerjaan punya hari tetap, seperti buang sampah setiap Kamis. Yang lain cukup dikerjakan sesekali, seperti mencuci seprai. Recurrence menangani keduanya dan menyimpan riwayat, jadi tidak ada yang perlu menebak.',
+      intro: 'Sebagian pekerjaan punya hari tetap, seperti buang sampah setiap Kamis. Yang lain cukup dikerjakan sesekali, seperti mencuci seprai. Aplikasi Tugas menangani keduanya dan menyimpan riwayat, jadi tidak ada yang perlu menebak.',
       sampleTitle: 'Daftar pekerjaan rumah untuk memulai',
       sample: [
         { name: 'Buang sampah', schedule: 'Setiap Kamis' },
@@ -106,7 +105,7 @@ const id: SiteContent = {
       related: ['family', 'home-maintenance', 'plants'],
     },
     bills: {
-      meta: { title: 'Aplikasi pengingat tagihan dan langganan | Recurrence', description: 'Jangan lupa sewa, tagihan kartu kredit, atau perpanjangan. Recurrence mengingatkan tagihan sebelum jatuh tempo dan mencatat setiap pembayaran.' },
+      meta: { title: 'Aplikasi pengingat tagihan dan langganan | Tugas', description: 'Jangan lupa sewa, tagihan kartu kredit, atau perpanjangan. Aplikasi Tugas mengingatkan tagihan sebelum jatuh tempo dan mencatat setiap pembayaran.' },
       name: 'Tagihan dan langganan',
       blurb: 'Sewa, kartu kredit, perpanjangan',
       h1: 'Pengingat tagihan sebelum jatuh tempo, catatan setelah dibayar',
@@ -126,11 +125,11 @@ const id: SiteContent = {
       related: ['family', 'home-maintenance', 'car-maintenance'],
     },
     pets: {
-      meta: { title: 'Pengingat obat dan perawatan hewan peliharaan | Recurrence', description: 'Ingat obat cacing, obat kutu, grooming, dan dokter hewan. Recurrence mengingatkan tepat waktu dan mencatat setiap dosis dan kunjungan.' },
+      meta: { title: 'Pengingat obat dan perawatan hewan peliharaan | Tugas', description: 'Ingat obat cacing, obat kutu, grooming, dan dokter hewan. Aplikasi Tugas mengingatkan tepat waktu dan mencatat setiap dosis dan kunjungan.' },
       name: 'Perawatan hewan peliharaan',
       blurb: 'Obat, grooming, dokter hewan',
       h1: 'Pengingat perawatan hewan dengan catatan setiap dosis',
-      intro: 'Obat bulanan, grooming setiap beberapa minggu, dan pemeriksaan tahunan mudah tertukar. Recurrence mengingatkan semuanya dan mencatat masing-masing, jadi kamu bisa memberi tahu dokter hewan persis kapan dosis terakhir diberikan.',
+      intro: 'Obat bulanan, grooming setiap beberapa minggu, dan pemeriksaan tahunan mudah tertukar. Aplikasi Tugas mengingatkan semuanya dan mencatat masing-masing, jadi kamu bisa memberi tahu dokter hewan persis kapan dosis terakhir diberikan.',
       sampleTitle: 'Daftar hewan peliharaan untuk memulai',
       sample: [
         { name: 'Obat cacing jantung', schedule: 'Setiap bulan tanggal 1' },
@@ -147,11 +146,11 @@ const id: SiteContent = {
       related: ['family', 'chores', 'self-care'],
     },
     'home-maintenance': {
-      meta: { title: 'Aplikasi perawatan rumah | Recurrence', description: 'Filter udara dan air, alarm asap, dan pekerjaan musiman: Recurrence mengingatkan perawatan rumah saat waktunya dan menyimpan catatan lengkapnya.' },
+      meta: { title: 'Aplikasi perawatan rumah | Tugas', description: 'Filter udara dan air, alarm asap, dan pekerjaan musiman: aplikasi Tugas mengingatkan perawatan rumah saat waktunya dan menyimpan catatan lengkapnya.' },
       name: 'Perawatan rumah',
       blurb: 'Filter, alarm asap, pekerjaan musiman',
       h1: 'Pengingat untuk perawatan yang hanya dilakukan beberapa kali setahun',
-      intro: 'Filter, alarm asap, dan pekerjaan musiman datang begitu jarang sampai mudah terlupa. Recurrence menghitung dari terakhir selesai dan memberi tahu saat waktunya tiba lagi.',
+      intro: 'Filter, alarm asap, dan pekerjaan musiman datang begitu jarang sampai mudah terlupa. Aplikasi Tugas menghitung dari terakhir selesai dan memberi tahu saat waktunya tiba lagi.',
       sampleTitle: 'Daftar perawatan untuk memulai',
       sample: [
         { name: 'Ganti filter udara', schedule: '3 bulan setelah selesai' },
@@ -167,11 +166,11 @@ const id: SiteContent = {
       related: ['chores', 'car-maintenance', 'bills'],
     },
     'car-maintenance': {
-      meta: { title: 'Aplikasi pengingat servis mobil | Recurrence', description: 'Ganti oli, tekanan ban, dan wiper: Recurrence mengingatkan perawatan mobil saat waktunya dan mencatat kilometer serta catatannya.' },
+      meta: { title: 'Aplikasi pengingat servis mobil | Tugas', description: 'Ganti oli, tekanan ban, dan wiper: aplikasi Tugas mengingatkan perawatan mobil saat waktunya dan mencatat kilometer serta catatannya.' },
       name: 'Perawatan mobil',
       blurb: 'Oli, ban, wiper',
       h1: 'Pengingat perawatan mobil dengan kilometer di catatan',
-      intro: 'Ganti oli, cek ban, dan wiper baru masing-masing punya jadwal berbeda. Recurrence menyatukannya dan ingat apa yang kamu lakukan terakhir kali.',
+      intro: 'Ganti oli, cek ban, dan wiper baru masing-masing punya jadwal berbeda. Aplikasi Tugas menyatukannya dan ingat apa yang kamu lakukan terakhir kali.',
       sampleTitle: 'Daftar mobil untuk memulai',
       sample: [
         { name: 'Ganti oli', schedule: '6 bulan setelah selesai' },
@@ -188,11 +187,11 @@ const id: SiteContent = {
       related: ['home-maintenance', 'bills', 'family'],
     },
     plants: {
-      meta: { title: 'Aplikasi pengingat menyiram tanaman | Recurrence', description: 'Siram setiap tanaman sesuai jadwalnya. Recurrence mengingatkan saat tanaman butuh air, menghitung dari penyiraman terakhir, dan menunjukkan siapa yang menyiram.' },
+      meta: { title: 'Aplikasi pengingat menyiram tanaman | Tugas', description: 'Siram setiap tanaman sesuai jadwalnya. Aplikasi Tugas mengingatkan saat tanaman butuh air, menghitung dari penyiraman terakhir, dan menunjukkan siapa yang menyiram.' },
       name: 'Tanaman dan kebun',
       blurb: 'Menyiram, memupuk, ganti pot',
       h1: 'Pengingat menyiram yang dihitung dari penyiraman terakhir',
-      intro: 'Tanaman tidak mengikuti kalender. Recurrence mengingatkan menyiram setelah jangka waktu tertentu sejak penyiraman terakhir, jadi kalau kamu menyiram terlambat, yang berikutnya ikut bergeser.',
+      intro: 'Tanaman tidak mengikuti kalender. Aplikasi Tugas mengingatkan menyiram setelah jangka waktu tertentu sejak penyiraman terakhir, jadi kalau kamu menyiram terlambat, yang berikutnya ikut bergeser.',
       sampleTitle: 'Daftar tanaman untuk memulai',
       sample: [
         { name: 'Siram tanaman', schedule: '1 minggu setelah selesai' },
@@ -206,11 +205,11 @@ const id: SiteContent = {
       related: ['chores', 'family', 'home-maintenance'],
     },
     'self-care': {
-      meta: { title: 'Pengingat potong rambut, dokter gigi, dan lainnya | Recurrence', description: 'Ingat potong rambut, dokter gigi, sikat gigi baru, dan vitamin. Recurrence mengingatkan tepat waktu dan tahu kapan terakhir kamu pergi.' },
+      meta: { title: 'Pengingat potong rambut, dokter gigi, dan lainnya | Tugas', description: 'Ingat potong rambut, dokter gigi, sikat gigi baru, dan vitamin. Aplikasi Tugas mengingatkan tepat waktu dan tahu kapan terakhir kamu pergi.' },
       name: 'Perawatan diri',
       blurb: 'Potong rambut, dokter gigi, vitamin',
       h1: 'Pengingat perawatan diri untuk janji yang mudah ditunda',
-      intro: 'Potong rambut setiap enam minggu, dokter gigi dua kali setahun, dan sikat gigi baru setiap tiga bulan. Recurrence mengingat tanggalnya untukmu.',
+      intro: 'Potong rambut setiap enam minggu, dokter gigi dua kali setahun, dan sikat gigi baru setiap tiga bulan. Aplikasi Tugas mengingat tanggalnya untukmu.',
       sampleTitle: 'Daftar perawatan diri untuk memulai',
       sample: [
         { name: 'Potong rambut', schedule: '6 minggu setelah selesai' },
@@ -227,7 +226,7 @@ const id: SiteContent = {
       related: ['pets', 'chores', 'bills'],
     },
     family: {
-      meta: { title: 'Tugas dan pekerjaan rumah bersama keluarga | Recurrence', description: 'Bagikan tugas berulang dengan keluarga lewat iCloud. Siapa pun bisa mencentangnya, dan riwayat setiap tugas menunjukkan siapa yang mengerjakan dan kapan.' },
+      meta: { title: 'Tugas dan pekerjaan rumah bersama keluarga | Tugas', description: 'Bagikan tugas berulang dengan keluarga lewat iCloud. Siapa pun bisa mencentangnya, dan riwayat setiap tugas menunjukkan siapa yang mengerjakan dan kapan.' },
       name: 'Tugas keluarga bersama',
       blurb: 'Siapa mengerjakan dan kapan',
       h1: 'Tugas berulang bersama untuk seisi rumah',
@@ -239,7 +238,7 @@ const id: SiteContent = {
         { name: 'Obat cacing jantung', schedule: 'Setiap bulan tanggal 1' },
       ],
       points: [
-        { title: 'Dibagikan lewat iCloud', body: 'Undang anggota keluarga ke tugas mana pun dengan berbagi iCloud. Mereka hanya perlu Recurrence dan akun iCloud.' },
+        { title: 'Dibagikan lewat iCloud', body: 'Undang anggota keluarga ke tugas mana pun dengan berbagi iCloud. Mereka hanya perlu aplikasi Tugas dan akun iCloud.' },
         { title: 'Lihat siapa yang mengerjakan', body: 'Setiap penyelesaian tugas bersama menunjukkan siapa yang mencentangnya.' },
         { title: 'Pengingat untuk semua', body: 'Masing-masing mengatur pengingat yang cocok untuknya.' },
       ],
@@ -254,18 +253,18 @@ const id: SiteContent = {
 
   support: {
     meta: {
-      title: 'Dukungan dan bantuan | Recurrence',
-      description: 'Bantuan untuk Recurrence: sinkronisasi, berbagi, pengingat, widget, dan Premium. Jawaban atas pertanyaan umum dan cara menghubungi kami.',
+      title: 'Dukungan dan bantuan | Tugas',
+      description: 'Bantuan untuk aplikasi Tugas: sinkronisasi, berbagi, pengingat, widget, dan Premium. Jawaban atas pertanyaan umum dan cara menghubungi kami.',
     },
     h1: 'Ada yang bisa kami bantu?',
-    intro: 'Jawaban atas pertanyaan paling umum tentang Recurrence. Aplikasinya berbahasa Inggris, jadi nama tombol ditulis dalam bahasa Inggris.',
+    intro: 'Jawaban atas pertanyaan paling umum tentang aplikasi Tugas.',
     contact: { q: 'Punya pertanyaan lain?', a: 'Kirim email ke support@shayesapps.com.' },
     faqTitle: 'Pertanyaan umum',
     faq: [
-      { q: 'Tugas tidak tersinkron antarperangkat.', a: 'Recurrence melakukan sinkronisasi lewat iCloud. Di setiap perangkat, pastikan kamu masuk ke iCloud dengan Akun Apple yang sama, terhubung ke internet, dan penyimpanan iCloud tidak penuh. Periksa juga di app Pengaturan, di namamu > iCloud, bahwa Recurrence diizinkan memakai iCloud. Di Recurrence, Settings > iCloud menunjukkan status sinkronisasi. Kalau masih tidak tersinkron, ketuk Share Sync Report di sana dan kirimkan laporannya kepada kami.' },
-      { q: 'Bagaimana cara berbagi tugas dengan orang lain?', a: 'Tekan lama tugas di daftar dan pilih Share, atau ketuk tombol bagikan di bagian atas tugas. Pilih siapa yang diundang dan apakah mereka bisa mengubah atau hanya melihat. Orang yang diundang membutuhkan Recurrence dan akun iCloud. Hentikan berbagi dari menu yang sama, yang kini bernama Sharing. Menghapus tugas bersama akan menghapusnya untuk semua orang.' },
-      { q: 'Saya tidak menerima pengingat.', a: 'Pertama, di app Pengaturan bagian Notifikasi, pastikan Recurrence boleh mengirim notifikasi dan tidak ada mode Fokus yang membisukannya. Di Recurrence, Settings > Notifications menunjukkan apakah izinnya aktif. Setiap tugas punya pengingatnya sendiri saat diedit, di bagian Notifications: sebelum, pada hari, atau sesudah jatuh tempo. Settings > Defaults > Notifications menentukan pengingat bawaan untuk tugas baru. iOS membatasi berapa banyak pengingat yang bisa dijadwalkan aplikasi sebelumnya, jadi buka Recurrence sesekali agar pengingat terus datang.' },
-      { q: 'Bagaimana cara memulihkan pembelian Premium?', a: 'Di Recurrence, buka Settings, ketuk Explore pada banner Recurrence Premium, lalu ketuk Restore di bagian bawah layar. Pastikan kamu masuk dengan Akun Apple yang dipakai untuk membeli Premium.' },
+      { q: 'Tugas tidak tersinkron antarperangkat.', a: 'Aplikasi Tugas melakukan sinkronisasi lewat iCloud. Di setiap perangkat, pastikan kamu masuk ke iCloud dengan Akun Apple yang sama, terhubung ke internet, dan penyimpanan iCloud tidak penuh. Periksa juga di app Pengaturan, di namamu > iCloud, bahwa aplikasi Tugas diizinkan memakai iCloud. Di aplikasi Tugas, Pengaturan > iCloud menunjukkan status sinkronisasi. Kalau masih tidak tersinkron, bagikan laporan sinkronisasi kepada kami dari sana.' },
+      { q: 'Bagaimana cara berbagi tugas dengan orang lain?', a: 'Tekan lama tugas di daftar dan pilih Bagikan, atau ketuk tombol bagikan di bagian atas tugas. Pilih siapa yang diundang dan apakah mereka bisa mengubah atau hanya melihat. Orang yang diundang membutuhkan aplikasi Tugas dan akun iCloud. Hentikan berbagi dari menu yang sama, yang kini bernama Berbagi. Menghapus tugas bersama akan menghapusnya untuk semua orang.' },
+      { q: 'Saya tidak menerima pengingat.', a: 'Pertama, di app Pengaturan bagian Notifikasi, pastikan aplikasi Tugas boleh mengirim notifikasi dan tidak ada mode Fokus yang membisukannya. Di aplikasi Tugas, Pengaturan > Notifikasi menunjukkan apakah izinnya aktif. Setiap tugas punya pengingatnya sendiri saat diedit, di bagian Notifikasi: sebelum, pada hari, atau sesudah jatuh tempo. Pengaturan > Default > Notifikasi menentukan pengingat bawaan untuk tugas baru. iOS membatasi berapa banyak pengingat yang bisa dijadwalkan aplikasi sebelumnya, jadi buka aplikasi Tugas sesekali agar pengingat terus datang.' },
+      { q: 'Bagaimana cara memulihkan pembelian Premium?', a: 'Di aplikasi Tugas, buka Pengaturan, ketuk Jelajahi pada banner Recurrence Premium, lalu ketuk Pulihkan Pembelian di bagian bawah layar. Pastikan kamu masuk dengan Akun Apple yang dipakai untuk membeli Premium.' },
       { q: 'Bisakah saya mencoba Premium dulu?', a: 'Bisa. Recurrence Premium menawarkan uji coba gratis, yang akan kamu lihat di App Store sebelum berlangganan.' },
       { q: 'Apakah Premium berfungsi di semua perangkat saya?', a: 'Ya. Sekali beli membuka Premium di iPhone, iPad, dan Mac, dan kamu bisa membaginya dengan keluarga lewat Keluarga Berbagi.' },
       { q: 'Bagaimana cara membatalkan langganan?', a: 'Kelola langganan di pengaturan Akun Apple-mu. Kamu bisa membatalkannya kapan saja, paling lambat 24 jam sebelum perpanjangan berikutnya.' },
@@ -274,9 +273,9 @@ const id: SiteContent = {
 
   tools,
   screenAlt: {
-    home: 'Daftar Recurrence di iPhone dengan tugas terlambat, hari ini, dan mendatang',
+    home: 'Daftar di aplikasi Tugas di iPhone dengan tugas terlambat, hari ini, dan mendatang',
     history: 'Riwayat penyelesaian sebuah tugas dengan tanggal dan catatan',
-    widgets: 'Widget Recurrence di Layar Utama iPhone',
+    widgets: 'Widget aplikasi Tugas di Layar Utama iPhone',
     add: 'Mengedit tugas yang berulang 4 minggu setelah terakhir selesai',
   },
 

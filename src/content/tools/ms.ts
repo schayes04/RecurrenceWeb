@@ -5,7 +5,7 @@ import type { ToolsContent } from '../types';
 const tools: ToolsContent = {
   howOften: {
     meta: {
-      title: 'Berapa kerap perlu membersih atau menukar? | Recurrence',
+      title: 'Berapa kerap perlu membersih atau menukar? | Tugasan',
       description: 'Berapa kerap perlu membasuh cadar, menukar berus gigi atau penapis udara, atau memberi ubat kutu? Selang biasa untuk perkara harian, di satu tempat.',
     },
     name: 'Berapa kerap perlu…?',
@@ -82,11 +82,11 @@ const tools: ToolsContent = {
     nextDate: 'Tarikh seterusnya',
     disclaimer: 'Ini selang biasa, bukan peraturan. Jika pengeluar, doktor haiwan, doktor gigi atau doktor berkata lain, ikut nasihat mereka.',
     ctaTitle: 'Berhenti meneka bila anda melakukannya',
-    ctaBody: 'Tambah mana-mana daripadanya ke Recurrence. Ia mengingatkan apabila tiba masanya dan menyimpan setiap kali anda melakukannya.',
+    ctaBody: 'Tambah mana-mana daripadanya ke aplikasi Tugasan. Ia mengingatkan apabila tiba masanya dan menyimpan setiap kali anda melakukannya.',
   },
   nextDue: {
     meta: {
-      title: 'Kalkulator tarikh seterusnya: bila lagi? | Recurrence',
+      title: 'Kalkulator tarikh seterusnya: bila lagi? | Tugasan',
       description: 'Masukkan bila kali terakhir anda melakukan sesuatu dan berapa kerap ia berulang, dan lihat tarikh seterusnya serta yang berikutnya. Percuma, peribadi, tanpa daftar.',
     },
     name: 'Kalkulator tarikh',
@@ -122,8 +122,8 @@ const tools: ToolsContent = {
     popularTitle: 'Paling kerap dijejaki',
     popularBody: 'Ketik satu untuk mengisi selang biasanya.',
     guideLink: 'Lihat panduan penuh “Berapa kerap”',
-    ctaTitle: 'Biar Recurrence yang mengira',
-    ctaBody: 'Tandakan tugasan sebagai siap dan Recurrence mengira tarikh seterusnya, mengingatkan anda dan menyimpan setiap kali anda melakukannya.',
+    ctaTitle: 'Biar aplikasi Tugasan yang mengira',
+    ctaBody: 'Tandakan tugasan sebagai siap dan aplikasi Tugasan mengira tarikh seterusnya, mengingatkan anda dan menyimpan setiap kali anda melakukannya.',
     howTitle: 'Cara tarikh seterusnya dikira',
     howSteps: [
       'Ia bermula dari hari terakhir anda melakukannya.',
@@ -131,13 +131,13 @@ const tools: ToolsContent = {
       'Jika hari itu tidak wujud, seperti 30 Februari, tarikhnya beralih ke hari terakhir bulan itu.',
       'Tarikh seterusnya dikira dari yang pertama, jadi sesuatu yang dibuat pada 31 haribulan kekal di hujung setiap bulan.',
     ],
-    howNote: 'Recurrence boleh mengulang tugasan begini, dikira dari kali terakhir siap, atau dengan kalendar tetap, seperti setiap Khamis atau 1 haribulan. Setiap tugasan menggunakan cara yang paling sesuai.',
+    howNote: 'Aplikasi Tugasan boleh mengulang tugasan begini, dikira dari kali terakhir siap, atau dengan kalendar tetap, seperti setiap Khamis atau 1 haribulan. Setiap tugasan menggunakan cara yang paling sesuai.',
     faqTitle: 'Tentang kalkulator',
     faq: [
       { q: 'Perlukah saya masukkan tarikh akhir atau hari saya melakukannya?', a: 'Hari anda benar-benar melakukannya. Dikira dari situ, jarak antara setiap kali kekal sama, dan itulah yang penting untuk penapis, ubat dan pemeriksaan.' },
       { q: 'Bagaimana dengan 29, 30 atau 31 haribulan?', a: 'Jika bulan seterusnya lebih pendek, tarikhnya beralih ke hari terakhir bulan itu. 31 Januari tambah sebulan ialah 28 Februari, atau 29 pada tahun lompat. Tarikh berikutnya kembali ke 31 apabila bulan itu mempunyainya.' },
       { q: 'Adakah apa yang saya masukkan disimpan atau dihantar?', a: 'Tidak. Tarikh dikira dalam pelayar anda. Tiada apa yang disimpan atau dihantar.' },
-      { q: 'Bagaimana untuk mendapat peringatan apabila tiba masanya?', a: 'Tambahkannya ke Recurrence pada iPhone, iPad atau Mac. Tandakan setiap kali siap, dan aplikasi mengira tarikh seterusnya, mengingatkan anda dan menyimpan setiap kali.' },
+      { q: 'Bagaimana untuk mendapat peringatan apabila tiba masanya?', a: 'Tambahkannya ke aplikasi Tugasan pada iPhone, iPad atau Mac. Tandakan setiap kali siap, dan aplikasi mengira tarikh seterusnya, mengingatkan anda dan menyimpan setiap kali.' },
     ],
   },
 };

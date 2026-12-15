@@ -5,7 +5,7 @@ import type { ToolsContent } from '../types';
 const tools: ToolsContent = {
   howOften: {
     meta: {
-      title: 'Kuinka usein pitää siivota, vaihtaa tai tarkistaa? | Recurrence',
+      title: 'Kuinka usein pitää siivota, vaihtaa tai tarkistaa? | Tehtävät',
       description: 'Kuinka usein lakanat pestään, hammasharja tai ilmansuodatin vaihdetaan tai lemmikille annetaan kirppulääke? Arjen tavalliset välit yhdessä paikassa.',
     },
     name: 'Kuinka usein pitäisi…?',
@@ -82,11 +82,11 @@ const tools: ToolsContent = {
     nextDate: 'Seuraava kerta',
     disclaimer: 'Nämä ovat tavallisia välejä, eivät sääntöjä. Jos valmistaja, eläinlääkäri, hammaslääkäri tai lääkäri sanoo toisin, noudata heidän ohjettaan.',
     ctaTitle: 'Lopeta arvailu, milloin teit sen',
-    ctaBody: 'Lisää mikä tahansa näistä Recurrenceen. Se muistuttaa, kun on aika, ja tallentaa jokaisen kerran.',
+    ctaBody: 'Lisää mikä tahansa näistä Tehtävät-sovellukseen. Se muistuttaa, kun on aika, ja tallentaa jokaisen kerran.',
   },
   nextDue: {
     meta: {
-      title: 'Seuraavan kerran laskuri: milloin taas? | Recurrence',
+      title: 'Seuraavan kerran laskuri: milloin taas? | Tehtävät',
       description: 'Kerro, milloin teit jotain viimeksi ja kuinka usein se toistuu, niin näet seuraavan kerran ja sitä seuraavat. Ilmainen, yksityinen, ei rekisteröitymistä.',
     },
     name: 'Päivämäärälaskuri',
@@ -122,8 +122,8 @@ const tools: ToolsContent = {
     popularTitle: 'Suosituimmat seurattavat',
     popularBody: 'Napauta yhtä, niin tavallinen väli täyttyy.',
     guideLink: 'Katso koko ”Kuinka usein” -opas',
-    ctaTitle: 'Anna Recurrencen laskea',
-    ctaBody: 'Merkitse tehtävä tehdyksi, niin Recurrence laskee seuraavan kerran, muistuttaa siitä ja muistaa jokaisen kerran.',
+    ctaTitle: 'Anna Tehtävät-sovelluksen laskea',
+    ctaBody: 'Merkitse tehtävä tehdyksi, niin Tehtävät-sovellus laskee seuraavan kerran, muistuttaa siitä ja muistaa jokaisen kerran.',
     howTitle: 'Miten seuraava kerta lasketaan',
     howSteps: [
       'Lähtökohtana on päivä, jona teit sen viimeksi.',
@@ -131,13 +131,13 @@ const tools: ToolsContent = {
       'Jos sitä päivää ei ole, kuten 30. helmikuuta, päivämäärä siirtyy kuukauden viimeiseen päivään.',
       'Myöhemmät päivämäärät lasketaan ensimmäisestä, joten 31. päivänä tehty asia pysyy jokaisen kuukauden lopussa.',
     ],
-    howNote: 'Recurrence voi toistaa tehtävän näin, viimeisestä kerrasta laskien, tai kiinteän kalenterin mukaan, kuten joka torstai tai kuun 1. päivä. Kukin tehtävä käyttää sille parhaiten sopivaa tapaa.',
+    howNote: 'Tehtävät-sovellus voi toistaa tehtävän näin, viimeisestä kerrasta laskien, tai kiinteän kalenterin mukaan, kuten joka torstai tai kuun 1. päivä. Kukin tehtävä käyttää sille parhaiten sopivaa tapaa.',
     faqTitle: 'Laskurista',
     faq: [
       { q: 'Annanko eräpäivän vai päivän, jona tein sen?', a: 'Päivän, jona oikeasti teit sen. Kun lasketaan siitä, väli kertojen välillä pysyy samana, ja juuri sillä on väliä suodattimissa, lääkkeissä ja tarkastuksissa.' },
       { q: 'Mitä tapahtuu 29., 30. tai 31. päivänä?', a: 'Jos seuraava kuukausi on lyhyempi, päivämäärä siirtyy sen viimeiseen päivään. 31. tammikuuta plus kuukausi on 28. helmikuuta, karkausvuonna 29. Myöhemmät päivämäärät palaavat 31. päivään aina kun kuukaudessa sellainen on.' },
       { q: 'Tallennetaanko tai lähetetäänkö syöttämäni tiedot?', a: 'Ei. Päivämäärät lasketaan selaimessasi. Mitään ei tallenneta eikä lähetetä.' },
-      { q: 'Miten saan muistutuksen, kun on aika?', a: 'Lisää se Recurrenceen iPhonessa, iPadissa tai Macissa. Merkitse se tehdyksi joka kerta, niin sovellus laskee seuraavan kerran, muistuttaa ja tallentaa jokaisen kerran.' },
+      { q: 'Miten saan muistutuksen, kun on aika?', a: 'Lisää se Tehtävät-sovellukseen iPhonessa, iPadissa tai Macissa. Merkitse se tehdyksi joka kerta, niin sovellus laskee seuraavan kerran, muistuttaa ja tallentaa jokaisen kerran.' },
     ],
   },
 };

@@ -5,7 +5,7 @@ import type { ToolsContent } from '../types';
 const tools: ToolsContent = {
   howOften: {
     meta: {
-      title: 'Gaano kadalas dapat maglinis, magpalit o magsuri? | Recurrence',
+      title: 'Gaano kadalas dapat maglinis, magpalit o magsuri? | Mga Gawain',
       description: 'Gaano kadalas maglaba ng kobre-kama, magpalit ng sipilyo o air filter, o magbigay ng gamot sa pulgas? Karaniwang pagitan ng araw-araw na bagay, sa iisang lugar.',
     },
     name: 'Gaano kadalas dapat…?',
@@ -82,11 +82,11 @@ const tools: ToolsContent = {
     nextDate: 'Susunod na petsa',
     disclaimer: 'Karaniwang pagitan ang mga ito, hindi patakaran. Kung iba ang sabi ng gumawa ng produkto, beterinaryo, dentista o doktor, sundin sila.',
     ctaTitle: 'Tigilan na ang panghuhula kung kailan mo ginawa',
-    ctaBody: 'Idagdag ang alinman sa mga ito sa Recurrence. Pinapaalala nito kapag oras na at sine-save ang bawat beses na ginawa mo.',
+    ctaBody: 'Idagdag ang alinman sa mga ito sa Mga Gawain app. Pinapaalala nito kapag oras na at sine-save ang bawat beses na ginawa mo.',
   },
   nextDue: {
     meta: {
-      title: 'Calculator ng susunod na petsa: kailan ulit? | Recurrence',
+      title: 'Calculator ng susunod na petsa: kailan ulit? | Mga Gawain',
       description: 'Ilagay kung kailan mo huling ginawa ang isang bagay at gaano kadalas ito umuulit, at makikita mo ang susunod na petsa. Libre, pribado, walang sign-up.',
     },
     name: 'Calculator ng petsa',
@@ -122,8 +122,8 @@ const tools: ToolsContent = {
     popularTitle: 'Pinakamadalas subaybayan',
     popularBody: 'I-tap ang isa para mailagay ang karaniwang pagitan nito.',
     guideLink: 'Tingnan ang buong gabay na “Gaano kadalas”',
-    ctaTitle: 'Hayaan ang Recurrence na magkalkula',
-    ctaBody: 'Markahang tapos ang gawain at kakalkulahin ng Recurrence ang susunod na petsa, papaalalahanan ka, at tatandaan ang bawat beses na ginawa mo.',
+    ctaTitle: 'Hayaan ang Mga Gawain app na magkalkula',
+    ctaBody: 'Markahang tapos ang gawain at kakalkulahin ng Mga Gawain app ang susunod na petsa, papaalalahanan ka, at tatandaan ang bawat beses na ginawa mo.',
     howTitle: 'Paano kinakalkula ang susunod na petsa',
     howSteps: [
       'Nagsisimula ito sa araw na huli mong ginawa.',
@@ -131,13 +131,13 @@ const tools: ToolsContent = {
       'Kung wala ang araw na iyon, gaya ng Pebrero 30, lilipat ang petsa sa huling araw ng buwan.',
       'Ang mga susunod na petsa ay binibilang mula sa una, kaya ang ginawa sa ika-31 ay mananatili sa katapusan ng bawat buwan.',
     ],
-    howNote: 'Kayang ulitin ng Recurrence ang gawain nang ganito, mula sa huling pagkumpleto, o sa takdang kalendaryo, gaya ng tuwing Huwebes o tuwing ika-1 ng buwan. Ginagamit ng bawat gawain ang pinakaakma.',
+    howNote: 'Kayang ulitin ng Mga Gawain app ang gawain nang ganito, mula sa huling pagkumpleto, o sa takdang kalendaryo, gaya ng tuwing Huwebes o tuwing ika-1 ng buwan. Ginagamit ng bawat gawain ang pinakaakma.',
     faqTitle: 'Tungkol sa calculator',
     faq: [
       { q: 'Ilalagay ko ba ang due date o ang araw na ginawa ko?', a: 'Ang araw na talagang ginawa mo. Kapag binilang mula roon, pareho ang pagitan ng bawat beses, at iyon ang mahalaga sa filter, gamot at check-up.' },
       { q: 'Paano kung ika-29, 30 o 31?', a: 'Kung mas maikli ang susunod na buwan, lilipat ang petsa sa huling araw nito. Ang Enero 31 dagdag isang buwan ay Pebrero 28, o 29 sa leap year. Babalik sa ika-31 ang mga kasunod na petsa kapag mayroon nito ang buwan.' },
       { q: 'Sine-save o ipinapadala ba ang inilalagay ko?', a: 'Hindi. Sa browser mo kinakalkula ang mga petsa. Walang sine-save o ipinapadala.' },
-      { q: 'Paano ako makakatanggap ng paalala kapag oras na?', a: 'Idagdag ito sa Recurrence sa iPhone, iPad o Mac. I-check ito tuwing gagawin mo, at kakalkulahin ng app ang susunod na petsa, papaalalahanan ka, at ise-save ang bawat beses.' },
+      { q: 'Paano ako makakatanggap ng paalala kapag oras na?', a: 'Idagdag ito sa Mga Gawain app sa iPhone, iPad o Mac. I-check ito tuwing gagawin mo, at kakalkulahin ng app ang susunod na petsa, papaalalahanan ka, at ise-save ang bawat beses.' },
     ],
   },
 };

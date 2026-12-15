@@ -196,6 +196,9 @@ const zhHant: UiStrings = {
   shared: { title: '有人與你共享了任務', body: '下載「重複待辦」，然後再次點一下你收到的連結，即可加入這些任務。', open: '在「重複待辦」中開啟' },
 };
 
+// Hong Kong uses the Taiwan strings; the app's zh-HK name and these labels match.
+const zhHK: UiStrings = zhHant;
+
 const it: UiStrings = {
   appName: 'Attività',
   skipToContent: 'Vai al contenuto',
@@ -309,7 +312,7 @@ const nb: UiStrings = {
 };
 
 const ar: UiStrings = {
-  appName: 'Recurrence',
+  appName: 'المهام',
   skipToContent: 'انتقل إلى المحتوى',
   nav: { features: 'الميزات', useCases: 'أفكار', compare: 'مقارنة', press: 'الملف الصحفي', support: 'الدعم' },
   download: 'تنزيل من App Store',
@@ -320,12 +323,12 @@ const ar: UiStrings = {
   footer: { policies: 'الخصوصية والشروط', support: 'الدعم', social: 'المساعدة والتواصل', madeBy: 'من تطوير Shayes Apps', track: 'ما يمكنك متابعته', tools: 'أدوات مجانية' },
   notFound: { title: 'الصفحة غير موجودة', body: 'الصفحة التي تبحث عنها نُقلت أو لم تكن موجودة أصلًا.', home: 'الانتقال إلى الصفحة الرئيسية' },
   breadcrumbHome: 'الرئيسية',
-  opening: 'جارٍ فتح Recurrence…',
-  shared: { title: 'شارك أحدهم مهام معك', body: 'نزّل Recurrence، ثم اضغط مرة أخرى على الرابط الذي وصلك لإضافتها.', open: 'فتح في Recurrence' },
+  opening: 'جارٍ فتح تطبيق «المهام»…',
+  shared: { title: 'شارك أحدهم مهام معك', body: 'نزّل تطبيق «المهام»، ثم اضغط مرة أخرى على الرابط الذي وصلك لإضافتها.', open: 'فتح في تطبيق «المهام»' },
 };
 
 const ca: UiStrings = {
-  appName: 'Recurrence',
+  appName: 'Tasques',
   skipToContent: 'Ves al contingut',
   nav: { features: 'Funcions', useCases: 'Idees', compare: 'Comparar', press: 'Kit de premsa', support: 'Suport' },
   download: 'Descarregar a l’App Store',
@@ -336,12 +339,12 @@ const ca: UiStrings = {
   footer: { policies: 'Privadesa i condicions', support: 'Suport', social: 'Ajuda i xarxes', madeBy: 'Fet per Shayes Apps', track: 'Què pots controlar', tools: 'Eines gratuïtes' },
   notFound: { title: 'No s’ha trobat la pàgina', body: 'La pàgina que buscaves s’ha mogut o no ha existit mai.', home: 'Ves a la pàgina d’inici' },
   breadcrumbHome: 'Inici',
-  opening: 'S’està obrint Recurrence…',
-  shared: { title: 'Algú ha compartit tasques amb tu', body: 'Descarrega Recurrence i torna a tocar l’enllaç que has rebut per afegir-les.', open: 'Obre a Recurrence' },
+  opening: 'S’està obrint l’app Tasques…',
+  shared: { title: 'Algú ha compartit tasques amb tu', body: 'Descarrega l’app Tasques i torna a tocar l’enllaç que has rebut per afegir-les.', open: 'Obre a l’app Tasques' },
 };
 
 const cs: UiStrings = {
-  appName: 'Recurrence',
+  appName: 'Úkoly',
   skipToContent: 'Přejít na obsah',
   nav: { features: 'Funkce', useCases: 'Nápady', compare: 'Srovnání', press: 'Tiskový balíček', support: 'Podpora' },
   download: 'Stáhnout v App Storu',
@@ -352,12 +355,12 @@ const cs: UiStrings = {
   footer: { policies: 'Soukromí a podmínky', support: 'Podpora', social: 'Pomoc a sítě', madeBy: 'Vytvořilo Shayes Apps', track: 'Co můžete sledovat', tools: 'Nástroje zdarma' },
   notFound: { title: 'Stránka nenalezena', body: 'Stránka, kterou hledáte, byla přesunuta nebo nikdy neexistovala.', home: 'Na úvodní stránku' },
   breadcrumbHome: 'Úvod',
-  opening: 'Otevírá se Recurrence…',
-  shared: { title: 'Někdo s vámi sdílí úkoly', body: 'Stáhněte si Recurrence a pak znovu klepněte na odkaz, který jste dostali, abyste je přidali.', open: 'Otevřít v Recurrence' },
+  opening: 'Otevírá se aplikace Úkoly…',
+  shared: { title: 'Někdo s vámi sdílí úkoly', body: 'Stáhněte si aplikaci Úkoly a pak znovu klepněte na odkaz, který jste dostali, abyste je přidali.', open: 'Otevřít v aplikaci Úkoly' },
 };
 
 const el: UiStrings = {
-  appName: 'Recurrence',
+  appName: 'Εργασίες',
   skipToContent: 'Μετάβαση στο περιεχόμενο',
   nav: { features: 'Λειτουργίες', useCases: 'Ιδέες', compare: 'Σύγκριση', press: 'Υλικό Τύπου', support: 'Υποστήριξη' },
   download: 'Λήψη από το App Store',
@@ -368,12 +371,12 @@ const el: UiStrings = {
   footer: { policies: 'Απόρρητο και όροι', support: 'Υποστήριξη', social: 'Βοήθεια και κοινωνικά δίκτυα', madeBy: 'Από τη Shayes Apps', track: 'Τι μπορείτε να παρακολουθείτε', tools: 'Δωρεάν εργαλεία' },
   notFound: { title: 'Η σελίδα δεν βρέθηκε', body: 'Η σελίδα που αναζητάτε έχει μετακινηθεί ή δεν υπήρξε ποτέ.', home: 'Στην αρχική σελίδα' },
   breadcrumbHome: 'Αρχική',
-  opening: 'Άνοιγμα του Recurrence…',
-  shared: { title: 'Κάποιος μοιράστηκε εργασίες μαζί σας', body: 'Κατεβάστε το Recurrence και πατήστε ξανά τον σύνδεσμο που λάβατε για να τις προσθέσετε.', open: 'Άνοιγμα στο Recurrence' },
+  opening: 'Άνοιγμα της εφαρμογής Εργασίες…',
+  shared: { title: 'Κάποιος μοιράστηκε εργασίες μαζί σας', body: 'Κατεβάστε την εφαρμογή Εργασίες και πατήστε ξανά τον σύνδεσμο που λάβατε για να τις προσθέσετε.', open: 'Άνοιγμα στην εφαρμογή Εργασίες' },
 };
 
 const fi: UiStrings = {
-  appName: 'Recurrence',
+  appName: 'Tehtävät',
   skipToContent: 'Siirry sisältöön',
   nav: { features: 'Ominaisuudet', useCases: 'Ideat', compare: 'Vertailu', press: 'Mediapaketti', support: 'Tuki' },
   download: 'Lataa App Storesta',
@@ -384,12 +387,12 @@ const fi: UiStrings = {
   footer: { policies: 'Tietosuoja ja ehdot', support: 'Tuki', social: 'Apua ja some', madeBy: 'Tekijä: Shayes Apps', track: 'Mitä voit seurata', tools: 'Ilmaiset työkalut' },
   notFound: { title: 'Sivua ei löytynyt', body: 'Etsimäsi sivu on siirretty, tai sitä ei ole koskaan ollut.', home: 'Etusivulle' },
   breadcrumbHome: 'Etusivu',
-  opening: 'Avataan Recurrence…',
-  shared: { title: 'Joku jakoi tehtäviä kanssasi', body: 'Lataa Recurrence ja napauta sitten saamaasi linkkiä uudelleen lisätäksesi ne.', open: 'Avaa Recurrencessa' },
+  opening: 'Avataan Tehtävät-sovellus…',
+  shared: { title: 'Joku jakoi tehtäviä kanssasi', body: 'Lataa Tehtävät-sovellus ja napauta sitten saamaasi linkkiä uudelleen lisätäksesi ne.', open: 'Avaa Tehtävät-sovelluksessa' },
 };
 
 const fil: UiStrings = {
-  appName: 'Recurrence',
+  appName: 'Mga Gawain',
   skipToContent: 'Lumaktaw sa nilalaman',
   nav: { features: 'Mga Feature', useCases: 'Mga Ideya', compare: 'Paghahambing', press: 'Press Kit', support: 'Suporta' },
   download: 'I-download sa App Store',
@@ -400,12 +403,12 @@ const fil: UiStrings = {
   footer: { policies: 'Privacy at mga tuntunin', support: 'Suporta', social: 'Tulong at social', madeBy: 'Gawa ng Shayes Apps', track: 'Ano ang puwede mong subaybayan', tools: 'Libreng tools' },
   notFound: { title: 'Hindi nahanap ang page', body: 'Nailipat o hindi kailanman umiral ang page na hinahanap mo.', home: 'Pumunta sa home page' },
   breadcrumbHome: 'Home',
-  opening: 'Binubuksan ang Recurrence…',
-  shared: { title: 'May nagbahagi ng mga gawain sa iyo', body: 'I-download ang Recurrence, tapos i-tap ulit ang link na ipinadala sa iyo para idagdag ang mga ito.', open: 'Buksan sa Recurrence' },
+  opening: 'Binubuksan ang Mga Gawain app…',
+  shared: { title: 'May nagbahagi ng mga gawain sa iyo', body: 'I-download ang Mga Gawain app, tapos i-tap ulit ang link na ipinadala sa iyo para idagdag ang mga ito.', open: 'Buksan sa Mga Gawain app' },
 };
 
 const he: UiStrings = {
-  appName: 'Recurrence',
+  appName: 'משימות',
   skipToContent: 'דילוג לתוכן',
   nav: { features: 'תכונות', useCases: 'רעיונות', compare: 'השוואה', press: 'ערכת עיתונות', support: 'תמיכה' },
   download: 'להורדה ב-App Store',
@@ -416,12 +419,12 @@ const he: UiStrings = {
   footer: { policies: 'פרטיות ותנאים', support: 'תמיכה', social: 'עזרה ורשתות', madeBy: 'נוצר על ידי Shayes Apps', track: 'מה אפשר לעקוב', tools: 'כלים חינמיים' },
   notFound: { title: 'הדף לא נמצא', body: 'הדף שחיפשת הועבר או שמעולם לא היה קיים.', home: 'לדף הבית' },
   breadcrumbHome: 'בית',
-  opening: 'פותחים את Recurrence…',
-  shared: { title: 'מישהו שיתף איתך משימות', body: 'הורידו את Recurrence ואז הקישו שוב על הקישור שקיבלתם כדי להוסיף אותן.', open: 'פתיחה ב-Recurrence' },
+  opening: 'פותחים את אפליקציית ״משימות״…',
+  shared: { title: 'מישהו שיתף איתך משימות', body: 'הורידו את אפליקציית ״משימות״ ואז הקישו שוב על הקישור שקיבלתם כדי להוסיף אותן.', open: 'פתיחה באפליקציית ״משימות״' },
 };
 
 const hi: UiStrings = {
-  appName: 'Recurrence',
+  appName: 'कार्य',
   skipToContent: 'सामग्री पर जाएँ',
   nav: { features: 'फ़ीचर', useCases: 'आइडिया', compare: 'तुलना', press: 'प्रेस किट', support: 'सहायता' },
   download: 'App Store से डाउनलोड करें',
@@ -432,12 +435,12 @@ const hi: UiStrings = {
   footer: { policies: 'गोपनीयता और शर्तें', support: 'सहायता', social: 'मदद और सोशल', madeBy: 'Shayes Apps द्वारा', track: 'आप क्या ट्रैक कर सकते हैं', tools: 'मुफ़्त टूल' },
   notFound: { title: 'पेज नहीं मिला', body: 'आप जो पेज ढूँढ रहे थे, वह हट गया है या कभी था ही नहीं।', home: 'होम पेज पर जाएँ' },
   breadcrumbHome: 'होम',
-  opening: 'Recurrence खुल रहा है…',
-  shared: { title: 'किसी ने आपके साथ टास्क शेयर किए हैं', body: 'Recurrence डाउनलोड करें, फिर उन्हें जोड़ने के लिए आपको मिले लिंक पर दोबारा टैप करें।', open: 'Recurrence में खोलें' },
+  opening: '“कार्य” ऐप खुल रहा है…',
+  shared: { title: 'किसी ने आपके साथ टास्क शेयर किए हैं', body: '“कार्य” ऐप डाउनलोड करें, फिर उन्हें जोड़ने के लिए आपको मिले लिंक पर दोबारा टैप करें।', open: '“कार्य” ऐप में खोलें' },
 };
 
 const hu: UiStrings = {
-  appName: 'Recurrence',
+  appName: 'Feladatok',
   skipToContent: 'Ugrás a tartalomhoz',
   nav: { features: 'Funkciók', useCases: 'Ötletek', compare: 'Összehasonlítás', press: 'Sajtócsomag', support: 'Támogatás' },
   download: 'Letölthető az App Store-ból',
@@ -448,12 +451,12 @@ const hu: UiStrings = {
   footer: { policies: 'Adatvédelem és feltételek', support: 'Támogatás', social: 'Súgó és közösségi média', madeBy: 'Készítette: Shayes Apps', track: 'Mit követhetsz nyomon', tools: 'Ingyenes eszközök' },
   notFound: { title: 'Az oldal nem található', body: 'A keresett oldal elköltözött, vagy sosem létezett.', home: 'Ugrás a kezdőlapra' },
   breadcrumbHome: 'Kezdőlap',
-  opening: 'A Recurrence megnyitása…',
-  shared: { title: 'Valaki feladatokat osztott meg veled', body: 'Töltsd le a Recurrence-t, majd koppints újra a kapott linkre a feladatok hozzáadásához.', open: 'Megnyitás a Recurrence-ben' },
+  opening: 'A Feladatok app megnyitása…',
+  shared: { title: 'Valaki feladatokat osztott meg veled', body: 'Töltsd le a Feladatok appot, majd koppints újra a kapott linkre a feladatok hozzáadásához.', open: 'Megnyitás a Feladatok appban' },
 };
 
 const id: UiStrings = {
-  appName: 'Recurrence',
+  appName: 'Tugas',
   skipToContent: 'Langsung ke konten',
   nav: { features: 'Fitur', useCases: 'Ide', compare: 'Bandingkan', press: 'Kit Pers', support: 'Dukungan' },
   download: 'Unduh di App Store',
@@ -464,12 +467,12 @@ const id: UiStrings = {
   footer: { policies: 'Privasi & ketentuan', support: 'Dukungan', social: 'Bantuan & media sosial', madeBy: 'Dibuat oleh Shayes Apps', track: 'Yang bisa kamu pantau', tools: 'Alat gratis' },
   notFound: { title: 'Halaman tidak ditemukan', body: 'Halaman yang kamu cari sudah dipindahkan atau memang tidak pernah ada.', home: 'Ke beranda' },
   breadcrumbHome: 'Beranda',
-  opening: 'Membuka Recurrence…',
-  shared: { title: 'Seseorang membagikan tugas denganmu', body: 'Unduh Recurrence, lalu ketuk lagi tautan yang kamu terima untuk menambahkannya.', open: 'Buka di Recurrence' },
+  opening: 'Membuka aplikasi Tugas…',
+  shared: { title: 'Seseorang membagikan tugas denganmu', body: 'Unduh aplikasi Tugas, lalu ketuk lagi tautan yang kamu terima untuk menambahkannya.', open: 'Buka di aplikasi Tugas' },
 };
 
 const ms: UiStrings = {
-  appName: 'Recurrence',
+  appName: 'Tugasan',
   skipToContent: 'Langkau ke kandungan',
   nav: { features: 'Ciri', useCases: 'Idea', compare: 'Bandingkan', press: 'Kit Media', support: 'Sokongan' },
   download: 'Muat turun pada App Store',
@@ -480,12 +483,12 @@ const ms: UiStrings = {
   footer: { policies: 'Privasi & terma', support: 'Sokongan', social: 'Bantuan & media sosial', madeBy: 'Dibuat oleh Shayes Apps', track: 'Perkara yang boleh anda jejak', tools: 'Alat percuma' },
   notFound: { title: 'Halaman tidak ditemui', body: 'Halaman yang anda cari telah dialihkan atau tidak pernah wujud.', home: 'Pergi ke laman utama' },
   breadcrumbHome: 'Utama',
-  opening: 'Membuka Recurrence…',
-  shared: { title: 'Seseorang telah berkongsi tugasan dengan anda', body: 'Muat turun Recurrence, kemudian ketik semula pautan yang anda terima untuk menambahkannya.', open: 'Buka dalam Recurrence' },
+  opening: 'Membuka aplikasi Tugasan…',
+  shared: { title: 'Seseorang telah berkongsi tugasan dengan anda', body: 'Muat turun aplikasi Tugasan, kemudian ketik semula pautan yang anda terima untuk menambahkannya.', open: 'Buka dalam aplikasi Tugasan' },
 };
 
 const ro: UiStrings = {
-  appName: 'Recurrence',
+  appName: 'Sarcini',
   skipToContent: 'Salt la conținut',
   nav: { features: 'Funcții', useCases: 'Idei', compare: 'Comparație', press: 'Kit de presă', support: 'Asistență' },
   download: 'Descarcă din App Store',
@@ -496,12 +499,12 @@ const ro: UiStrings = {
   footer: { policies: 'Confidențialitate și termeni', support: 'Asistență', social: 'Ajutor și rețele sociale', madeBy: 'Creat de Shayes Apps', track: 'Ce poți urmări', tools: 'Instrumente gratuite' },
   notFound: { title: 'Pagina nu a fost găsită', body: 'Pagina pe care o căutai a fost mutată sau nu a existat niciodată.', home: 'Mergi la pagina principală' },
   breadcrumbHome: 'Acasă',
-  opening: 'Se deschide Recurrence…',
-  shared: { title: 'Cineva a partajat sarcini cu tine', body: 'Descarcă Recurrence, apoi atinge din nou linkul primit ca să le adaugi.', open: 'Deschide în Recurrence' },
+  opening: 'Se deschide aplicația Sarcini…',
+  shared: { title: 'Cineva a partajat sarcini cu tine', body: 'Descarcă aplicația Sarcini, apoi atinge din nou linkul primit ca să le adaugi.', open: 'Deschide în aplicația Sarcini' },
 };
 
 const sk: UiStrings = {
-  appName: 'Recurrence',
+  appName: 'Úlohy',
   skipToContent: 'Prejsť na obsah',
   nav: { features: 'Funkcie', useCases: 'Nápady', compare: 'Porovnanie', press: 'Tlačový balík', support: 'Podpora' },
   download: 'Stiahnuť v App Store',
@@ -512,12 +515,12 @@ const sk: UiStrings = {
   footer: { policies: 'Súkromie a podmienky', support: 'Podpora', social: 'Pomoc a siete', madeBy: 'Vytvorilo Shayes Apps', track: 'Čo môžete sledovať', tools: 'Nástroje zadarmo' },
   notFound: { title: 'Stránka sa nenašla', body: 'Stránka, ktorú hľadáte, bola presunutá alebo nikdy neexistovala.', home: 'Na úvodnú stránku' },
   breadcrumbHome: 'Úvod',
-  opening: 'Otvára sa Recurrence…',
-  shared: { title: 'Niekto s vami zdieľa úlohy', body: 'Stiahnite si Recurrence a potom znova klepnite na odkaz, ktorý ste dostali, aby ste ich pridali.', open: 'Otvoriť v Recurrence' },
+  opening: 'Otvára sa aplikácia Úlohy…',
+  shared: { title: 'Niekto s vami zdieľa úlohy', body: 'Stiahnite si aplikáciu Úlohy a potom znova klepnite na odkaz, ktorý ste dostali, aby ste ich pridali.', open: 'Otvoriť v aplikácii Úlohy' },
 };
 
 const th: UiStrings = {
-  appName: 'Recurrence',
+  appName: 'สิ่งที่ต้องทำ',
   skipToContent: 'ข้ามไปที่เนื้อหา',
   nav: { features: 'ฟีเจอร์', useCases: 'ไอเดีย', compare: 'เปรียบเทียบ', press: 'ชุดข้อมูลสื่อ', support: 'ความช่วยเหลือ' },
   download: 'ดาวน์โหลดบน App Store',
@@ -528,12 +531,12 @@ const th: UiStrings = {
   footer: { policies: 'ความเป็นส่วนตัวและข้อกำหนด', support: 'ความช่วยเหลือ', social: 'ช่วยเหลือและโซเชียล', madeBy: 'สร้างโดย Shayes Apps', track: 'สิ่งที่คุณติดตามได้', tools: 'เครื่องมือฟรี' },
   notFound: { title: 'ไม่พบหน้านี้', body: 'หน้าที่คุณกำลังหาถูกย้ายไปแล้วหรือไม่เคยมีอยู่', home: 'ไปที่หน้าแรก' },
   breadcrumbHome: 'หน้าแรก',
-  opening: 'กำลังเปิด Recurrence…',
-  shared: { title: 'มีคนแชร์งานกับคุณ', body: 'ดาวน์โหลด Recurrence แล้วแตะลิงก์ที่ได้รับอีกครั้งเพื่อเพิ่มงานเหล่านั้น', open: 'เปิดใน Recurrence' },
+  opening: 'กำลังเปิดแอป “สิ่งที่ต้องทำ”…',
+  shared: { title: 'มีคนแชร์งานกับคุณ', body: 'ดาวน์โหลดแอป “สิ่งที่ต้องทำ” แล้วแตะลิงก์ที่ได้รับอีกครั้งเพื่อเพิ่มงานเหล่านั้น', open: 'เปิดในแอป “สิ่งที่ต้องทำ”' },
 };
 
 const uk: UiStrings = {
-  appName: 'Recurrence',
+  appName: 'Справи',
   skipToContent: 'Перейти до вмісту',
   nav: { features: 'Можливості', useCases: 'Ідеї', compare: 'Порівняння', press: 'Прес-кит', support: 'Підтримка' },
   download: 'Завантажте в App Store',
@@ -544,12 +547,12 @@ const uk: UiStrings = {
   footer: { policies: 'Конфіденційність і умови', support: 'Підтримка', social: 'Допомога й соцмережі', madeBy: 'Розробник: Shayes Apps', track: 'Що можна відстежувати', tools: 'Безкоштовні інструменти' },
   notFound: { title: 'Сторінку не знайдено', body: 'Сторінку, яку ви шукаєте, переміщено, або її ніколи не було.', home: 'На головну' },
   breadcrumbHome: 'Головна',
-  opening: 'Відкриваємо Recurrence…',
-  shared: { title: 'З вами поділилися завданнями', body: 'Завантажте Recurrence, а потім знову натисніть отримане посилання, щоб додати завдання.', open: 'Відкрити в Recurrence' },
+  opening: 'Відкриваємо застосунок «Справи»…',
+  shared: { title: 'З вами поділилися завданнями', body: 'Завантажте застосунок «Справи», а потім знову натисніть отримане посилання, щоб додати завдання.', open: 'Відкрити в застосунку «Справи»' },
 };
 
 const vi: UiStrings = {
-  appName: 'Recurrence',
+  appName: 'Việc cần làm',
   skipToContent: 'Chuyển đến nội dung',
   nav: { features: 'Tính năng', useCases: 'Ý tưởng', compare: 'So sánh', press: 'Bộ tài liệu báo chí', support: 'Hỗ trợ' },
   download: 'Tải về trên App Store',
@@ -560,14 +563,14 @@ const vi: UiStrings = {
   footer: { policies: 'Quyền riêng tư và điều khoản', support: 'Hỗ trợ', social: 'Trợ giúp và mạng xã hội', madeBy: 'Phát triển bởi Shayes Apps', track: 'Những gì bạn có thể theo dõi', tools: 'Công cụ miễn phí' },
   notFound: { title: 'Không tìm thấy trang', body: 'Trang bạn tìm đã được chuyển đi hoặc chưa từng tồn tại.', home: 'Về trang chủ' },
   breadcrumbHome: 'Trang chủ',
-  opening: 'Đang mở Recurrence…',
-  shared: { title: 'Có người đã chia sẻ việc cần làm với bạn', body: 'Tải Recurrence về, rồi chạm lại vào liên kết bạn nhận được để thêm chúng.', open: 'Mở trong Recurrence' },
+  opening: 'Đang mở ứng dụng Việc cần làm…',
+  shared: { title: 'Có người đã chia sẻ việc cần làm với bạn', body: 'Tải ứng dụng Việc cần làm về, rồi chạm lại vào liên kết bạn nhận được để thêm chúng.', open: 'Mở trong ứng dụng Việc cần làm' },
 };
 
 export const UI: Record<Locale, UiStrings> = {
   'en-US': en, 'en-GB': en, 'en-AU': en, 'en-CA': en,
   de, es: esMX, 'es-ES': esES, fr, 'fr-CA': fr,
-  ja, ko, 'pt-BR': ptBR, 'pt-PT': ptPT, ru, 'zh-Hans': zhHans, 'zh-Hant': zhHant,
+  ja, ko, 'pt-BR': ptBR, 'pt-PT': ptPT, ru, 'zh-Hans': zhHans, 'zh-Hant': zhHant, 'zh-HK': zhHK,
   da, it, nb, nl, pl, sv, tr,
   ar, ca, cs, el, fi, fil, he, hi, hu, id, ms, ro, sk, th, uk, vi,
 };

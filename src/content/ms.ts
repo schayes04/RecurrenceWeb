@@ -1,5 +1,4 @@
-// Malay copy, written from en-US. Friendly "anda". The app isn't localized in
-// Malay yet, so it's called Recurrence and its buttons are quoted in English.
+// Malay copy, written from en-US. Friendly "anda". The app's Home Screen name is Tugasan.
 
 import type { SiteContent } from './types';
 import enUS from './en-US';
@@ -8,13 +7,13 @@ import tools from './tools/ms';
 const ms: SiteContent = {
   home: {
     meta: {
-      title: 'Recurrence: tugasan berulang di iPhone, iPad dan Mac',
-      description: 'Kerja rumah, bil, ubat haiwan peliharaan dan penyelenggaraan rumah. Recurrence mengingatkan tugasan berulang dan mengingati bila anda melakukannya. Percuma.',
+      title: 'Aplikasi Tugasan: tugasan berulang di iPhone, iPad dan Mac',
+      description: 'Kerja rumah, bil, ubat haiwan peliharaan dan penyelenggaraan rumah. Aplikasi Tugasan mengingatkan tugasan berulang dan mengingati bila anda melakukannya. Percuma.',
     },
     heroAccentBefore: 'Jejaki setiap ',
     heroAccent: 'tugasan berulang',
     heroAccentAfter: '',
-    intro: 'Kerja rumah, bil, ubat haiwan peliharaan dan penyelenggaraan rumah. Recurrence mengingatkan anda apabila tiba masanya dan mengingati setiap kali anda melakukannya.',
+    intro: 'Kerja rumah, bil, ubat haiwan peliharaan dan penyelenggaraan rumah. Aplikasi Tugasan mengingatkan anda apabila tiba masanya dan mengingati setiap kali anda melakukannya.',
     useCasesTitle: 'Satu aplikasi untuk semua yang berulang',
     useCasesIntro: 'Daripada membuang sampah hingga pemeriksaan tahunan di doktor haiwan, setiap tugasan mempunyai jadual dan sejarahnya sendiri.',
     historyKicker: 'Sejarah',
@@ -33,7 +32,7 @@ const ms: SiteContent = {
     freeBody: 'Jejaki sehingga 5 tugasan secara percuma. Recurrence Premium membuka tugasan tanpa had dan tugasan dikongsi, dengan langganan bulanan atau tahunan, atau pembelian sekali seumur hidup.',
     faqTitle: 'Soalan',
     faq: [
-      { q: 'Apakah beza Recurrence dengan senarai tugasan biasa?', a: 'Senarai tugasan melupakan tugasan sebaik sahaja anda menandanya. Recurrence menjadualkan kali seterusnya dan menyimpan setiap penyiapan bersama nota, jadi anda sentiasa tahu bila kali terakhir anda melakukan sesuatu.' },
+      { q: 'Apakah beza aplikasi Tugasan dengan senarai tugasan biasa?', a: 'Senarai tugasan melupakan tugasan sebaik sahaja anda menandanya. Aplikasi Tugasan menjadualkan kali seterusnya dan menyimpan setiap penyiapan bersama nota, jadi anda sentiasa tahu bila kali terakhir anda melakukan sesuatu.' },
       { q: 'Bolehkah saya berkongsi tugasan dengan keluarga?', a: 'Boleh. Kongsi mana-mana tugasan melalui iCloud, dan orang yang anda jemput juga boleh menandanya. Sejarah setiap tugasan menunjukkan siapa yang melakukannya dan bila.' },
       { q: 'Bagaimana jika saya terlepas tugasan?', a: 'Ia berpindah ke senarai lewat dan terus mengingatkan anda. Untuk tugasan yang hanya perlu bermula semula apabila dibuat, pilih ulang sejak kali terakhir siap supaya minggu yang terlepas tidak bertimbun.' },
     ],
@@ -41,11 +40,11 @@ const ms: SiteContent = {
 
   features: {
     meta: {
-      title: 'Ciri: jadual, peringatan dan sejarah | Recurrence',
+      title: 'Ciri: jadual, peringatan dan sejarah | Tugasan',
       description: 'Pengulangan fleksibel, peringatan sebelum dan selepas tarikh akhir, sejarah penuh dengan nota, widget, perkongsian iCloud dan penyegerakan antara peranti.',
     },
     h1: 'Semua yang anda perlukan untuk mengikuti perkara yang berulang',
-    intro: 'Recurrence dibina atas satu idea: tugasan berulang tidak pernah benar-benar selesai. Ia kembali lagi, dan berguna untuk tahu bila kali terakhir anda melakukannya.',
+    intro: 'Aplikasi Tugasan dibina atas satu idea: tugasan berulang tidak pernah benar-benar selesai. Ia kembali lagi, dan berguna untuk tahu bila kali terakhir anda melakukannya.',
     sections: [
       {
         title: 'Ulang mengikut sebarang jadual',
@@ -76,20 +75,20 @@ const ms: SiteContent = {
 
   useCasesHub: {
     meta: {
-      title: 'Kerja rumah, bil, haiwan peliharaan dan lain-lain | Recurrence',
-      description: 'Idea untuk Recurrence: kerja rumah, bil, ubat haiwan, penyelenggaraan rumah dan kereta, tumbuhan, penjagaan diri dan keluarga, dengan senarai sedia guna.',
+      title: 'Kerja rumah, bil, haiwan peliharaan dan lain-lain | Tugasan',
+      description: 'Idea untuk aplikasi Tugasan: kerja rumah, bil, ubat haiwan, penyelenggaraan rumah dan kereta, tumbuhan, penjagaan diri dan keluarga, dengan senarai sedia guna.',
     },
     h1: 'Apa yang anda mahu jejaki?',
-    intro: 'Recurrence sesuai untuk apa sahaja yang berulang. Inilah cara penggunaan paling popular, masing-masing dengan senarai sedia guna untuk bermula.',
+    intro: 'Aplikasi Tugasan sesuai untuk apa sahaja yang berulang. Inilah cara penggunaan paling popular, masing-masing dengan senarai sedia guna untuk bermula.',
   },
 
   useCases: {
     chores: {
-      meta: { title: 'Aplikasi untuk kerja rumah berulang | Recurrence', description: 'Sampah, dobi dan mengemas: Recurrence menjejaki kerja rumah berulang, mengingatkan apabila tiba masanya dan menunjukkan bila kali terakhir ia dibuat.' },
+      meta: { title: 'Aplikasi untuk kerja rumah berulang | Tugasan', description: 'Sampah, dobi dan mengemas: aplikasi Tugasan menjejaki kerja rumah berulang, mengingatkan apabila tiba masanya dan menunjukkan bila kali terakhir ia dibuat.' },
       name: 'Kerja rumah',
       blurb: 'Sampah, dobi, mengemas',
       h1: 'Jadual kerja rumah yang ingat bila semuanya dibuat',
-      intro: 'Sesetengah kerja ada hari tetap, seperti membuang sampah setiap Khamis. Yang lain cukup dibuat sekali-sekala, seperti mencuci cadar. Recurrence mengendalikan kedua-duanya dan menyimpan sejarah, jadi tiada siapa perlu meneka.',
+      intro: 'Sesetengah kerja ada hari tetap, seperti membuang sampah setiap Khamis. Yang lain cukup dibuat sekali-sekala, seperti mencuci cadar. Aplikasi Tugasan mengendalikan kedua-duanya dan menyimpan sejarah, jadi tiada siapa perlu meneka.',
       sampleTitle: 'Senarai kerja rumah untuk bermula',
       sample: [
         { name: 'Buang sampah', schedule: 'Setiap Khamis' },
@@ -106,7 +105,7 @@ const ms: SiteContent = {
       related: ['family', 'home-maintenance', 'plants'],
     },
     bills: {
-      meta: { title: 'Aplikasi peringatan bil dan langganan | Recurrence', description: 'Jangan lupa sewa, bil kad kredit atau pembaharuan. Recurrence mengingatkan bil sebelum tarikh akhir dan merekod setiap bayaran.' },
+      meta: { title: 'Aplikasi peringatan bil dan langganan | Tugasan', description: 'Jangan lupa sewa, bil kad kredit atau pembaharuan. Aplikasi Tugasan mengingatkan bil sebelum tarikh akhir dan merekod setiap bayaran.' },
       name: 'Bil dan langganan',
       blurb: 'Sewa, kad kredit, pembaharuan',
       h1: 'Peringatan bil sebelum tarikh akhir, rekod selepas bayaran',
@@ -126,11 +125,11 @@ const ms: SiteContent = {
       related: ['family', 'home-maintenance', 'car-maintenance'],
     },
     pets: {
-      meta: { title: 'Peringatan ubat dan penjagaan haiwan peliharaan | Recurrence', description: 'Ingat ubat cacing, ubat kutu, dandanan dan doktor haiwan. Recurrence mengingatkan tepat pada masanya dan merekod setiap dos dan lawatan.' },
+      meta: { title: 'Peringatan ubat dan penjagaan haiwan peliharaan | Tugasan', description: 'Ingat ubat cacing, ubat kutu, dandanan dan doktor haiwan. Aplikasi Tugasan mengingatkan tepat pada masanya dan merekod setiap dos dan lawatan.' },
       name: 'Penjagaan haiwan peliharaan',
       blurb: 'Ubat, dandanan, doktor haiwan',
       h1: 'Peringatan penjagaan haiwan dengan rekod setiap dos',
-      intro: 'Ubat bulanan, dandanan setiap beberapa minggu dan pemeriksaan tahunan mudah tercampur. Recurrence mengingatkan semuanya dan merekod setiap satu, jadi anda boleh beritahu doktor haiwan bila dos terakhir diberi.',
+      intro: 'Ubat bulanan, dandanan setiap beberapa minggu dan pemeriksaan tahunan mudah tercampur. Aplikasi Tugasan mengingatkan semuanya dan merekod setiap satu, jadi anda boleh beritahu doktor haiwan bila dos terakhir diberi.',
       sampleTitle: 'Senarai haiwan peliharaan untuk bermula',
       sample: [
         { name: 'Ubat cacing jantung', schedule: 'Setiap bulan pada 1 haribulan' },
@@ -147,11 +146,11 @@ const ms: SiteContent = {
       related: ['family', 'chores', 'self-care'],
     },
     'home-maintenance': {
-      meta: { title: 'Aplikasi penyelenggaraan rumah | Recurrence', description: 'Penapis udara dan air, penggera asap dan kerja bermusim: Recurrence mengingatkan penyelenggaraan rumah apabila tiba masanya dan menyimpan rekod lengkap.' },
+      meta: { title: 'Aplikasi penyelenggaraan rumah | Tugasan', description: 'Penapis udara dan air, penggera asap dan kerja bermusim: aplikasi Tugasan mengingatkan penyelenggaraan rumah apabila tiba masanya dan menyimpan rekod lengkap.' },
       name: 'Penyelenggaraan rumah',
       blurb: 'Penapis, penggera asap, kerja bermusim',
       h1: 'Peringatan untuk penyelenggaraan yang dibuat beberapa kali setahun',
-      intro: 'Penapis, penggera asap dan kerja bermusim datang begitu jarang sehingga mudah dilupakan. Recurrence mengira dari kali terakhir siap dan memberitahu anda apabila tiba masanya lagi.',
+      intro: 'Penapis, penggera asap dan kerja bermusim datang begitu jarang sehingga mudah dilupakan. Aplikasi Tugasan mengira dari kali terakhir siap dan memberitahu anda apabila tiba masanya lagi.',
       sampleTitle: 'Senarai penyelenggaraan untuk bermula',
       sample: [
         { name: 'Tukar penapis udara', schedule: '3 bulan selepas siap' },
@@ -167,11 +166,11 @@ const ms: SiteContent = {
       related: ['chores', 'car-maintenance', 'bills'],
     },
     'car-maintenance': {
-      meta: { title: 'Aplikasi peringatan servis kereta | Recurrence', description: 'Tukar minyak hitam, tekanan tayar dan wiper: Recurrence mengingatkan penyelenggaraan kereta apabila tiba masanya dan merekod jarak tempuh serta nota.' },
+      meta: { title: 'Aplikasi peringatan servis kereta | Tugasan', description: 'Tukar minyak hitam, tekanan tayar dan wiper: aplikasi Tugasan mengingatkan penyelenggaraan kereta apabila tiba masanya dan merekod jarak tempuh serta nota.' },
       name: 'Penyelenggaraan kereta',
       blurb: 'Minyak hitam, tayar, wiper',
       h1: 'Peringatan penyelenggaraan kereta dengan jarak tempuh dalam nota',
-      intro: 'Tukar minyak hitam, periksa tayar dan wiper baharu masing-masing ada jadual berbeza. Recurrence menyatukannya dan ingat apa yang anda buat kali lepas.',
+      intro: 'Tukar minyak hitam, periksa tayar dan wiper baharu masing-masing ada jadual berbeza. Aplikasi Tugasan menyatukannya dan ingat apa yang anda buat kali lepas.',
       sampleTitle: 'Senarai kereta untuk bermula',
       sample: [
         { name: 'Tukar minyak hitam', schedule: '6 bulan selepas siap' },
@@ -188,11 +187,11 @@ const ms: SiteContent = {
       related: ['home-maintenance', 'bills', 'family'],
     },
     plants: {
-      meta: { title: 'Aplikasi peringatan menyiram pokok | Recurrence', description: 'Siram setiap pokok mengikut rentaknya. Recurrence mengingatkan apabila pokok perlukan air, mengira dari siraman terakhir dan menunjukkan siapa yang menyiram.' },
+      meta: { title: 'Aplikasi peringatan menyiram pokok | Tugasan', description: 'Siram setiap pokok mengikut rentaknya. Aplikasi Tugasan mengingatkan apabila pokok perlukan air, mengira dari siraman terakhir dan menunjukkan siapa yang menyiram.' },
       name: 'Pokok dan taman',
       blurb: 'Menyiram, membaja, tukar pasu',
       h1: 'Peringatan menyiram yang dikira dari siraman terakhir',
-      intro: 'Pokok tidak mengikut kalendar. Recurrence mengingatkan anda menyiram selepas tempoh tertentu sejak siraman terakhir, jadi jika anda menyiram lewat, yang seterusnya turut beralih.',
+      intro: 'Pokok tidak mengikut kalendar. Aplikasi Tugasan mengingatkan anda menyiram selepas tempoh tertentu sejak siraman terakhir, jadi jika anda menyiram lewat, yang seterusnya turut beralih.',
       sampleTitle: 'Senarai pokok untuk bermula',
       sample: [
         { name: 'Siram pokok', schedule: '1 minggu selepas siap' },
@@ -206,11 +205,11 @@ const ms: SiteContent = {
       related: ['chores', 'family', 'home-maintenance'],
     },
     'self-care': {
-      meta: { title: 'Peringatan gunting rambut, doktor gigi dan lain-lain | Recurrence', description: 'Ingat gunting rambut, doktor gigi, berus gigi baharu dan vitamin. Recurrence mengingatkan tepat pada masanya dan tahu bila kali terakhir anda pergi.' },
+      meta: { title: 'Peringatan gunting rambut, doktor gigi dan lain-lain | Tugasan', description: 'Ingat gunting rambut, doktor gigi, berus gigi baharu dan vitamin. Aplikasi Tugasan mengingatkan tepat pada masanya dan tahu bila kali terakhir anda pergi.' },
       name: 'Penjagaan diri',
       blurb: 'Gunting rambut, doktor gigi, vitamin',
       h1: 'Peringatan penjagaan diri untuk temujanji yang mudah ditangguh',
-      intro: 'Gunting rambut setiap enam minggu, doktor gigi dua kali setahun dan berus gigi baharu setiap tiga bulan. Recurrence mengingati tarikhnya untuk anda.',
+      intro: 'Gunting rambut setiap enam minggu, doktor gigi dua kali setahun dan berus gigi baharu setiap tiga bulan. Aplikasi Tugasan mengingati tarikhnya untuk anda.',
       sampleTitle: 'Senarai penjagaan diri untuk bermula',
       sample: [
         { name: 'Gunting rambut', schedule: '6 minggu selepas siap' },
@@ -227,7 +226,7 @@ const ms: SiteContent = {
       related: ['pets', 'chores', 'bills'],
     },
     family: {
-      meta: { title: 'Tugasan dan kerja rumah dikongsi untuk keluarga | Recurrence', description: 'Kongsi tugasan berulang dengan keluarga melalui iCloud. Sesiapa boleh menandanya, dan sejarah setiap tugasan menunjukkan siapa yang membuatnya dan bila.' },
+      meta: { title: 'Tugasan dan kerja rumah dikongsi untuk keluarga | Tugasan', description: 'Kongsi tugasan berulang dengan keluarga melalui iCloud. Sesiapa boleh menandanya, dan sejarah setiap tugasan menunjukkan siapa yang membuatnya dan bila.' },
       name: 'Tugasan keluarga dikongsi',
       blurb: 'Siapa buat dan bila',
       h1: 'Tugasan berulang dikongsi untuk seisi rumah',
@@ -239,7 +238,7 @@ const ms: SiteContent = {
         { name: 'Ubat cacing jantung', schedule: 'Setiap bulan pada 1 haribulan' },
       ],
       points: [
-        { title: 'Dikongsi melalui iCloud', body: 'Jemput ahli keluarga ke mana-mana tugasan dengan perkongsian iCloud. Mereka hanya perlukan Recurrence dan akaun iCloud.' },
+        { title: 'Dikongsi melalui iCloud', body: 'Jemput ahli keluarga ke mana-mana tugasan dengan perkongsian iCloud. Mereka hanya perlukan aplikasi Tugasan dan akaun iCloud.' },
         { title: 'Lihat siapa yang membuatnya', body: 'Setiap penyiapan tugasan dikongsi menunjukkan siapa yang menandanya.' },
         { title: 'Peringatan untuk semua', body: 'Setiap orang menetapkan peringatan yang sesuai untuk dirinya.' },
       ],
@@ -254,18 +253,18 @@ const ms: SiteContent = {
 
   support: {
     meta: {
-      title: 'Sokongan dan bantuan | Recurrence',
-      description: 'Bantuan untuk Recurrence: penyegerakan, perkongsian, peringatan, widget dan Premium. Jawapan kepada soalan lazim dan cara menghubungi kami.',
+      title: 'Sokongan dan bantuan | Tugasan',
+      description: 'Bantuan untuk aplikasi Tugasan: penyegerakan, perkongsian, peringatan, widget dan Premium. Jawapan kepada soalan lazim dan cara menghubungi kami.',
     },
     h1: 'Bagaimana kami boleh membantu?',
-    intro: 'Jawapan kepada soalan paling lazim tentang Recurrence. Aplikasi ini dalam bahasa Inggeris, jadi nama butang ditulis dalam bahasa Inggeris.',
+    intro: 'Jawapan kepada soalan paling lazim tentang aplikasi Tugasan.',
     contact: { q: 'Ada soalan lain?', a: 'E-mel kami di support@shayesapps.com.' },
     faqTitle: 'Soalan lazim',
     faq: [
-      { q: 'Tugasan tidak disegerakkan antara peranti.', a: 'Recurrence menyegerak melalui iCloud. Pada setiap peranti, pastikan anda log masuk ke iCloud dengan Akaun Apple yang sama, bersambung ke internet dan storan iCloud tidak penuh. Semak juga dalam app Seting, di nama anda > iCloud, bahawa Recurrence dibenarkan menggunakan iCloud. Dalam Recurrence, Settings > iCloud menunjukkan status penyegerakan. Jika masih tidak disegerakkan, ketik Share Sync Report di situ dan hantar laporan kepada kami.' },
-      { q: 'Bagaimana saya berkongsi tugasan dengan orang lain?', a: 'Tekan lama tugasan dalam senarai dan pilih Share, atau ketik butang kongsi di bahagian atas tugasan. Pilih siapa yang dijemput dan sama ada mereka boleh membuat perubahan atau hanya melihat. Orang yang dijemput perlukan Recurrence dan akaun iCloud. Hentikan perkongsian dari menu yang sama, yang kini bernama Sharing. Memadam tugasan dikongsi akan memadamnya untuk semua orang.' },
-      { q: 'Saya tidak menerima peringatan.', a: 'Mula-mula, dalam app Seting di bahagian Pemberitahuan, pastikan Recurrence dibenarkan menghantar pemberitahuan dan tiada mod Fokus yang menyenyapkannya. Dalam Recurrence, Settings > Notifications menunjukkan sama ada kebenaran aktif. Setiap tugasan ada peringatan sendiri semasa diedit, di bahagian Notifications: sebelum, pada hari atau selepas tarikh akhir. Settings > Defaults > Notifications menentukan peringatan lalai untuk tugasan baharu. iOS mengehadkan bilangan peringatan yang boleh dijadualkan awal oleh aplikasi, jadi buka Recurrence sekali-sekala supaya peringatan terus datang.' },
-      { q: 'Bagaimana memulihkan pembelian Premium?', a: 'Dalam Recurrence, pergi ke Settings, ketik Explore pada sepanduk Recurrence Premium, kemudian ketik Restore di bahagian bawah skrin. Pastikan anda log masuk dengan Akaun Apple yang digunakan untuk membeli Premium.' },
+      { q: 'Tugasan tidak disegerakkan antara peranti.', a: 'Aplikasi Tugasan menyegerak melalui iCloud. Pada setiap peranti, pastikan anda log masuk ke iCloud dengan Akaun Apple yang sama, bersambung ke internet dan storan iCloud tidak penuh. Semak juga dalam app Seting, di nama anda > iCloud, bahawa aplikasi Tugasan dibenarkan menggunakan iCloud. Dalam aplikasi Tugasan, Seting > iCloud menunjukkan status penyegerakan. Jika masih tidak disegerakkan, kongsi laporan penyegerakan dengan kami dari situ.' },
+      { q: 'Bagaimana saya berkongsi tugasan dengan orang lain?', a: 'Tekan lama tugasan dalam senarai dan pilih Kongsi, atau ketik butang kongsi di bahagian atas tugasan. Pilih siapa yang dijemput dan sama ada mereka boleh membuat perubahan atau hanya melihat. Orang yang dijemput perlukan aplikasi Tugasan dan akaun iCloud. Hentikan perkongsian dari menu yang sama, yang kini bernama Perkongsian. Memadam tugasan dikongsi akan memadamnya untuk semua orang.' },
+      { q: 'Saya tidak menerima peringatan.', a: 'Mula-mula, dalam app Seting di bahagian Pemberitahuan, pastikan aplikasi Tugasan dibenarkan menghantar pemberitahuan dan tiada mod Fokus yang menyenyapkannya. Dalam aplikasi Tugasan, Seting > Pemberitahuan menunjukkan sama ada kebenaran aktif. Setiap tugasan ada peringatan sendiri semasa diedit, di bahagian Pemberitahuan: sebelum, pada hari atau selepas tarikh akhir. Seting > Lalai > Pemberitahuan menentukan peringatan lalai untuk tugasan baharu. iOS mengehadkan bilangan peringatan yang boleh dijadualkan awal oleh aplikasi, jadi buka aplikasi Tugasan sekali-sekala supaya peringatan terus datang.' },
+      { q: 'Bagaimana memulihkan pembelian Premium?', a: 'Dalam aplikasi Tugasan, pergi ke Seting, ketik Terokai pada sepanduk Recurrence Premium, kemudian ketik Pulihkan Pembelian di bahagian bawah skrin. Pastikan anda log masuk dengan Akaun Apple yang digunakan untuk membeli Premium.' },
       { q: 'Bolehkah saya mencuba Premium dahulu?', a: 'Boleh. Recurrence Premium menawarkan percubaan percuma, yang akan anda lihat di App Store sebelum melanggan.' },
       { q: 'Adakah Premium berfungsi pada semua peranti saya?', a: 'Ya. Satu pembelian membuka Premium pada iPhone, iPad dan Mac, dan anda boleh berkongsinya dengan keluarga melalui Perkongsian Keluarga.' },
       { q: 'Bagaimana membatalkan langganan saya?', a: 'Urus langganan dalam seting Akaun Apple anda. Anda boleh membatalkannya pada bila-bila masa, sekurang-kurangnya 24 jam sebelum pembaharuan seterusnya.' },
@@ -274,9 +273,9 @@ const ms: SiteContent = {
 
   tools,
   screenAlt: {
-    home: 'Senarai Recurrence di iPhone dengan tugasan lewat, hari ini dan akan datang',
+    home: 'Senarai dalam aplikasi Tugasan di iPhone dengan tugasan lewat, hari ini dan akan datang',
     history: 'Sejarah penyiapan sesuatu tugasan dengan tarikh dan nota',
-    widgets: 'Widget Recurrence pada Skrin Utama iPhone',
+    widgets: 'Widget aplikasi Tugasan pada Skrin Utama iPhone',
     add: 'Mengedit tugasan yang berulang 4 minggu selepas kali terakhir siap',
   },
 

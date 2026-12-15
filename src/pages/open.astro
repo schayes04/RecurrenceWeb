@@ -39,7 +39,7 @@ const en = strings[DEFAULT_LOCALE];
     const pick = (tag) => {
       const t = tag.toLowerCase();
       if (strings[tag]) return tag;
-      if (t.startsWith('zh')) return /hant|tw|hk|mo/.test(t) ? 'zh-Hant' : 'zh-Hans';
+      if (t.startsWith('zh')) return /hk|mo/.test(t) ? 'zh-HK' : /hant|tw/.test(t) ? 'zh-Hant' : 'zh-Hans';
       if (t === 'pt-pt') return 'pt-PT';
       if (t.startsWith('pt')) return 'pt-BR';
       if (t === 'es-es') return 'es-ES';

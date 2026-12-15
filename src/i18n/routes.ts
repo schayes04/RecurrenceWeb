@@ -179,7 +179,7 @@ const VI: SlugSet = {
 const SLUGS: Record<Locale, SlugSet> = {
   'en-US': EN, 'en-GB': EN, 'en-AU': EN, 'en-CA': EN,
   de: DE, es: ES_MX, 'es-ES': ES, fr: FR, 'fr-CA': FR,
-  ja: EN, ko: EN, ru: EN, 'zh-Hans': EN, 'zh-Hant': EN,
+  ja: EN, ko: EN, ru: EN, 'zh-Hans': EN, 'zh-Hant': EN, 'zh-HK': EN,
   'pt-BR': PT_BR, 'pt-PT': PT_PT,
   da: DA, it: IT, nb: NB, nl: NL, pl: PL, sv: SV, tr: TR,
   ca: CA, cs: CS, fi: FI, fil: FIL, hu: HU, id: ID, ms: MS, ro: RO, sk: SK, vi: VI,

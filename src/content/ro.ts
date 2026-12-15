@@ -1,5 +1,4 @@
-// Romanian copy, written from en-US. Informal "tu". The app isn't localized in
-// Romanian yet, so it's called Recurrence and its buttons are quoted in English.
+// Romanian copy, written from en-US. Informal "tu". The app's Home Screen name is Sarcini.
 
 import type { SiteContent } from './types';
 import enUS from './en-US';
@@ -8,13 +7,13 @@ import tools from './tools/ro';
 const ro: SiteContent = {
   home: {
     meta: {
-      title: 'Recurrence: sarcini recurente pe iPhone, iPad și Mac',
-      description: 'Treburi casnice, facturi, medicamentele animalului și întreținerea casei. Recurrence îți amintește de sarcinile recurente și ține minte când le-ai făcut. Gratuit.',
+      title: 'Aplicația Sarcini: sarcini recurente pe iPhone, iPad și Mac',
+      description: 'Treburi casnice, facturi, medicamentele animalului și întreținerea casei. Aplicația Sarcini îți amintește de sarcinile recurente și ține minte când le-ai făcut.',
     },
     heroAccentBefore: 'Ține evidența fiecărei ',
     heroAccent: 'sarcini recurente',
     heroAccentAfter: '',
-    intro: 'Treburi casnice, facturi, medicamentele animalului și întreținerea casei. Recurrence îți amintește când e momentul și ține minte fiecare dată.',
+    intro: 'Treburi casnice, facturi, medicamentele animalului și întreținerea casei. Aplicația Sarcini îți amintește când e momentul și ține minte fiecare dată.',
     useCasesTitle: 'O singură aplicație pentru tot ce se repetă',
     useCasesIntro: 'De la scosul gunoiului la vizita anuală la veterinar, fiecare sarcină are propriul program și propriul istoric.',
     historyKicker: 'Istoric',
@@ -33,7 +32,7 @@ const ro: SiteContent = {
     freeBody: 'Urmărește până la 5 sarcini gratuit. Recurrence Premium deblochează sarcini nelimitate și partajate, cu abonament lunar sau anual ori cu o achiziție unică pe viață.',
     faqTitle: 'Întrebări',
     faq: [
-      { q: 'Prin ce e diferit Recurrence de o listă de sarcini?', a: 'O listă de sarcini uită sarcina imediat ce o bifezi. Recurrence programează următoarea dată și salvează fiecare finalizare cu note, așa că știi mereu când ai făcut ceva ultima dată.' },
+      { q: 'Prin ce e diferită aplicația Sarcini de o listă de sarcini?', a: 'O listă de sarcini uită sarcina imediat ce o bifezi. Aplicația Sarcini programează următoarea dată și salvează fiecare finalizare cu note, așa că știi mereu când ai făcut ceva ultima dată.' },
       { q: 'Pot partaja sarcini cu familia?', a: 'Da. Partajează orice sarcină prin iCloud, iar cei invitați o pot bifa și ei. Istoricul fiecărei sarcini arată cine a făcut-o și când.' },
       { q: 'Ce se întâmplă dacă ratez o sarcină?', a: 'Trece la cele întârziate și continuă să-ți amintească. Pentru sarcinile care trebuie doar să reînceapă când le faci, alege repetarea de la ultima finalizare, ca săptămânile ratate să nu se adune.' },
     ],
@@ -41,11 +40,11 @@ const ro: SiteContent = {
 
   features: {
     meta: {
-      title: 'Funcții: programe, mementouri și istoric | Recurrence',
+      title: 'Funcții: programe, mementouri și istoric | Sarcini',
       description: 'Repetare flexibilă, mementouri înainte și după termen, istoric complet cu note, widgeturi, partajare prin iCloud și sincronizare între dispozitive.',
     },
     h1: 'Tot ce-ți trebuie ca să ții pasul cu ce se repetă',
-    intro: 'Recurrence pornește de la o idee: o sarcină recurentă nu e niciodată gata de tot. Revine, și e bine să știi când ai făcut-o ultima dată.',
+    intro: 'Aplicația Sarcini pornește de la o idee: o sarcină recurentă nu e niciodată gata de tot. Revine, și e bine să știi când ai făcut-o ultima dată.',
     sections: [
       {
         title: 'Repetă după orice program',
@@ -76,20 +75,20 @@ const ro: SiteContent = {
 
   useCasesHub: {
     meta: {
-      title: 'Treburi casnice, facturi, animale și altele | Recurrence',
-      description: 'Idei pentru Recurrence: treburi casnice, facturi, medicamente pentru animale, casa și mașina, plante, grija de sine și familie, cu liste gata făcute.',
+      title: 'Treburi casnice, facturi, animale și altele | Sarcini',
+      description: 'Idei pentru aplicația Sarcini: treburi casnice, facturi, medicamente pentru animale, casa și mașina, plante, grija de sine și familie, cu liste gata făcute.',
     },
     h1: 'Ce vrei să ții sub control?',
-    intro: 'Recurrence merge pentru tot ce se repetă. Iată cele mai populare utilizări, fiecare cu o listă gata făcută pentru început.',
+    intro: 'Aplicația Sarcini merge pentru tot ce se repetă. Iată cele mai populare utilizări, fiecare cu o listă gata făcută pentru început.',
   },
 
   useCases: {
     chores: {
-      meta: { title: 'Aplicație pentru treburi casnice recurente | Recurrence', description: 'Gunoi, rufe și curățenie: Recurrence ține evidența treburilor casnice recurente, îți amintește când e momentul și arată când au fost făcute ultima dată.' },
+      meta: { title: 'Aplicație pentru treburi casnice recurente | Sarcini', description: 'Gunoi, rufe și curățenie: aplicația Sarcini ține evidența treburilor casnice recurente, îți amintește când e momentul și arată când au fost făcute ultima dată.' },
       name: 'Treburi casnice',
       blurb: 'Gunoi, rufe, curățenie',
       h1: 'Un program de treburi casnice care ține minte când au fost făcute',
-      intro: 'Unele treburi au o zi fixă, cum ar fi scosul gunoiului joia. Altele se fac din când în când, cum ar fi spălatul lenjeriei. Recurrence se descurcă cu ambele și ține un istoric, ca nimeni să nu trebuiască să ghicească.',
+      intro: 'Unele treburi au o zi fixă, cum ar fi scosul gunoiului joia. Altele se fac din când în când, cum ar fi spălatul lenjeriei. Aplicația Sarcini se descurcă cu ambele și ține un istoric, ca nimeni să nu trebuiască să ghicească.',
       sampleTitle: 'Listă de treburi pentru început',
       sample: [
         { name: 'Scoate gunoiul', schedule: 'În fiecare joi' },
@@ -106,7 +105,7 @@ const ro: SiteContent = {
       related: ['family', 'home-maintenance', 'plants'],
     },
     bills: {
-      meta: { title: 'Aplicație pentru mementouri de facturi și abonamente | Recurrence', description: 'Nu uita chiria, cardul de credit sau reînnoirile. Recurrence îți amintește de facturi înainte de scadență și salvează fiecare plată.' },
+      meta: { title: 'Aplicație pentru mementouri de facturi și abonamente | Sarcini', description: 'Nu uita chiria, cardul de credit sau reînnoirile. Aplicația Sarcini îți amintește de facturi înainte de scadență și salvează fiecare plată.' },
       name: 'Facturi și abonamente',
       blurb: 'Chirie, card de credit, reînnoiri',
       h1: 'Mementouri înainte de scadență și evidență după plată',
@@ -126,11 +125,11 @@ const ro: SiteContent = {
       related: ['family', 'home-maintenance', 'car-maintenance'],
     },
     pets: {
-      meta: { title: 'Medicamente și îngrijire pentru animale: mementouri | Recurrence', description: 'Nu uita deparazitarea, tratamentul antipurici, toaletajul și veterinarul. Recurrence îți amintește la timp și notează fiecare doză și vizită.' },
+      meta: { title: 'Medicamente și îngrijire pentru animale: mementouri | Sarcini', description: 'Nu uita deparazitarea, tratamentul antipurici, toaletajul și veterinarul. Aplicația Sarcini îți amintește la timp și notează fiecare doză și vizită.' },
       name: 'Îngrijirea animalelor',
       blurb: 'Medicamente, toaletaj, veterinar',
       h1: 'Mementouri pentru animalul tău, cu evidența fiecărei doze',
-      intro: 'Medicamentele lunare, toaletajul la câteva săptămâni și controlul anual se încurcă ușor. Recurrence îți amintește de ele și le notează pe toate, ca să-i spui veterinarului exact când a fost ultima doză.',
+      intro: 'Medicamentele lunare, toaletajul la câteva săptămâni și controlul anual se încurcă ușor. Aplicația Sarcini îți amintește de ele și le notează pe toate, ca să-i spui veterinarului exact când a fost ultima doză.',
       sampleTitle: 'Listă pentru animal pentru început',
       sample: [
         { name: 'Medicament contra viermilor cardiaci', schedule: 'Lunar, pe 1' },
@@ -147,11 +146,11 @@ const ro: SiteContent = {
       related: ['family', 'chores', 'self-care'],
     },
     'home-maintenance': {
-      meta: { title: 'Aplicație pentru întreținerea casei | Recurrence', description: 'Filtre de aer și apă, detectoare de fum și treburi de sezon: Recurrence îți amintește de întreținerea casei la timp și ține o evidență completă.' },
+      meta: { title: 'Aplicație pentru întreținerea casei | Sarcini', description: 'Filtre de aer și apă, detectoare de fum și treburi de sezon: aplicația Sarcini îți amintește de întreținerea casei la timp și ține o evidență completă.' },
       name: 'Întreținerea casei',
       blurb: 'Filtre, detectoare de fum, treburi de sezon',
       h1: 'Mementouri pentru întreținerea pe care o faci doar de câteva ori pe an',
-      intro: 'Filtrele, detectoarele de fum și treburile de sezon vin atât de rar încât le uiți ușor. Recurrence numără de la ultima finalizare și îți spune când e iar momentul.',
+      intro: 'Filtrele, detectoarele de fum și treburile de sezon vin atât de rar încât le uiți ușor. Aplicația Sarcini numără de la ultima finalizare și îți spune când e iar momentul.',
       sampleTitle: 'Listă de întreținere pentru început',
       sample: [
         { name: 'Schimbă filtrul de aer', schedule: 'La 3 luni după finalizare' },
@@ -167,11 +166,11 @@ const ro: SiteContent = {
       related: ['chores', 'car-maintenance', 'bills'],
     },
     'car-maintenance': {
-      meta: { title: 'Aplicație pentru întreținerea mașinii | Recurrence', description: 'Schimbul de ulei, presiunea în anvelope și ștergătoarele: Recurrence îți amintește de întreținerea mașinii la timp și notează kilometrajul.' },
+      meta: { title: 'Aplicație pentru întreținerea mașinii | Sarcini', description: 'Schimbul de ulei, presiunea în anvelope și ștergătoarele: aplicația Sarcini îți amintește de întreținerea mașinii la timp și notează kilometrajul.' },
       name: 'Întreținerea mașinii',
       blurb: 'Ulei, anvelope, ștergătoare',
       h1: 'Mementouri pentru mașină, cu kilometrajul în note',
-      intro: 'Schimbul de ulei, verificarea anvelopelor și ștergătoarele noi au fiecare alt program. Recurrence le ține laolaltă și ține minte ce ai făcut data trecută.',
+      intro: 'Schimbul de ulei, verificarea anvelopelor și ștergătoarele noi au fiecare alt program. Aplicația Sarcini le ține laolaltă și ține minte ce ai făcut data trecută.',
       sampleTitle: 'Listă pentru mașină pentru început',
       sample: [
         { name: 'Schimb de ulei', schedule: 'La 6 luni după finalizare' },
@@ -188,11 +187,11 @@ const ro: SiteContent = {
       related: ['home-maintenance', 'bills', 'family'],
     },
     plants: {
-      meta: { title: 'Aplicație pentru udatul plantelor | Recurrence', description: 'Udă fiecare plantă după ritmul ei. Recurrence îți amintește când are nevoie de apă, numără de la ultimul udat și arată cine a udat.' },
+      meta: { title: 'Aplicație pentru udatul plantelor | Sarcini', description: 'Udă fiecare plantă după ritmul ei. Aplicația Sarcini îți amintește când are nevoie de apă, numără de la ultimul udat și arată cine a udat.' },
       name: 'Plante și grădină',
       blurb: 'Udat, fertilizat, rempotat',
       h1: 'Mementouri de udat care numără de la ultimul udat',
-      intro: 'Plantele nu urmează calendarul. Recurrence îți amintește să uzi la un anumit timp după ultima dată, așa că, dacă uzi mai târziu, se mută și următoarea.',
+      intro: 'Plantele nu urmează calendarul. Aplicația Sarcini îți amintește să uzi la un anumit timp după ultima dată, așa că, dacă uzi mai târziu, se mută și următoarea.',
       sampleTitle: 'Listă de plante pentru început',
       sample: [
         { name: 'Udă plantele', schedule: 'La 1 săptămână după finalizare' },
@@ -206,11 +205,11 @@ const ro: SiteContent = {
       related: ['chores', 'family', 'home-maintenance'],
     },
     'self-care': {
-      meta: { title: 'Mementouri pentru frizer, dentist și altele | Recurrence', description: 'Nu uita de frizer, dentist, periuța nouă și vitamine. Recurrence îți amintește la timp și știe când ai fost ultima dată.' },
+      meta: { title: 'Mementouri pentru frizer, dentist și altele | Sarcini', description: 'Nu uita de frizer, dentist, periuța nouă și vitamine. Aplicația Sarcini îți amintește la timp și știe când ai fost ultima dată.' },
       name: 'Grija de sine',
       blurb: 'Frizer, dentist, vitamine',
       h1: 'Mementouri de grijă de sine pentru programările amânate ușor',
-      intro: 'Tunsul la șase săptămâni, dentistul de două ori pe an și o periuță nouă la trei luni. Recurrence ține minte datele în locul tău.',
+      intro: 'Tunsul la șase săptămâni, dentistul de două ori pe an și o periuță nouă la trei luni. Aplicația Sarcini ține minte datele în locul tău.',
       sampleTitle: 'Listă de grijă de sine pentru început',
       sample: [
         { name: 'Tunsoare', schedule: 'La 6 săptămâni după finalizare' },
@@ -227,7 +226,7 @@ const ro: SiteContent = {
       related: ['pets', 'chores', 'bills'],
     },
     family: {
-      meta: { title: 'Sarcini și treburi casnice partajate în familie | Recurrence', description: 'Partajează sarcini recurente cu familia prin iCloud. Oricine le poate bifa, iar istoricul fiecărei sarcini arată cine a făcut-o și când.' },
+      meta: { title: 'Sarcini și treburi casnice partajate în familie | Sarcini', description: 'Partajează sarcini recurente cu familia prin iCloud. Oricine le poate bifa, iar istoricul fiecărei sarcini arată cine a făcut-o și când.' },
       name: 'Sarcini de familie partajate',
       blurb: 'Cine a făcut-o și când',
       h1: 'Sarcini recurente partajate pentru toată casa',
@@ -239,7 +238,7 @@ const ro: SiteContent = {
         { name: 'Medicament contra viermilor cardiaci', schedule: 'Lunar, pe 1' },
       ],
       points: [
-        { title: 'Partajat prin iCloud', body: 'Invită membrii familiei la orice sarcină prin partajarea iCloud. Le trebuie doar Recurrence și un cont iCloud.' },
+        { title: 'Partajat prin iCloud', body: 'Invită membrii familiei la orice sarcină prin partajarea iCloud. Le trebuie doar aplicația Sarcini și un cont iCloud.' },
         { title: 'Vezi cine a făcut-o', body: 'La fiecare finalizare a unei sarcini partajate se vede cine a bifat-o.' },
         { title: 'Mementouri pentru fiecare', body: 'Fiecare își setează mementourile care îi convin.' },
       ],
@@ -254,18 +253,18 @@ const ro: SiteContent = {
 
   support: {
     meta: {
-      title: 'Asistență și ajutor | Recurrence',
-      description: 'Ajutor pentru Recurrence: sincronizare, partajare, mementouri, widgeturi și Premium. Răspunsuri la întrebări frecvente și cum ne poți contacta.',
+      title: 'Asistență și ajutor | Sarcini',
+      description: 'Ajutor pentru aplicația Sarcini: sincronizare, partajare, mementouri, widgeturi și Premium. Răspunsuri la întrebări frecvente și cum ne poți contacta.',
     },
     h1: 'Cu ce te putem ajuta?',
-    intro: 'Răspunsuri la cele mai frecvente întrebări despre Recurrence. Aplicația e în engleză, așa că numele butoanelor apar în engleză.',
+    intro: 'Răspunsuri la cele mai frecvente întrebări despre aplicația Sarcini.',
     contact: { q: 'Ai altă întrebare?', a: 'Scrie-ne la support@shayesapps.com.' },
     faqTitle: 'Întrebări frecvente',
     faq: [
-      { q: 'Sarcinile nu se sincronizează între dispozitive.', a: 'Recurrence se sincronizează prin iCloud. Pe fiecare dispozitiv, verifică dacă ești conectat la iCloud cu același cont Apple, ești online și spațiul iCloud nu e plin. Verifică și în aplicația Configurări, la numele tău > iCloud, că Recurrence poate folosi iCloud. În Recurrence, Settings > iCloud arată starea sincronizării. Dacă tot nu se sincronizează, apasă acolo pe Share Sync Report și trimite-ne raportul.' },
-      { q: 'Cum partajez sarcini cu cineva?', a: 'Ține apăsat pe o sarcină în listă și alege Share, sau apasă butonul de partajare din partea de sus a sarcinii. Alege pe cine inviți și dacă poate face modificări sau doar vizualiza. Cei invitați au nevoie de Recurrence și un cont iCloud. Oprești partajarea din același meniu, care acum se numește Sharing. Ștergerea unei sarcini partajate o șterge pentru toți.' },
-      { q: 'Nu primesc mementouri.', a: 'Mai întâi, în aplicația Configurări, la Notificări, verifică dacă Recurrence are voie să trimită notificări și că niciun mod de concentrare nu le blochează. În Recurrence, Settings > Notifications arată dacă permisiunea e activă. Fiecare sarcină are propriile mementouri la editare, în secțiunea Notifications: înainte de termen, în ziua respectivă sau după. Settings > Defaults > Notifications stabilește cu ce mementouri pornesc sarcinile noi. iOS limitează câte mementouri poate programa o aplicație în avans, așa că deschide Recurrence din când în când ca să continue.' },
-      { q: 'Cum restaurez achiziția Premium?', a: 'În Recurrence, mergi la Settings, apasă Explore pe bannerul Recurrence Premium, apoi Restore în partea de jos a ecranului. Asigură-te că ești conectat cu contul Apple cu care ai cumpărat Premium.' },
+      { q: 'Sarcinile nu se sincronizează între dispozitive.', a: 'Aplicația Sarcini se sincronizează prin iCloud. Pe fiecare dispozitiv, verifică dacă ești conectat la iCloud cu același cont Apple, ești online și spațiul iCloud nu e plin. Verifică și în aplicația Configurări, la numele tău > iCloud, că aplicația Sarcini poate folosi iCloud. În aplicația Sarcini, Configurări > iCloud arată starea sincronizării. Dacă tot nu se sincronizează, partajează-ne de acolo raportul de sincronizare.' },
+      { q: 'Cum partajez sarcini cu cineva?', a: 'Ține apăsat pe o sarcină în listă și alege Partajează, sau apasă butonul de partajare din partea de sus a sarcinii. Alege pe cine inviți și dacă poate face modificări sau doar vizualiza. Cei invitați au nevoie de aplicația Sarcini și un cont iCloud. Oprești partajarea din același meniu, care acum se numește Partajare. Ștergerea unei sarcini partajate o șterge pentru toți.' },
+      { q: 'Nu primesc mementouri.', a: 'Mai întâi, în aplicația Configurări, la Notificări, verifică dacă aplicația Sarcini are voie să trimită notificări și că niciun mod de concentrare nu le blochează. În aplicația Sarcini, Configurări > Notificări arată dacă permisiunea e activă. Fiecare sarcină are propriile mementouri la editare, în secțiunea Notificări: înainte de termen, în ziua respectivă sau după. Configurări > Valori implicite > Notificări stabilește cu ce mementouri pornesc sarcinile noi. iOS limitează câte mementouri poate programa o aplicație în avans, așa că deschide aplicația Sarcini din când în când ca să continue.' },
+      { q: 'Cum restaurez achiziția Premium?', a: 'În aplicația Sarcini, mergi la Configurări, apasă Explorează pe bannerul Recurrence Premium, apoi Restaurează achizițiile în partea de jos a ecranului. Asigură-te că ești conectat cu contul Apple cu care ai cumpărat Premium.' },
       { q: 'Pot încerca Premium mai întâi?', a: 'Da. Recurrence Premium oferă o perioadă de probă gratuită, pe care o vezi în App Store înainte de abonare.' },
       { q: 'Premium funcționează pe toate dispozitivele mele?', a: 'Da. O singură achiziție deblochează Premium pe iPhone, iPad și Mac și o poți partaja cu familia prin Partajare familială.' },
       { q: 'Cum îmi anulez abonamentul?', a: 'Abonamentul se gestionează din configurările contului tău Apple și îl poți anula oricând, cu cel puțin 24 de ore înainte de următoarea reînnoire.' },
@@ -274,9 +273,9 @@ const ro: SiteContent = {
 
   tools,
   screenAlt: {
-    home: 'Lista Recurrence pe iPhone cu sarcini întârziate, de azi și viitoare',
+    home: 'Lista din aplicația Sarcini pe iPhone cu sarcini întârziate, de azi și viitoare',
     history: 'Istoricul de finalizări al unei sarcini, cu date și note',
-    widgets: 'Widgeturi Recurrence pe ecranul principal al iPhone-ului',
+    widgets: 'Widgeturi ale aplicației Sarcini pe ecranul principal al iPhone-ului',
     add: 'Editarea unei sarcini care se repetă la 4 săptămâni după ultima finalizare',
   },
 

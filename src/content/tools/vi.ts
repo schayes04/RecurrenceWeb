@@ -5,7 +5,7 @@ import type { ToolsContent } from '../types';
 const tools: ToolsContent = {
   howOften: {
     meta: {
-      title: 'Bao lâu nên vệ sinh, thay mới hoặc kiểm tra một lần? | Recurrence',
+      title: 'Bao lâu nên vệ sinh, thay hoặc kiểm tra một lần? | Việc cần làm',
       description: 'Bao lâu nên giặt ga giường, thay bàn chải hay bộ lọc không khí, hoặc nhỏ thuốc trị bọ chét? Các khoảng thời gian thông dụng cho việc hằng ngày, ở một nơi.',
     },
     name: 'Bao lâu nên…?',
@@ -82,11 +82,11 @@ const tools: ToolsContent = {
     nextDate: 'Ngày tiếp theo',
     disclaimer: 'Đây là khoảng thời gian thông dụng, không phải quy định. Nếu nhà sản xuất, bác sĩ thú y, nha sĩ hay bác sĩ nói khác, hãy làm theo họ.',
     ctaTitle: 'Thôi đoán xem lần cuối bạn làm là khi nào',
-    ctaBody: 'Thêm bất kỳ việc nào vào Recurrence. Ứng dụng nhắc khi đến hạn và lưu mỗi lần bạn làm.',
+    ctaBody: 'Thêm bất kỳ việc nào vào ứng dụng Việc cần làm. Ứng dụng nhắc khi đến hạn và lưu mỗi lần bạn làm.',
   },
   nextDue: {
     meta: {
-      title: 'Tính ngày đến hạn tiếp theo: khi nào làm lại? | Recurrence',
+      title: 'Tính ngày đến hạn tiếp theo: khi nào làm lại? | Việc cần làm',
       description: 'Nhập lần cuối bạn làm một việc và bao lâu nó lặp lại, rồi xem ngày tiếp theo và các ngày sau đó. Miễn phí, riêng tư, không cần đăng ký.',
     },
     name: 'Công cụ tính ngày',
@@ -122,8 +122,8 @@ const tools: ToolsContent = {
     popularTitle: 'Được theo dõi nhiều nhất',
     popularBody: 'Chạm vào một mục để điền khoảng thời gian thông dụng.',
     guideLink: 'Xem toàn bộ hướng dẫn “Bao lâu nên”',
-    ctaTitle: 'Để Recurrence tính giúp bạn',
-    ctaBody: 'Đánh dấu một việc là xong, Recurrence sẽ tính ngày tiếp theo, nhắc bạn và nhớ mỗi lần bạn làm.',
+    ctaTitle: 'Để ứng dụng Việc cần làm tính giúp bạn',
+    ctaBody: 'Đánh dấu một việc là xong, ứng dụng Việc cần làm sẽ tính ngày tiếp theo, nhắc bạn và nhớ mỗi lần bạn làm.',
     howTitle: 'Cách tính ngày tiếp theo',
     howSteps: [
       'Bắt đầu từ ngày bạn làm lần cuối.',
@@ -131,13 +131,13 @@ const tools: ToolsContent = {
       'Nếu ngày đó không tồn tại, như 30 tháng 2, ngày sẽ chuyển sang ngày cuối tháng.',
       'Các ngày sau được tính từ ngày đầu tiên, nên việc làm vào ngày 31 sẽ luôn ở cuối mỗi tháng.',
     ],
-    howNote: 'Recurrence có thể lặp một việc theo cách này, tính từ lần hoàn thành gần nhất, hoặc theo lịch cố định, như mỗi thứ Năm hoặc ngày 1 hằng tháng. Mỗi việc dùng cách phù hợp nhất.',
+    howNote: 'Ứng dụng Việc cần làm có thể lặp một việc theo cách này, tính từ lần hoàn thành gần nhất, hoặc theo lịch cố định, như mỗi thứ Năm hoặc ngày 1 hằng tháng. Mỗi việc dùng cách phù hợp nhất.',
     faqTitle: 'Về công cụ tính',
     faq: [
       { q: 'Tôi nên nhập ngày đến hạn hay ngày tôi đã làm?', a: 'Ngày bạn thực sự làm. Tính từ đó, khoảng cách giữa các lần luôn như nhau, và đó là điều quan trọng với bộ lọc, thuốc và các lần khám.' },
       { q: 'Còn ngày 29, 30 hoặc 31 thì sao?', a: 'Nếu tháng sau ngắn hơn, ngày sẽ chuyển sang ngày cuối của tháng đó. 31 tháng 1 cộng một tháng là 28 tháng 2, hoặc 29 vào năm nhuận. Các ngày sau quay lại ngày 31 khi tháng có ngày đó.' },
       { q: 'Những gì tôi nhập có được lưu hoặc gửi đi không?', a: 'Không. Ngày được tính ngay trong trình duyệt của bạn. Không có gì được lưu hay gửi đi.' },
-      { q: 'Làm sao để được nhắc khi đến hạn?', a: 'Thêm việc đó vào Recurrence trên iPhone, iPad hoặc Mac. Đánh dấu xong mỗi lần làm, ứng dụng sẽ tính ngày tiếp theo, nhắc bạn và lưu mỗi lần.' },
+      { q: 'Làm sao để được nhắc khi đến hạn?', a: 'Thêm việc đó vào ứng dụng Việc cần làm trên iPhone, iPad hoặc Mac. Đánh dấu xong mỗi lần làm, ứng dụng sẽ tính ngày tiếp theo, nhắc bạn và lưu mỗi lần.' },
     ],
   },
 };
